@@ -1,55 +1,53 @@
 {
  "weather": {
-  "temp": "19–25°C",
-  "rain": "14%",
+  "temp": "13–26°C",
+  "rain": "0%",
   "umbrella": "不用帶傘",
-  "summary": "毛毛雨"
+  "summary": "陰天"
  },
  "news": [
   {
-   "title": "今投票日舒適微熱好天氣 吳德榮：下周一起暖陽如春 高溫升至30度以上",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwLVdLMmcyQU02ck5pWE84UUxBSVFoRWNLU2tYSC01NDNiM3NYOUF2a3lpcVVpV3J5LS1qQ3ItTWhaQml2RU0yWWNTR3hLZVNt0gFWQVVfeXFMTUp0QWpRbF9HVDR3V2h1N0NxUGlPSHhWb0VYeTh2ZEpUUW40SGxtbk1SRUNkZHRPMEZaYmxvd1lhR05RZDktdExJazdzX0gxMVp2N3Q2dlE?oc=5"
+   "title": "雲林縣長選舉開票完成 劉建國小贏張嘉郡173票",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5bkQxNm1ZYjhvZDNxS3hVQXl2ckxqbU54R2xRUU1tQ2NhamsyT20wZ0Z4ZUl1bllDbC14ZGJwdnllY0pVYmlZWVV4SmpSZUVwUTNPd3dlbjZYdXp1S1Yw?oc=5"
   },
   {
-   "title": "讚蘇巧慧、沈伯洋就是「台灣的下一棒」 蔡英文：我16年前的遺憾明天就要實現了",
+   "title": "2026九合一選舉 台北市、新北市等22縣市長當選名單",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNdDZUV2ZoV3NydEljT2s1QmxxZTN1UmU3Y3lXZXhGYWs3eGcyQzBRWnpzbnpXeDZlWTNoQ0l6b0NHUV9ZVVV0TE5vLTF1Z0NRejBTTWNXMGMzY09EYUZYbFZfSFRrczkyWHRMMlB2UU1LOXFPaGNYZEpiV2Nqd3J4aWp0dzRQSnZZX20wV3Z5RVdVYUJRSzB6SDFUN0xHQjY0bW9qN2RoMzlLNlhnSTFocTdtU1FmV0RVLXhHS1dRVlQzTXBCM1VNN0UzNjk3SW9rRHBCRDFpeG5uUzMxd1podlFhZDlVNjRSWWtkbnFBdDUyU2xSU2xqMkxnOFd6RjRNRmNtc0k4ajJCS1lMZ2lNTEI4anNpYTFxZU5QUzRlb2ZZTFBX?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOZ0lNQkdrN0h0My1FczVOR2k0cjZHSlJhSE1PMWwzUFdjdFRzX2hCR0t4UjdIS2I5cjNVYjhYX3E4NHZjRGZzcjRKeFo2dkJxVl9CNjU3d2FZR3VFU2NkdEhyaEplNkJyOGZDNWdEQ0l5aGZ3Z3JvZFVURW9vUGJoRTJXdVAxOE45SmNCbkdROFhSNURCRkpkSVpla2FjeWp5azBPYlU3NkFxMkczd2k3dkkxcS1ubFV3RHpTLWFIRi1ub1lWdnVQbjU3czNNclEwZlVBTWdTZGk5dWpzZjJXdGtfS3VSQ3lEM2UtZHpncjBIMW1BS1RLWC15SXh5T3JkYzMwOXkxOWdQUkVQV0tyS3c3WlNDb200cDVHdUJrWFpDSnRyeXdVWXRlTHNjaDZIM1NidGtIanhScVdadnVnLVVCUHFNY05GcURpYQ?oc=5"
   },
   {
-   "title": "投票日！蔣萬安無太座陪現身投票 曝一早就收到「幸運擁抱」",
+   "title": "台灣九合一選舉：沈伯洋承認敗選 蔣萬安連任台北市長",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sTHhJb2Y4RHY3OXg1Ml9kVzA3alBkcnZLbUU3a2RES1ZFcWlOTlpoa3ViQW5OUTllS2Y1VFF2ZlBfTUdqU3cyM0JPSkllaTAwYWNZQWdnYnVsek1SMG5sUFV3?oc=5"
+  },
+  {
+   "title": "藍再戰…鄭麗文啟動檢討 盧秀燕為台中敗選道歉",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4VFUyZUt1b2RGVk4wWTJ2cjB5MHpHMnY5b3RoWmtSM2tVS29OQkgwQS1xRGE4bG1wY1h3dS16NElnLTczZU9BRFZtcTFwV1dnemVr0gFYQVVfeXFMTzRIbkdZcVVUU0RsUG1HMk9tUmNqcXEyQVhBcEVERkJFR2wtejBwYndScmMtQTRuaERlQkZVTW5QejhXaVNocXZ3LVlNaFQzNllvRUhhUktmYw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wTUMzb0hrUnY0SmlPWUhTSFRBaFpnQjRiNU9uSm93SVc3V0dINGZSS3ZXeVByMVZhQmNicVhjRUdxUEh2SWt1TUdWN3NMdGRBRC1n0gFYQVVfeXFMT0xIMXRETWNhc1pqS3V0d1dfTlFFMW5XU2hTZVh4enhoclF1VFNPemNHZmV4LTZRLTFNeXhXX01LQnhvQkVGbGM2S1BQTzRUeENZTUpPQU1TYg?oc=5"
   },
   {
-   "title": "2026九合一選舉明天投票！35大投票QA一次看懂：投票所查詢、22縣市長候選人名單、核電公投、最多領6 張票",
+   "title": "台中翻轉真的有望？何欣純穩定領先2萬票 江啟臣還在追",
    "source": "Storm.mg",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80QmM3YlEtLVYtWDU0RWN5SlRpbHY4V0ZwUW1WN2tpYTRScmpndmtaTEFKLXNUQWlrazVNTS16eWhnQlRhcWV2ODUzMGNwdWxo?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VLTd6cWJ6WmJ4YVRJeVdoT3dpLVJMVWt4dXEzRER4Y1hqekVJR0NoNDYzMXRhYUp0UmVGUmw4ZG80cTdrNkhBR3NrZ2xGZw?oc=5"
   },
   {
-   "title": "選前之夜湧入5萬人 柯志恩哽咽喊「再贏一次、重返執政」",
+   "title": "九種公職黨籍比例全曝光！全台議員藍344席、綠309席、白34席",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpSTQ5RmZDOEcxVXQtSkZpZlFYMFpMZG5WUUhRNmtoMS1BcmdCdU4wSHJkWHdaSThiejRaYkMtWlZtS0JoTTZTb1huUm1HdmE5bjRjV0dJWW5tbVRSUG9TdHk1MTNUTFJVR0HSAW9BVV95cUxOSVE2NUFVaGk3Y0dtTmxhVVRHSGxiNElFc1IzUm1LR1ZsbVpBeFNYQVVnQ3Q4eVpSTGdmaEE0Tk9pcGRsb2FxMnNFMVd3elZVdjhtM3lvY1hvMW5yWWt1c19tZ09FdTMyckxCR0JHczQ?oc=5"
+  },
+  {
+   "title": "李四川雙和票倉大勝蘇巧慧超越當年蔡英文新北市長得票數",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Kd25yaVlNT0RKTmN1dkFFT2wweElpSHJfa0VnQVFmM1BGZ0MyMkY3NVdDT0J6OXhNU2hKWlYyNWxOX0FXTVI3N3R2Qng3WjZva3lXVUlVbFF2NnZxOWZr?oc=5"
+  },
+  {
+   "title": "聯合報社論／沉默選民擊退洋流，賴清德一天也無法得意",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtRWN5Zlh5THg5bXNkcmRQOTAzWDEwNElweW02S2tRYVJIVVJJNjVhOFpOUlpKczlMU3o3UVF6T2poY1VoWXRhN1YzYkt5SHlQa1k00gFYQVVfeXFMT1dsVE9KY3VVUjB4d2dVSzNPTEtraTdKUlpIUjY5TVgxVTBRZVV2Y0xnRHR5TC1zcFFGTmlELUtTbTlzSTItcjFTdzljcTFmR2p6NnB5bHdqcA?oc=5"
-  },
-  {
-   "title": "何欣純選前之夜也有「洋流」 2萬人擠爆畫面曝",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQdXNWTEtreDZaYlZDbmstTzZldDJRVU81eDNEOWlvMGJtNVdwNll1Zm1UMzBVMVZ0LUN6ZC1LSXdYdTM2b3U3X2RTRHJuUmktc2JsUkM4TUc3YVlUdlFDM1lBTmYwQU5RMFNSZ2w1VWN6OXVHcWhEa2UwSnhHenR6dTFhakJwYmJkWS1tM2ktbmJpSkprejVkbmtRb0N2ZTJ3aG1pVHdxUHlQUklDWXUyTHl1VF9TTG41Q3I1cm5lcGVoXzJjZ2lHU1hmTHh3Q3FuMEJYRXJ0RF9NQk5kdEM1NTZ4MXpyQjNMbHdIYU92N1VPY09vVG53RXNhTV9VbXpPTDAwbk8ycFVzV2YzSGtrTGE3WTB0R3dObDVxY1hsRUtIVUpQM05jRnA4eVJjSVU?oc=5"
-  },
-  {
-   "title": "選前之夜感性催票 鄭麗文籲理性守護民主 明領公投票同意廢非核家園",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TM0ZvLVJaVU1ieTl6RDdpdDlvUTZSZzBKMjUxZktLSjJ0UXV1NmdjZDJsREU2UTFoNzVNOVRCWkJ0b0pvLTUtWmxnLW9GbjA3Z1Nj0gFYQVVfeXFMUGItRDlOUHV2aFFnbnZkR3FiYnNpMjhwRVR3SWxCd20ycVRncDBXaVVsWGcyUG54MjNHaFl2WVJGT280clJmYW1KWTNjbHNvSU1nWEdPRWpPaA?oc=5"
-  },
-  {
-   "title": "李四川選前之夜！活動還沒開始就湧3萬人",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQLWx1WDhLWV9MdzZSUXNOTkVLbXFQVjN2ZVFHVDBnQjBpa3kzZmUzSWJ1dFFoYmVSQUtQYzE4TlluTmtrekJURTFyVVJtb0wtQmpsYVk3M281bEFqNGkyN21fYUUyZzcxTzZoVU90YTRsaVJlRkEtcGhhZXRwUWJSRGNHQVNjTktLLXZoaVRhY0doWmhESFBTSjZnbTNKZGU3M2VZS3Q0eEZ1N2g5VzhJVVRJZVdKSE5PUVkzUkVTSF9KU0pSRU9qVG1YQUpCMnZ0ZUlYY3p4Q2ljVlBtcEJtbGxqSENxLWZqZDJtWTFDQzlPZ3lhWjJLcXJPQTZMSXJkOXNTRlRqdUxNM2hrWk1KbENpN0pkc1hMcXB5Z3kyMklOdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15SjBzbFZQY08zdENRT2hPME9OMkFVYkxjeURBNEU2ODZRZjJNLXJCRzNVaTN1MmdCWHFlNHlWMHBkWEdzWUhXdDhNZUNhdXpy0gFWQVVfeXFMUFdXdXR5dTJ1ZElYbVFmY0ZyQ3dDU3RQN3pSUnp1WlgxUnJ5TjhIR05SR3U3VHA0TDdHekJFWXF4RnJjdGg1bVM0VE1DVFRQc0QxdmNWOEE?oc=5"
   }
  ],
- "errors": [
-  "weather: <urlopen error _ssl.c:994: The handshake operation timed out>"
- ],
- "date": "2026-11-28",
- "updated": "10:56"
+ "errors": [],
+ "date": "2026-11-29",
+ "updated": "09:12"
 }
