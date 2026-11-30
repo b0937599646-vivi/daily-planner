@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "13–26°C",
+  "temp": "14–26°C",
   "rain": "0%",
   "umbrella": "不用帶傘",
-  "summary": "陰天"
+  "summary": "多雲時晴"
  },
  "news": [
   {
-   "title": "台灣九合一選舉：沈伯洋承認敗選 蔣萬安連任台北市長",
-   "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sTHhJb2Y4RHY3OXg1Ml9kVzA3alBkcnZLbUU3a2RES1ZFcWlOTlpoa3ViQW5OUTllS2Y1VFF2ZlBfTUdqU3cyM0JPSkllaTAwYWNZQWdnYnVsek1SMG5sUFV3?oc=5"
-  },
-  {
-   "title": "國民黨守住雙北失台中盧秀燕、鄭麗文聲望受考驗",
+   "title": "英美外媒分析台灣選舉：藍綠消長牽動兩岸及2028大選布局",
    "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wMk12aEctc2FGSEIza3lsMUVfUVA0TzdoSDNCQ0FxZTdnVnpCekMzRE4zZ0IweGwwWVEyWnlYdjlXN3R0WGxwQWRTNUNlejVIRlY1enJwQmVRQUZOZUlB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1dU9ORVc2TFBxelpPc2paRFVFZExrSjhONC1rZkd5ZHp0U1ZwUGx1Y1JpVExwalFiSVprVGZ0TmRKclFvR0hkZ0cwVE5SemwwT3JIcllzODRQNjBvTUhv?oc=5"
   },
   {
-   "title": "快訊》雲林縣長開票爆烏龍？傳報票員抄錯數字張嘉郡、劉建國最新票數「僅差10票」",
-   "source": "Storm.mg",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3ZGZNcktkLUhDbkozcjB0VzBqWnp0clNQVzY4M3dLeVVwUFR6UDdmTjQtYWlXajhBblJGY292N0xhRjBoSlQxVjR6b1VnUQ?oc=5"
+   "title": "今晨低溫關西9.5度！本週天氣曝光「高溫恐飆30度」 下波冷空氣再等等",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQRlh1bnpSU2l5MUd3b0FBSE1SaHFQZnhFN3FrWDdqODBJY294cEJaSWluOFcyYlV3blNMMDd3dXhFZllNbWVaZWtMZWVqZGZfTGlXamJncGs3VFZWN1Nody1nU3JtcWQ1YnNZcWlGS2Q5Nmh2U1dQZXZpZ1NVUWhkaDhWV0czYjQ2OXNHLUFxLTd0TlFSOXdWMHdyZjF3Skhrb25hb0Z3VUhWY1NxQkh0bFZyN3ZnRHlMRnd6LUdnMzEwNGpQRWxPSWFRSVBxUjNvLVFIcFZyN0l4Zm9MRUtmanEtWWhjZW9EOHozd1o2VXFJMUtha2ZxZnB0TFFEY3R4cF9hY2RrQWhKX2tJWkRhbGZxYkgtYUQxT1oyY0FSVnFKVGZuODlXR2ZpenBCMC1pVTdfUmVCYWU4RVhYcGxmWlRHeTNWdzZZbW40b3BWNDVOREd3ZjQxX3phWjlCRE92YXhpVkpOZHF1UjBNYWl0TE11N2ZZeE1ROG5CQy00Q0VwTW5sSlpEYkl5bENuYjUxRXM0NGRB?oc=5"
   },
   {
-   "title": "不斷更新》台中市長開票最速報 江啟臣鞠躬宣布敗選！何欣純75萬2,294票 vs 江啟臣71萬9,632票",
-   "source": "Newtalk新聞",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wZEdZTUprb281STFibGJ2d2JES2RieVJTcEZYclZLbFUzN2xzbnNYdkdsVlRzb1Mwc29wQ19mVl84d0NwMTl3eEYxYjdlajJDRVBrREpHS3hCUFk?oc=5"
-  },
-  {
-   "title": "綠營重返執政陳素月：讓全台再次看見彰化光芒",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yOFlRZGhwTllKUUNJY01LT0dGWGllbHNINjdMLXEzN1FUVzVyUTh0NTVtLUZDSDA5MlFQZHl2ZndETFdleUhrQTltTk5NZEtFeWFOa0VjdkdrOVg4RWRz?oc=5"
-  },
-  {
-   "title": "九種公職黨籍比例全曝光！全台議員藍344席、綠309席、白34席",
+   "title": "反制藍白在立法院「毀憲亂政」 行政院長卓榮泰已9度不副署法案",
    "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpSTQ5RmZDOEcxVXQtSkZpZlFYMFpMZG5WUUhRNmtoMS1BcmdCdU4wSHJkWHdaSThiejRaYkMtWlZtS0JoTTZTb1huUm1HdmE5bjRjV0dJWW5tbVRSUG9TdHk1MTNUTFJVR0HSAW9BVV95cUxOSVE2NUFVaGk3Y0dtTmxhVVRHSGxiNElFc1IzUm1LR1ZsbVpBeFNYQVVnQ3Q4eVpSTGdmaEE0Tk9pcGRsb2FxMnNFMVd3elZVdjhtM3lvY1hvMW5yWWt1c19tZ09FdTMyckxCR0JHczQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wM1ZWRDZhVW9hdVg1WE9uaWh1YllFdXRrZ3V5SW45SDRTVzB3RjVsMEg4Rk1sWHVEZWI5RG8zMVZ0RmpHVnp1MWpmVkc5VGRkOF9KMXNmSEppaHEzN2JYcFZrNzRWM2wyNWfSAW9BVV95cUxOSEZ6Y3JnYW1rU3BBY1hNMGt6NzkzZUNYRUtGN2lSanl2Nk5GYnB6UDhpN0NmQW5vb3VjM0tERTduc3dVT0RLY0NfM3JlYmFINFdlTmFNQld1MTFScUwwUEpkT0ZuTXNjUWhaeDdwT0E?oc=5"
   },
   {
-   "title": "美學者：台灣選舉結果凸顯民主健全 華府關注國民黨2028布局",
+   "title": "台北市長選戰惜敗　沈伯洋曝「選前2週早有警訊」：中間選民投票意願低",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBMUWF3YXhZdS1KQUE1YVpHd182bXRvTHVtZkpfdTZ2M3dEUG02MHRqUGNNeDBnc3d3WEJFeTlQRjFrbE81azk3ctIBTEFVX3lxTE5VS2NabzIzREROZ1ZzSHMxUzVJUDVjVXo1UW5DSjVGcEpnTUVpc0FtU2VNc2xBWV9CZVdjWWZUb3dQLWNLTnJza0c5c1M?oc=5"
+  },
+  {
+   "title": "雲林縣長驗票現場驚爆選舉名冊和空白票憑空消失 加派法官全力追查",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lQnY3UTZCUGJRTnNhNVkwRDQ4RTNiV2ctOG1OdGZqQVlCamVZU0RhcEJuZmZSeWZWUmR3T1BuU0NhLUNweU1JU0tKSnRWcnYwRXNZ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81QXpoV215QzVidnhxemVLVDN6ZnpyU2VKc1lJd1hONWtzS0FUdmR1Q1RQYmdIWG9kY3lCREQyZE1uX2xkcS1yVVZzT2FMZkRtTkdr0gFYQVVfeXFMT0w1bGVlekdLWHAzbmhBNnJSalhRTU5oLUlJemF3SGdmMVlscVFnVkIyemZfMGRJQ25pc2RKNHFHdjJjdHBOMUE4M2xZUWR2dElfcWNPWlJ2Vw?oc=5"
   },
   {
-   "title": "李四川雙和票倉大勝蘇巧慧超越當年蔡英文新北市長得票數",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Kd25yaVlNT0RKTmN1dkFFT2wweElpSHJfa0VnQVFmM1BGZ0MyMkY3NVdDT0J6OXhNU2hKWlYyNWxOX0FXTVI3N3R2Qng3WjZva3lXVUlVbFF2NnZxOWZr?oc=5"
+   "title": "公開談沈伯洋性向！ 蘿莉塔刪文又發文 稱「是在心疼被抹黑」",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNMU9CYi1wRDRhM3NFNTRoMXBFNWF0dWlzVmdkVjRqOG55SDlqYXZIbXY1Z05VS3NGRV9PaG5zRW4yUndqbzJxemlYVV9BSjF2X1ZOWWNYWkMxektkd2liSXlsUEx5VWVpUnNXVUJuY3ZJYTZwVGg3NWpNYjZndTRiSGkzLXQ3WC1DUTY1WXdLSDZNcGlZRnFHY3BmTVNWR21IaXU5SlNBUzYxS05vM2lnbTZ4RFo3em1lanNkTmRKRTRTSkJ6ZzRqd293OG5JUHRhM3htdzdXdjVRcnh1VU1SazNKZmRWX05Ba3FmR1BkQ2NaQ3huZ3VWdjhENWlLNUh3Wlc3YXAxLVktdHZDU1pESktkQVl2THUwNGJhNHlhNWFqVUhKMVpvRHVrN2dMVTE4MExKaExLRlhXcFFKRWJDMlZ2dy1FM3NRYm1hdmFkX2Q1ZFJSeEc4LTNpQXY1MkFISkhfQnpQbUMyNVhIek10Z2JYLWdaS1E?oc=5"
+  },
+  {
+   "title": "743萬票支持廢除非核家園！達人示警：台灣能源政策恐重洗牌",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPM1B4SG8wNlVpejZJb0dpY05COUE2emlHQkE3VDFGdEpvSFFwM0k1bDBhWnBYRi0wblVtak1tWnBzcWNjek5ZYmJBRFNHRjVTUVNoZnBmV1YxYThKVWlhWXdtMXpRbUVlSmppSVBPMVZFWm1Udi1RbUNwM09MLV8wdmR1eVdYczhEUDAyM3VDZDNsdjhOVEZ0N29wMzRRRGNXY3BTdHh5YldYSFpKNTlqQ19ydzczV1Zvck9aTmZONW9FbXMxelRLTjJzaU84NGs4Yy1CZVJQX2pLekpHYkUxWF9lOVZJcEtJd0htdHF3cFZuQ0FicjVJQTAwc1E3ajlGVUQxd1ZJdVlSbi03U3FPeXlUenc3bU1QRjhxdXB3VmpGR1FQdjNfRzJpMmk2Q3JPRWY5eTNydlpldFBUS0tRUWFvSm5MS2Fwcy1JaXBzd2wxWk5qUFhyeXhkRmlTQ2tDMVcxQkVuTWhSNVFGUUZTYno5NUdJU1lfMjJuYWE4ZWxGdw?oc=5"
+  },
+  {
+   "title": "沈伯洋謝票爸媽也來打氣！賈永婕現身路跑3公里伴車掃 高喊雖敗猶榮",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWUWg0Rl9XcTJkeGIxWWtBOEVKUGphRnVzcUxSSU9fTXdfekt0WVZCd2JQZUg2QTFKRHNPYkItVV9CR3F0eVB6WUtGSFBTOTJTai1v0gFYQVVfeXFMTVR6N3VJZ1RwVV9CVXRMamtTbHoyQUxWYnNyb183R0NRTV9FaUhabF9pRDRfWm1HNUI2UVhEWUNHN0htRlNNNV9nRXpURGdXS0VzU0ZzY0Vzbg?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-11-29",
- "updated": "09:35"
+ "date": "2026-11-30",
+ "updated": "09:54"
 }
