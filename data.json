@@ -1,9 +1,9 @@
 {
  "weather": {
-  "temp": "14–26°C",
+  "temp": "16–27°C",
   "rain": "0%",
   "umbrella": "不用帶傘",
-  "summary": "多雲時晴"
+  "summary": "陰天"
  },
  "news": [
   {
@@ -12,14 +12,14 @@
    "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOSVRmc2hoRG11YUFzTVk3SlgwX3dWT1V4Yy11bWlDTXV0WjlaQTRhaGxlcnZLQldGY2NSY2xfbGgySGNMczJiVXU1blpMT1ctczltdlB5bFNybG9vbkNNMEpxQzBRaHZvQVZjX1dlQ25RT3hITHZLampVbDlQNEFONDVHNmMtSVN2SlZPbC01d3BvN0NySDlnZnZJSzNRWHJqYVhhNW5pQkJzVmtzX3liZDdpa2c1eW1fTzAxaDlIbnpGcDRPUmlaNFlfc2tFenk3MGNpWU5QS0wza2NpeEMxZUZxT1BlQkM3ek1Qa21YZ3I4Z3ozNkFWMldJUGVJQTZ1ZlVkZG9lU2xRQW5TcEdnTzd6eTFMSXBlNDhUZGpRVjN0QmlvU1ZLQnFjS2UwTFd5a045X1I5OGc0cVVEWjhfMUJMVDQwQ2U0Y2ZEbmRXRVBENVNyOS16R0trRHV0Z3BVRUJsNEhnVXNmcDJTUGFLVWR3eWxCWkl0TUlF?oc=5"
   },
   {
+   "title": "陳玉珍選後赴北京見宋濤　卓榮泰：事前沒有經過任何的說明",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3SlRuXzB2LWJUbkVKVXVfaTc1S0lUU0M0N0QtWXV0U2w5SnBsc1c2OFhWaHplcVE4OUpjOE1YbjNPampGdEJRQdIBTEFVX3lxTE16QVVSVGpucmgxMU1aWmlWWFMwWjFWMnVVdkdackp2WUhjR2hXMzcyQldXUFpGaGphSklxRnBKU0FiRS1qck5zWVhhbjg?oc=5"
+  },
+  {
    "title": "夏莉絲幼兒園涉不當管教案2教保員強拉幼兒、逼跳床遭北檢起訴",
    "source": "中央社 CNA",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YTEVFLWt4S2lmOEh1U2lWVE1lN1dZLTZ1dWZZOGE1RzVwUEJqVGtJU0ZLa1FhejVBT29lUWtxaEhfRW5jTVdMdC02N2QzSElRUDRIMF9sUWpNZjFZR19n?oc=5"
-  },
-  {
-   "title": "結盟鄭麗文進軍2028總統大選？侯友宜「5個字」回應了",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KZk1HdFdKVVBER0JzcHBYWk81T1V0RE9QZEhBSi05ZHpxTm8zVnp2WkpsRzQ4QzRyUkRlMzRGYUdHZy14ZW93WQ?oc=5"
   },
   {
    "title": "沈伯洋謝票改提書面質詢！黃國昌批忘了有領薪水　本人反擊：不做查證",
@@ -32,24 +32,22 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LTHJ5OXdiZFZmR0hBTWRFazBKS204NDQwRnhMXzNwZ1hWQU9BTEFLTXBFSXpFNHFjbldoSnVpR0pJLXd0bU9ray1oZHRPUVVwTFpfb2RRb2MzTk0?oc=5"
   },
   {
-   "title": "選後2天赴中國大陸 陳玉珍親自回應了",
-   "source": "東森新聞",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96Ry02YzFGd2NlWm5SUTk4V29uby1CUVNGbl9YcndqYzR1SGEyMEozbi1SdVVtSE9uRVVtUHVSRkg3djlBOWt6akh0NjNiV082ZFZUNWl1NA?oc=5"
+   "title": "影／為何屬意要盧市府黃國榮副市長留任？何欣純：用人唯才",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10ZXRWNjhrQjVOa3pvTlVLc3A0MmMwRTE0bXJ0SnotWjFicHVwN2tOMEtSOHJ1d2JVUnppa0JEbWJadTdGNjdGLU9IY0FJX0o3UVFF0gFYQVVfeXFMTm5wNmRWOFFuYjllQjRncS1mdnNRR0tiQ2Nfai01TFhQYXFvSGlXbEg4X3NTUUw0Zy1NcXpFSmNTaGN0dnExRVdBSHltVlp4LTNnUDR3OVg3Sw?oc=5"
   },
   {
-   "title": "快訊／基隆雙屍命案！選議員失利…參選人與10歲女兒陳屍租屋處",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlM0JzQjctZGczNGxFN2M5OVdFSlAtUDFMWDc0Z3FCOEc5RVBHTExYNTdLZzFrU0k0OWc0MHlKRmhaR2hrMWpJWtIBTEFVX3lxTE55RmxwbmxmNXNGLTBrWDZmWWRSUXBHT1JsRF9jMDh2ekR3OEI2elc5TWg1N1ZZZ1BPMm5CX3UxTEdMdjN4SG55aTRfbVk?oc=5"
+   "title": "快訊／選後悲劇 基隆市議員落選人與10歲愛女陳屍住處",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPdEptVDVHdTRkMEVrOExialN2dmVKMTFLbEMtbHlHcFBZdEVMOGg1d2JyRlFYNS1CZXVHdDdVRFlEc0xMQnIxLUQxa3plQzdwbVRjaGNUVF81NVVySFpuUlFvY3N0alVDVlRZSWNGWml4N3VoeW5SdEpORk11UUw1eWZLdDZXa2RJdFRLS21zVUhJSW9mbVBkaENuYW1UcnFpWms5RVQzaW03S3RvSWpuOHJSd2FjRUlTSWt1aUVhU0NHUWNiMEM4MjRwT3ZneHFfa0x0ckNqRUF1ZGUtNEFrSk5pa0JVYW1GS1YxX1BMc3BHSkNmUGFtX3oxUGpxemo3TGtOSTVQT0lJZ2lxOGdZR3hZQ1U3bWVaMFMyeTh1VUg4UFVFU1hGdVdlUDQ1Z0l6LTJkbGd5c1NuemFRQ2I0eFJPYW50UGtDMTd1MmJCZTNMWmJ6OVNSYjltMUE4Mml5?oc=5"
   },
   {
-   "title": "嘉義市立委補選挺黃敏惠張啓楷：只要她點頭藍白全力助選",
-   "source": "Newtalk新聞",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NTGxiOHpaVW5GenZScU9aVTdHQ2xmMUJzczJEcWtWR05zQjJSMEc5Umh2YjVXV3RyUWNaZzFBNHFvSHkzT0NpbFgyVm5oR0JacERMNnpsSjJ2ZHM?oc=5"
+   "title": "「我嚴重懷疑國民黨決心！」黃國昌開撕鄭麗文、聲援盧秀燕：台中輸了關她什麼事",
+   "source": "Storm.mg",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oeEdXRHE4QkNsa1FKT0h2V1dKWXZueldqT3lTMWFqWjhXTGUwcEM4cjdoT1ZKcmJqX2RwbjZNdlBtaWRLTkVkc2FoZ1Ywdw?oc=5"
   }
  ],
- "errors": [
-  "weather: <urlopen error _ssl.c:994: The handshake operation timed out>"
- ],
+ "errors": [],
  "date": "2026-12-01",
- "updated": "17:21"
+ "updated": "17:34"
 }
