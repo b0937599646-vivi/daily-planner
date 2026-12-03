@@ -1,53 +1,53 @@
 {
  "weather": {
   "temp": "19–30°C",
-  "rain": "0%",
+  "rain": "2%",
   "umbrella": "不用帶傘",
-  "summary": "大致晴朗"
+  "summary": "多雲時晴"
  },
  "news": [
   {
-   "title": "透鄭麗文今重大宣布 羅明才：個人總有一天下台 重點能為台灣貢獻什麼",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwaS1TVDMzY3N4WDdzOUlFYm5GZDZoemJmZEM3VG1VcGo1MVNlT2dCZTNGTjBIeWEwTFRnaXJLdWY1YjdoRmVnWGM5X1NNUmRuZHlv0gFYQVVfeXFMTUJBdUdFSGhjbnJydFhnRTgxMmlMWEYyNUl4STlNRlFDdUtJY0ZPRkFZMnEwXzl0eWxTZWRwbkVtYWhSVlY2WVNGMXlUTFhDdGxneEpNbTVQQw?oc=5"
-  },
-  {
-   "title": "江啟臣74萬票「其實不差」為何還輸？謝寒冰點破致命傷：早2個月就察覺不對勁",
-   "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9JVVRpdkVRSEFTYVRCdGNnVGZ3ZHE0dmpEUHZsOGp3T01iUlZIT250M0FYOGFOc3ZienlaVDF0TVVsOGI3NmZxZUxYcTdDdw?oc=5"
-  },
-  {
-   "title": "黃國昌入小內閣、劉和然留任？李四川與侯友宜商量「用人不分顏色」",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14N3pKeVRSaXNxY294MGlGT1pWQVJ3WU5kRTJOcXFaRlBYRnF3UUdyV2VzLW9tN2lFdTZjMkNjWm4yMkZRSWVZMjRYZml4d2llZjZr0gFYQVVfeXFMT3JDcHhBRE4xUVRsZnFzOG9sNzNUZ3U5V3JTNnZtcU9iaU5CZERYWm9BS1RLRDJubVZYTkVaUzZWR1g3MVducXFMWXdrbHRTU0Z4cWpPSVZsRA?oc=5"
-  },
-  {
-   "title": "白天熱飆31度！北部入夜短暫雨 下波變天時間曝光",
+   "title": "雲林縣長選舉驗票 法院啟封5投票所票袋 仍有2本名冊、1袋用餘票未尋獲",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPT3RXcWdyWl9aY3ptYXU1NDJlQXZRRUh6Qkg1dHBPWkFtTnc2UjZWWWhfYkY5TFgtek5sRlVrS3BpSU5aVFBKLWVyblU2YUFqN0lqMmxaMWFTQVJpSG9qQTlMQktzOW1LdE4wRzRHcEtFYW9WZm1KanE2VHVKSmppcWlFZy01dU44MmJMT0dNX1dwQnp2QmE1VzNfcEZwWlc2d21SMjZhdFh1WFRZaUxqTWhHbmdGZkFQY2xsOTlIejBBZC1IcTV0V0lBeGdlREg4MFFEWDNKNk9PZ2g4bFZ4R3BpdDU4Ni1wY2F3T2RPU00yWmd2clRYa3lROWxGcmVlNVh5Z1RINUtKd2g0MUZ2YWxqa3pZTjR4LVJOZzFyTWt4c2RHWUJiWkpQeFEzMldNckxsUXlRY05NS1JDeHE4cXo3N3hMeWFQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOOHF3OXlaM0wxUXJsY3pzUEt3N3NsMG90SzU3QkY5dk1aYzc0clAyaUI0Mkxhbm5mQkdWQ0ZPZWxPUGo2cFMwTW1hLU9VVklId3FzcUxjZzdOVHZKVU4zTXZSZ1ZGWEQxZHlwMHpYVG1La0RDQURjV3VlUFUyUnJJenhYNnVsdzRrcGMzNmotOE9qdEJGQVRZRlJiYTVuanhZZm43b19sSUE2cjJfRjBTSTN2SFdtMkJJLVRuVEZqVE1zOXBVdF9EV3NhUThWeXVEZnp2ZmE0SThOZHZVTThuZVY1cDB3R2dubEFHUnUxSEVOaWwwZTdoUWEyQzhfSngwOTg0VkFPWWlGMHVzS1NsMnVHR0F5ajNvNFVib0w4M1p2SWJwLTBLVGdlOUp0aVNTTnB6ZnJWaHFJX3ZBOWVZYmcwbm5FUjdRM05tZkVYUng4eVA2QUJpLThlaHZFMVBBT2FmazZNZU43UUNPZTc1dC1YN1Q1YURtWHhGNUhwcWNkRGFMTnpTYm1STHRUMy1zWEJnZko2RzN5TTBmZ0pJNm0tUlE5M3UzMDlwa2Nld1gxOFpaWW9nekhSaFJmYmc5bWc?oc=5"
   },
   {
-   "title": "普發現金2萬法案副不副署？卓榮泰僅微笑搖搖頭回應　耐人尋味",
+   "title": "九合一選舉落幕 盧秀燕、韓國瑜和鄭麗文被點名投入立委補選…蔣萬安說話了",
+   "source": "udn",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jYllsMEprbkFwVDdXSG5abnF4UkJPS2c3NUNJNG93cTgtSzA4bEdOMHE2RWxWZ3lRYi1XYzhUc2x3QktfU2xGY0J2SHZ5X2hzaDFR0gFYQVVfeXFMTW5XcEotY2lhVm1VSTlzVElSeXpSOU1jNmtKcmtFbVZsWFVDb2JzbG5seTJfUzZqemxxOEFTSktWQmpnQ1V3bjJKVE1zZW11ZDM0RURrV1FsUw?oc=5"
+  },
+  {
+   "title": "孫淑媚親姐「腦溢血昏迷」送三總！焦急等醫師 無助求救：該怎麼辦",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNNzV0NDVSamwtaG53dUNqZHN4WTgzWTR2Rk5JVUtsVU1fNFJCN19sbHlWZVFwT1lUUW9OZWZ6bnVhV3ZOY01KVkp3TlVxY0VvX285YUdXcW8wNmtiU254bVAtelpBOVVENkpzLUduS1VJUHVnNjZSbW41RVFNZmd0RkxLd1oyOTVyTDFKR2NKekZPX0VZeEtjQ3FVUmxmeHJUdzltdUp6OExTekpaVGZlUkE5ai1qVjRoaFg0VXlSRXpRQ01oM2VWUFBTcDVIckJMTm1SN3FjM0E1NU9BOWNHU1ROT00yWFhmN2kwblhEdmhDTmpBSGtJTVhObWhSbFdwLV83T3o5V2ZtUTRGMlpiOUszRHY2N3ByRDdBUlBEbmRTeVNXX2NWbE5iQ1ZfdlhwcVJHZjY5XzU2Q0VPdUQtbU15X1FJQ1hvand5WmJibDJ6X3Q3ZEFvZ1NacWtySko3?oc=5"
+  },
+  {
+   "title": "今晚東北季風增強！週末熱飆33度　下週鋒面襲「2地區」有雨",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55LTFiQy1LY1g5eldiaUhCdWNNRk5SNWV4aGRyOVQyalU4elBlY2NUcjFHUkI5RkhpdklQQ0h1elVnX1BFcXhUTtIBTEFVX3lxTFB2UzI3ZU1VVHVSd0lrRWhIMHVOa0lKYTNZUG41Z01SRXBNRkZTYl9qYzh6clV6UkFvT0lZaExvN2pjSG9CTXJQR1BUMkc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wTThWOHlqZl9XSmJJeFFiMGdNSmowOFhGNlBxUjFpa3NzS2tSemVOYzFPd3Q4NHRJOTl5czJYTU9LcHpWZVJ1QtIBTEFVX3lxTE1KSzgzMktLX1NmVC1jNzFZamRSYVBCN3V5NmdoWXBIUlJhb2tqRm9wSi1oQ0otbXFad0hQN0pUelhVVU5GNnRRWmxfUko?oc=5"
   },
   {
-   "title": "幕後》洋流「庇蔭」賴清德愛將！連民進黨自己人都受不了 他被點名換掉",
-   "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4UHpUcUt4eHlhYTdnY0p6V1NfVnk2UXk4Zkt6SUN5VFVmcl9wVmhpWkdYY2R2SVVLTUxaWGdCdktqZ2JZTUhydzhYT3hqUQ?oc=5"
+   "title": "鄭麗文道歉後急請益　李乾龍：王金平認為外界評價很冤枉",
+   "source": "NOWnews今日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZakVwOU9DaWFwdEc4NkF5OHJDYXJRWHVMMDYyM184Y010SWhRYS1XLXVoaDVXNzNSSjc2WFVRQnBwcXVjUE05eTBvRUbSAVJBVV95cUxNY0JlNm13OThGb3gyLVoxOFA0aHRZTVhqRGtKY2l5V0tib1dyaGVFWllCR0hLaUpHRTduVDhZSVRBZjM0UjFuc1pnaGE4RHVQT3B3?oc=5"
   },
   {
-   "title": "8席立委補選國民黨中常委擬提案徵召盧秀燕、韓國瑜參選",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzMVYyVERxajdITV9MYTJlN1dKNXA3Ynp5VXEwWnFmbWVCaU44TXhPNzgzYVNpdTk1NjlHQmxhYTRtQmoyTThLSFZZdGRKTy1CZDV3OFk4a3VfU3k1c1ZN?oc=5"
+   "title": "人形機器人「小奇」萌翻眾人！長庚機器狗明年將巡病房",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOT0J1R3dSZHhOb3dtZVZfSFNhcVJ6ajVGR1ExZjk2ckZXUzBrM09UaHMwTGYycmdXN2JEVkw2UDZtZmx0Um8zUFhRVVVDNVN0bG1vaWphQWpjcUQ0OWNUWm01czBRUEtEWHowRnZsMHNpRGZyTG1HYlhPNTlCbmpVMnY5c0RfTEFHNFdSemZRX0RwZDdITUtaN1JGMzNQYzZVXy1XX1EwRWg5ZE9uaVg5T1VFRUkzNm1kU2puYnlla2lpOXd5MjktS0R4ZVZNaktRNjVNeWhqVTV4Mnp2dEtaSl9WMEZ5d3c1UGpKU0JCWmVIdEZZa1FLRzU3MG5PRGRoWXBvLVBnekkwSldEVEhDTjBlMWZRbVZTNEZtZHctWjEtN2c3eG5xV2pGdkR6VVljZmxoQWRFZURnNHlhZWFEMEJscmR6cUROZ0taU2c0eVdHUmpCVzVmeElWRUd3RWc?oc=5"
   },
   {
-   "title": "公視報導何欣純選上「普發5萬」 黃健豪：更證明選民被騙了",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1heUZId0FENXg1Wkp6NFdaN1VYdllZblROT0NHYUlwd2dWTlNRUGRMUWxLOXVxUGROaWVyLVp5elBBZkJfcDR5bnNUM0pERU5xSUg00gFYQVVfeXFMT0dqWmZ6RjlYZHp2RWpQaTdxclpRV0tUZ3g5X1FyWVZrM3Q2cXY1d29GeFd4WHJDbDlXWEYwR0E1YlpPOUVNeTB1RkpQYWNzSk1vZjBIdnl1eg?oc=5"
+   "title": "蕭旭岑曝鄭麗文「1決定」壓力很大！喊：藍白合是台灣唯一出路",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNWjNSV2IzSWpIY2tMTW9MbHFPR2FyeXBQdEhzMnR5enlkTnN6TTBPLVBNSVlmQ3h6czJoTmI3MlUwVmFrMUJ4dDk0bklqcGZ5bWdfR3RvRFZOeWc1Q0hGT0R4NG9qM3IyaHFEZTE0Wm5lc3FWV0hTSG9QOFREUWpZMkZOcU1VOUEwcUk2YXNZQ0xZTzQzeFJVRjlJLXg0bVJIR3FROGRwSGtzYU9laEQ0UVBsamFOcXAtX0VFcmZBWjQ3QTFGdWpYbHRXXzNRa3A4b21vdTcwYU05Zk5tUks4UEJaU1JKcXdPVFJuRUJ3cFU0ZDNnRF9ySV9mcWl1UE9majVxZFJONk9CdlBWVXB3RWs5Wm05UXA5QlpTajQ0TmFxMjZHc2l4bjhXc2VTcXdUREhLMXNOclBJTlBSOEVPekJSYXoyZk1kNEdCWnpPQ2Y1OXlEMmc?oc=5"
+  },
+  {
+   "title": "影／北市傳說中700多萬「遮陽傘」來了 民眾反應曝光",
+   "source": "udn",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aNHA4clpQd0pNcERlV0hhWjRLMFdtMGV3QWZNUjRORWVKbU0zZmRpU1lKbG4xZXVWQ1dSMDljY183R2k4dHlIZFV0N3Q4cE9C0gFWQVVfeXFMT3lwUk9Icl9EOVpIS1Zocnk2ekJIU3hmVHBVS0psMjVKV1d6T1RhT2xlUXo1NWFyN3otZ0hqVVpiOWVEeHR4aTNPNzdxdWZ0X2h3aEhMRGc?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-03",
- "updated": "00:24"
+ "date": "2026-12-04",
+ "updated": "04:31"
 }
