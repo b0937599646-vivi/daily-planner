@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "19–30°C",
-  "rain": "2%",
+  "temp": "20–30°C",
+  "rain": "0%",
   "umbrella": "不用帶傘",
-  "summary": "多雲時晴"
+  "summary": "陰天"
  },
  "news": [
   {
-   "title": "雲林縣長選舉驗票 法院啟封5投票所票袋 仍有2本名冊、1袋用餘票未尋獲",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOOHF3OXlaM0wxUXJsY3pzUEt3N3NsMG90SzU3QkY5dk1aYzc0clAyaUI0Mkxhbm5mQkdWQ0ZPZWxPUGo2cFMwTW1hLU9VVklId3FzcUxjZzdOVHZKVU4zTXZSZ1ZGWEQxZHlwMHpYVG1La0RDQURjV3VlUFUyUnJJenhYNnVsdzRrcGMzNmotOE9qdEJGQVRZRlJiYTVuanhZZm43b19sSUE2cjJfRjBTSTN2SFdtMkJJLVRuVEZqVE1zOXBVdF9EV3NhUThWeXVEZnp2ZmE0SThOZHZVTThuZVY1cDB3R2dubEFHUnUxSEVOaWwwZTdoUWEyQzhfSngwOTg0VkFPWWlGMHVzS1NsMnVHR0F5ajNvNFVib0w4M1p2SWJwLTBLVGdlOUp0aVNTTnB6ZnJWaHFJX3ZBOWVZYmcwbm5FUjdRM05tZkVYUng4eVA2QUJpLThlaHZFMVBBT2FmazZNZU43UUNPZTc1dC1YN1Q1YURtWHhGNUhwcWNkRGFMTnpTYm1STHRUMy1zWEJnZko2RzN5TTBmZ0pJNm0tUlE5M3UzMDlwa2Nld1gxOFpaWW9nekhSaFJmYmc5bWc?oc=5"
-  },
-  {
-   "title": "九合一選舉落幕 盧秀燕、韓國瑜和鄭麗文被點名投入立委補選…蔣萬安說話了",
-   "source": "udn",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jYllsMEprbkFwVDdXSG5abnF4UkJPS2c3NUNJNG93cTgtSzA4bEdOMHE2RWxWZ3lRYi1XYzhUc2x3QktfU2xGY0J2SHZ5X2hzaDFR0gFYQVVfeXFMTW5XcEotY2lhVm1VSTlzVElSeXpSOU1jNmtKcmtFbVZsWFVDb2JzbG5seTJfUzZqemxxOEFTSktWQmpnQ1V3bjJKVE1zZW11ZDM0RURrV1FsUw?oc=5"
-  },
-  {
-   "title": "孫淑媚親姐「腦溢血昏迷」送三總！焦急等醫師 無助求救：該怎麼辦",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNNzV0NDVSamwtaG53dUNqZHN4WTgzWTR2Rk5JVUtsVU1fNFJCN19sbHlWZVFwT1lUUW9OZWZ6bnVhV3ZOY01KVkp3TlVxY0VvX285YUdXcW8wNmtiU254bVAtelpBOVVENkpzLUduS1VJUHVnNjZSbW41RVFNZmd0RkxLd1oyOTVyTDFKR2NKekZPX0VZeEtjQ3FVUmxmeHJUdzltdUp6OExTekpaVGZlUkE5ai1qVjRoaFg0VXlSRXpRQ01oM2VWUFBTcDVIckJMTm1SN3FjM0E1NU9BOWNHU1ROT00yWFhmN2kwblhEdmhDTmpBSGtJTVhObWhSbFdwLV83T3o5V2ZtUTRGMlpiOUszRHY2N3ByRDdBUlBEbmRTeVNXX2NWbE5iQ1ZfdlhwcVJHZjY5XzU2Q0VPdUQtbU15X1FJQ1hvand5WmJibDJ6X3Q3ZEFvZ1NacWtySko3?oc=5"
-  },
-  {
-   "title": "今晚東北季風增強！週末熱飆33度　下週鋒面襲「2地區」有雨",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wTThWOHlqZl9XSmJJeFFiMGdNSmowOFhGNlBxUjFpa3NzS2tSemVOYzFPd3Q4NHRJOTl5czJYTU9LcHpWZVJ1QtIBTEFVX3lxTE1KSzgzMktLX1NmVC1jNzFZamRSYVBCN3V5NmdoWXBIUlJhb2tqRm9wSi1oQ0otbXFad0hQN0pUelhVVU5GNnRRWmxfUko?oc=5"
-  },
-  {
-   "title": "鄭麗文道歉後急請益　李乾龍：王金平認為外界評價很冤枉",
-   "source": "NOWnews今日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZakVwOU9DaWFwdEc4NkF5OHJDYXJRWHVMMDYyM184Y010SWhRYS1XLXVoaDVXNzNSSjc2WFVRQnBwcXVjUE05eTBvRUbSAVJBVV95cUxNY0JlNm13OThGb3gyLVoxOFA0aHRZTVhqRGtKY2l5V0tib1dyaGVFWllCR0hLaUpHRTduVDhZSVRBZjM0UjFuc1pnaGE4RHVQT3B3?oc=5"
-  },
-  {
-   "title": "人形機器人「小奇」萌翻眾人！長庚機器狗明年將巡病房",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOT0J1R3dSZHhOb3dtZVZfSFNhcVJ6ajVGR1ExZjk2ckZXUzBrM09UaHMwTGYycmdXN2JEVkw2UDZtZmx0Um8zUFhRVVVDNVN0bG1vaWphQWpjcUQ0OWNUWm01czBRUEtEWHowRnZsMHNpRGZyTG1HYlhPNTlCbmpVMnY5c0RfTEFHNFdSemZRX0RwZDdITUtaN1JGMzNQYzZVXy1XX1EwRWg5ZE9uaVg5T1VFRUkzNm1kU2puYnlla2lpOXd5MjktS0R4ZVZNaktRNjVNeWhqVTV4Mnp2dEtaSl9WMEZ5d3c1UGpKU0JCWmVIdEZZa1FLRzU3MG5PRGRoWXBvLVBnekkwSldEVEhDTjBlMWZRbVZTNEZtZHctWjEtN2c3eG5xV2pGdkR6VVljZmxoQWRFZURnNHlhZWFEMEJscmR6cUROZ0taU2c0eVdHUmpCVzVmeElWRUd3RWc?oc=5"
-  },
-  {
-   "title": "蕭旭岑曝鄭麗文「1決定」壓力很大！喊：藍白合是台灣唯一出路",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNWjNSV2IzSWpIY2tMTW9MbHFPR2FyeXBQdEhzMnR5enlkTnN6TTBPLVBNSVlmQ3h6czJoTmI3MlUwVmFrMUJ4dDk0bklqcGZ5bWdfR3RvRFZOeWc1Q0hGT0R4NG9qM3IyaHFEZTE0Wm5lc3FWV0hTSG9QOFREUWpZMkZOcU1VOUEwcUk2YXNZQ0xZTzQzeFJVRjlJLXg0bVJIR3FROGRwSGtzYU9laEQ0UVBsamFOcXAtX0VFcmZBWjQ3QTFGdWpYbHRXXzNRa3A4b21vdTcwYU05Zk5tUks4UEJaU1JKcXdPVFJuRUJ3cFU0ZDNnRF9ySV9mcWl1UE9majVxZFJONk9CdlBWVXB3RWs5Wm05UXA5QlpTajQ0TmFxMjZHc2l4bjhXc2VTcXdUREhLMXNOclBJTlBSOEVPekJSYXoyZk1kNEdCWnpPQ2Y1OXlEMmc?oc=5"
-  },
-  {
-   "title": "影／北市傳說中700多萬「遮陽傘」來了 民眾反應曝光",
+   "title": "已經12月卻像夏天 周末大回暖熱飆33度高溫 粉專驚呼：超強聖嬰真誇張",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aNHA4clpQd0pNcERlV0hhWjRLMFdtMGV3QWZNUjRORWVKbU0zZmRpU1lKbG4xZXVWQ1dSMDljY183R2k4dHlIZFV0N3Q4cE9C0gFWQVVfeXFMT3lwUk9Icl9EOVpIS1Zocnk2ekJIU3hmVHBVS0psMjVKV1d6T1RhT2xlUXo1NWFyN3otZ0hqVVpiOWVEeHR4aTNPNzdxdWZ0X2h3aEhMRGc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13ZktpbG1ubnZYczVBa2lYblhGb2d3UDNlR1hCdlk5MmEyY1BETzBEbUVQQndFWmZ0T2Q0RlVtUE9mNzhRak5zMHUxQ0xlT3hl0gFWQVVfeXFMT1k1bGZaV1JSaGZxcl9pZTlHS0dHazVOcU9hM2xKbFcxdG8ycUVsbE9NWGxBVVdPbGRPNERDWExFQW5oVWdiNklWdUNmOHdCcC1ycW5lVXc?oc=5"
+  },
+  {
+   "title": "別搭台鐵！區間快車扯落電車線卡在永康站 南北雙向不通 恢復時間未定",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yWW12MHFIdEt5Y0RpNV9zRXJkWnNCazdsMHBpQnFORkVJZHd0NzRJbWlwOWg1dUJTOUxDbTNqUFFjUUJLTmlIQUtJUHFhSXJZ?oc=5"
+  },
+  {
+   "title": "高雄某明星國中男學生墜樓重傷 目擊者：他脫到只剩內褲奔5樓",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oYXFtQzBxdzB3Z0ptcWtOdFhNZFZPb0tGSlNiT3dJY3luc0JqWDl2UmxsWjliV1gzSnVBOU9tb0lxbWFuMk5Xazd3Q2g2bnV3bnlIWmxvODlSMW10TndHVGZKdDJqRmgt0gFuQVVfeXFMTUZMTDJySzhfSmxEbDdkYVotb2dQTnhpdEhrN3Mzc3NELUphbUdqS281QzFaajZ5TElrOFp2RDdETlN1ZExzal9Pdm1fUDJlOWF0ZURqYkNoSkp0aHlXU0R0VXJWOXpSNjhvc2wwSEE?oc=5"
+  },
+  {
+   "title": "快訊／張峻得票數增加了！游淑貞花蓮縣長寶座會翻盤？最新票數一次看",
+   "source": "風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlMU1OTFluSVdlaU9pSzBLQ2t3WW1fckpWSEx6MUdVYWxoTEY4aEtUejVZbzkyZmd5UmJuZ014TldhTzhSVDJ6ZmZTeU1WbVFy?oc=5"
+  },
+  {
+   "title": "國民黨有本錢開玩笑？",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kdGF5bjVtXzlhR0RPR2RNUE0tUGZtdE45NTVZbFdNMlVMU1VnUTMyMm5jMHJMd2dhU2k3TWhTek9EQXJTZTBwcVdoZWNVQWRD?oc=5"
+  },
+  {
+   "title": "批法案破壞國家財政紀律 卓榮泰：不副署普發2萬特別條例",
+   "source": "公視新聞",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iUzF1ZzZvaVd4Rmw0MVZsTk1DdkhlZVR1VWpQS3hZc25oSkpoX2ZjcVQtdktvYW91MWVuY1ZUN21rZHNIN0c1YjFDTVQ4UVE?oc=5"
+  },
+  {
+   "title": "若劉建國確認當選縣長 張麗善代藍出戰立委補選？「我負傷累累」",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOd1E1TVN2SDRZN3EzaWg2eXpRdGM1UWNmMHRQVm94NHhrNVhtOHFmN29vYnF2aDR6WVMtR0ZMUTM0ZUhidnpibWd0RDdnN0t2SmVPWjNab0djRWo5Y2xnQ25nbXpjSkhXTnNBUDhRX293aEZaU2R1cGlVc1d3TnVaMmVkcVZ3OElMdGZUUGNvVnJwWmhhOFJGSm9QcWJrbHJsQ3RLQkVYMkgteExLb0NqQVJtNDA5ZFowSkJod2dld0lTc2xXQjdELVZxNTEweDJBelZVdUFLa01BOUd5UjV3RDN5VzBmU2dIY2YtTEtRRE51dkZhYW15djA1TWg5VjF3VkZWQzNpZG1PZllyYXlDQ3JHMnBNdG4taXhOa1NNdHJESEt5UEZYUTFvSFplTlRoVlVtblJuelNNSktKeFZrenZXWHc0MEZDMlJ1bGZPb1VGS3RUYm1FMFRkNFRza1BrUVhUdW9MTlJ3eWRLQlM2MVRwOWM1NzFQTUJVaUZ5MGhhQWVidDFqMmV5dXB1UQ?oc=5"
+  },
+  {
+   "title": "《美麗島》選後民調震撼出爐！藍綠6大咖好感度排名曝光 綠營包辦前3名…冠軍竟是她",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxQdHlHNGg4cjZ2eVBxYlRPb1pIRjBWOHRfTUJ1QlJVNnpmUjNaVWkwSHRzbFM3U0xDcHN5NEpGcXRDRncwNTB0THZ0N2JJN1BGMjh2WVpUT1RxcWR0WkRGUTlic1ZZUEcxS3l5ZzZQYkZrb1RaTzB4eE0tSmkwN0tRTmFDZ1BFVEszOEhZQmw0Nno1cEkxRFVwUHZ1ZzBrVXJqVHN4N1ZNQ05LMno1OHhTbUlsQ1FkNDZSVjJRV0lHRW9PdlpVQlVCTTduZEUzYktfQXItcU1tQlg0UmVIdGRQUG9CYkhZUHdIVk55X2xyRVY3aVc1bzk1aDUwdmlfSlFrQXFaZkhoTmxmYVU4Qmt2dEF2VHZtRzVvbTRlaDF1MmZYMHhIVFU2ZXl1anE3QXBGR3FOem1vZkdId0p2VkhOb1VIcGZfekYwV25ycG1RRm5LZnFBdmtKVlBBdDJOd3FFUlViS3R0cE1uOE05MnFad2R1VzFZQ3ZzUnJmbWd4akpZMnV1OEEwRjVBd3Axb1lScUJCbUFaakgyZXEtZHlUNkJ2Unp4WThCenRoT2xHdzlNT1BJbVJQekE4V2o3VHlLTU9pdnI0aXVJd0xDRTFXOUt4ODVhVXpqT2l4bzVNSkZyeTltd3FF?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-04",
- "updated": "04:43"
+ "date": "2026-12-05",
+ "updated": "10:24"
 }
