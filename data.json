@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "20–30°C",
-  "rain": "0%",
-  "umbrella": "不用帶傘",
-  "summary": "陰天"
+  "temp": "21–31°C",
+  "rain": "65%",
+  "umbrella": "要帶傘",
+  "summary": "毛毛雨"
  },
  "news": [
+  {
+   "title": "明天天氣高溫上看34℃ 下周三起東北季風南下北部轉涼降雨",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOeVgtajdUTEVid09TYXFLcGpNQ25kTzVIR2FhWDg5TzVoRThlemZPdWlja0JhWFdhMWhoeUdYRGhVRThGeEVPVzh3eVdSRTZXYnpzemI4eFRLOHp3bG9OMGE4U3RjVFdNQy1MMjVNeUFTVzF3dE1RS2NLQ3AzYTNWTDh2blY5X0ZndXUyOXVxT1pvNDZubFdCemJuYVdTYlg0NUJYWGl2OU1lVFE2enRJT1ZMc01tMGIwaU9sdWNpVWNENFhRWDQteFZvZHlFUXhKS2w1N0NrbUdmVUF5dEZQTGhlOEhXaU5JMUxoNUNjUmdYOVpmZHNUeXNTWC13NlFOWlBmYkM0UWZRNEwteDhic2piZ0lZaHFkTEJWSkFZRkR1ekwtZU50S2Rzc2t6ZTdvRDNVTzd0QUdObXpKUThvV1g2RUxWektFNUF3c3FLRG5mLVlLeG8tMEhndjlUT1JhNTdfX1VsT0tmckZZQzBaWkFFSkQ0VV9VWmJ3UU9PNGV1cGs?oc=5"
+  },
+  {
+   "title": "美軍65年來首度處決軍人！胡德堡13死凶手伏法 美記者曝光行刑過程",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyWjJiX3JfY0RDbTkzY2xUeEI5ODhEMUpQWkpZaVdXNENzbEMta0lLN2l1czZkSlk5bWlGT3RydTF5TnpuVWtoZFF6d1JFREJY?oc=5"
+  },
+  {
+   "title": "太巧合！花蓮5地游淑貞、張峻「票數相同」　投票所、票數曝光",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBscGZHbHlFVVJxN1BhQjNXNkpKN1lDM3lCdmRJRklFYUs3VkozM2JPZWJ5YUE4WHlrcnlfRnZBVm94XzJkYnlhY9IBTEFVX3lxTFBBNGdVVWFYNVp1Sjh2TjdEV3NZSHFMbU5Ca1R5T29obDhfS3ZKNW9ZQjJKejBQOGtFbFVaRUFHUlN0aTEtblpjOUJTTU8?oc=5"
+  },
+  {
+   "title": "藍委Threads號召入黨改革奏效 黨務人士：選後不到一周線上申請近千筆",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jcWlVZGt2SHRUZ1A5OE9fbWFVeDRDR19pVXhGQzJCRUlINTFOaFhnb2RRdFVTYkY4WHA3aGtzR2hfNklvc0JSY1JyYklsWWw5Z2hB0gFYQVVfeXFMTVRINFZobDBuRkdFeVh1R1NqT2FwdXcyVU5BelU2WW1LY2NVQkpTMUNLRGw2Rk5WeFhMMkp3M2U1Y3BLVV9hcFpEUG1RLVIzSkxKOW5yaFc1Tg?oc=5"
+  },
+  {
+   "title": "11度「不副署」阻止1兆支出 卓榮泰說明心路歷程",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3MTRfaGtVTDF3c3RDeS1JX1pmT1Z0V2EtRDJqaW5RYVRaNzVLdVVlTG1KQ2lwaVBlT3lHVVVfNHg4UVFjSnJNMy1oWDh1c2txaXQzblZJU3VXbGVhX0JYU21SUmFzS1AxQlHSAW9BVV95cUxNVU5NWFpmTVhydGtRemphY0Y2aVVFWWlDRndjVC1DbjRhOG51Q3ZuekgtbFVNcHQ2VnlVa3ZzOG1zdW1CbWZmS1YtM2dmbUFkZnpPUmdMV2RGNU1zeHgzaTliSTM2NnJVc041dEtZQlE?oc=5"
+  },
   {
    "title": "黃仁勳缺席台積電美廠動土！魏哲家：他派輝達團隊來了",
    "source": "鉅亨網",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2SHNLS044VWVkSTFVUFRSYnoxXzE3QUQwYlJhRnNOX0lrTHV5b0FfWGJIWTM0QTNYaVMyTFZuS3hvTmJBa0Z4Mzc1eXlHdFk?oc=5"
   },
   {
-   "title": "蔣萬安進場使用蔡英文出場樂 綠營要求3點",
+   "title": "選務出包？林口撿到北市大安區選舉有效票袋　新北議員李宇翔：太離譜",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fdXpkZFMyVDE5ZzJCdWQyMHlWNjhOaTZpU1hUbjg1QlNvVnFQaWpoZVdISW1xNmFlQWtXZzJjUE95SjJ0ZS00d9IBTEFVX3lxTE5IeHV5M2RaMmdhcTlBQ0YyYzNlblEtaHlHSnlTNmk4bDJJdHRkQTVobTNhVjJYUFFBTWwzUzVFUVhENU1zektYcmFSUms?oc=5"
+  },
+  {
+   "title": "國民黨用「奶昔大哥」宣傳入黨！他傻眼：麥當勞的法務在路上了⋯",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPU284S0VJRHhHUzluRERqeFhVTjRGUFJnUVR0aWdtd1dORGlRUS1hTEJaekZKN3NnWGpFNDRBZVh0elNkdDNyVW8wc1BvamJIT3FKWmdLNV9sbDQtM1JiWXFseUpfV2RGNEY0VFFIS0hNQnRfTDlEai16MFczNzlKcV9QQ1lzbUpPUVpMRTNsTHdlenNNbmlXZnhudm5XelItMDB2cjlial9JSXdlSXNkM3Y0Z0FTanNQa3JNUFo4aXpSQ0tONlNjWkYzcDduUzJxdzBUMUI2OTZDY0RIaW1XQXhPeUdTczlRX3MzMFlYVUtlYmFwTmNVT1VKTGJ5VWNKN3VkY1JUbVpvUDN3LWpna0Z6bXcyRTRjMnlXYzk2SXY4VkkxeDQzVTl3T3Z3Zw?oc=5"
-  },
-  {
-   "title": "台中嚴重酒駕車禍！逆向撞死超商女店員還拖行 酒測值高達0.95",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2X2gzRElLa0dyNUFzOVdYVVNsVFVLN0Vub3JlUWYzMTZWbk9neVNKN2t1cHRYM1NZQlM1Y2VneFVLV0RUSGZiZDlsblM3MWZv?oc=5"
-  },
-  {
-   "title": "天氣》周末最大溫差14度！下周降溫、雨一路下5天",
-   "source": "中時新聞網",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04NTR4eU8wS1NhdVVlNUg1VHVhS3BjY2lZQ0N2ZVFzTUpmR3p0aF9hQm1wZXNkbWJNWmVlaGZsbF8tTmsydy1zcklFc1Qtd3R1V3g0SFVmVnlHaUJJVFoyQTlKV1F5OFdHU2FFbXN3?oc=5"
-  },
-  {
-   "title": "別搭台鐵！區間快車扯落電車線卡在永康站 南北雙向不通 恢復時間未定",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yWW12MHFIdEt5Y0RpNV9zRXJkWnNCazdsMHBpQnFORkVJZHd0NzRJbWlwOWg1dUJTOUxDbTNqUFFjUUJLTmlIQUtJUHFhSXJZ?oc=5"
-  },
-  {
-   "title": "快訊／張峻得票數增加了！游淑貞花蓮縣長寶座會翻盤？最新票數一次看",
-   "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlMU1OTFluSVdlaU9pSzBLQ2t3WW1fckpWSEx6MUdVYWxoTEY4aEtUejVZbzkyZmd5UmJuZ014TldhTzhSVDJ6ZmZTeU1WbVFy?oc=5"
-  },
-  {
-   "title": "若劉建國確認當選縣長 張麗善代藍出戰立委補選？「我負傷累累」",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOd1E1TVN2SDRZN3EzaWg2eXpRdGM1UWNmMHRQVm94NHhrNVhtOHFmN29vYnF2aDR6WVMtR0ZMUTM0ZUhidnpibWd0RDdnN0t2SmVPWjNab0djRWo5Y2xnQ25nbXpjSkhXTnNBUDhRX293aEZaU2R1cGlVc1d3TnVaMmVkcVZ3OElMdGZUUGNvVnJwWmhhOFJGSm9QcWJrbHJsQ3RLQkVYMkgteExLb0NqQVJtNDA5ZFowSkJod2dld0lTc2xXQjdELVZxNTEweDJBelZVdUFLa01BOUd5UjV3RDN5VzBmU2dIY2YtTEtRRE51dkZhYW15djA1TWg5VjF3VkZWQzNpZG1PZllyYXlDQ3JHMnBNdG4taXhOa1NNdHJESEt5UEZYUTFvSFplTlRoVlVtblJuelNNSktKeFZrenZXWHc0MEZDMlJ1bGZPb1VGS3RUYm1FMFRkNFRza1BrUVhUdW9MTlJ3eWRLQlM2MVRwOWM1NzFQTUJVaUZ5MGhhQWVidDFqMmV5dXB1UQ?oc=5"
-  },
-  {
-   "title": "接國民黨團總召？被點名「親征台中立委補選」 盧秀燕1理由表態了",
-   "source": "鏡週刊Mirror Media",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6bXdGbEFvSDF3OEhXblV1ZXY5SjVuMjg4d2g0R2tERzdLd0JUOHhPLVk5dS1Sb1BLWkVuaHRnVlUtMjNnZzkxTElyRHFxT3NuU1dUeFRmTXdZbmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWVBGVWxwQTMzaGctUGo1VWpWSDNNdFNGekQ4S3VTYXlGWUhSV2RzWlowUFhkbHZGSk5iTXBJQ3FjcHhTYXVqUWtTSkJvTEMwWGlJMVlsOERJbjBhOWk3VldEejg2VW1HYTNiOHM0ODlTZEw1cXhScmtvWnEyM2ZJbnJGWXdBTmJtTldnWWRyUlhZYUx2ZGFYNEQyOGUtV2ZWLVB4RDZwcnRhUnQ0eHF2REd4Y0hJVmw5LUtZcU9oWks3b1BzeXZYc3pRSk5WenhseTZzYjdabHY1MjBiS1gwT0VacWhEVmRqLU9ydmlsUDlFTjRFS2RfSlgzd1ZZenpqQW9JcWg5TDVrTHhVZXZzT3A4QjB4T3hlZkhpREZnSGZqeE40dDEyQXVXQzlMY09rTEYzdGhKZVJRRTRfRl92QkJGdkRKQ0t2akt2Y2VHTHdFQ2JjMjgzeGNVN1kxUmRNYURrRWRQS0dsbXRhNWxLaWZWT3VJa2pXbGdDTUhwX0YtSktW?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-05",
- "updated": "10:39"
+ "date": "2026-12-06",
+ "updated": "09:38"
 }
