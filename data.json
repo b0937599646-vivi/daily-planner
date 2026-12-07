@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "21–31°C",
-  "rain": "65%",
-  "umbrella": "要帶傘",
-  "summary": "毛毛雨"
+  "temp": "22–32°C",
+  "rain": "27%",
+  "umbrella": "不用帶傘",
+  "summary": "陰天"
  },
  "news": [
   {
-   "title": "明天天氣高溫上看34℃ 下周三起東北季風南下北部轉涼降雨",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOeVgtajdUTEVid09TYXFLcGpNQ25kTzVIR2FhWDg5TzVoRThlemZPdWlja0JhWFdhMWhoeUdYRGhVRThGeEVPVzh3eVdSRTZXYnpzemI4eFRLOHp3bG9OMGE4U3RjVFdNQy1MMjVNeUFTVzF3dE1RS2NLQ3AzYTNWTDh2blY5X0ZndXUyOXVxT1pvNDZubFdCemJuYVdTYlg0NUJYWGl2OU1lVFE2enRJT1ZMc01tMGIwaU9sdWNpVWNENFhRWDQteFZvZHlFUXhKS2w1N0NrbUdmVUF5dEZQTGhlOEhXaU5JMUxoNUNjUmdYOVpmZHNUeXNTWC13NlFOWlBmYkM0UWZRNEwteDhic2piZ0lZaHFkTEJWSkFZRkR1ekwtZU50S2Rzc2t6ZTdvRDNVTzd0QUdObXpKUThvV1g2RUxWektFNUF3c3FLRG5mLVlLeG8tMEhndjlUT1JhNTdfX1VsT0tmckZZQzBaWkFFSkQ0VV9VWmJ3UU9PNGV1cGs?oc=5"
+   "title": "台股40K保衛戰開打！輝達利空未散高盛送暖喊買台積電、世芯等7大台廠- 日報",
+   "source": "工商時報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wTWVSNWEzUjJjUXkxOEY5aW9ibTV5Wnd6VUJycFh0MTlvMGg3NmNCY3I3bkh5T1BtbFN6VFJicFlNVWZ5ck1zY1I1VXVPcXFKTFJNUUNIcktKWFhtM09N?oc=5"
   },
   {
-   "title": "李四川罕見講重話 ：政院不副署 立院可以廢了",
+   "title": "台中市長選舉13票所同票！江啟臣籲中選會調查 何欣純點名盧秀燕說明",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuQTZLREtBWjdOTXdBYUpWZUZqM0h2MGI5WE9YNGEwVTl2TWFjT193eWxhRUpLM0huNUZwN1A2d0wtWWVKckN6eDZOemFFWUhn0gFWQVVfeXFMTnBkY2pObDBDQmMwY3VLWnFhM3J0eElrbGhIaDRzZDg1RkRmb2ZyN1BUNVkyaXNaUnpzRVhXbkRmUGlOUkFRbU85UTlfSFdBR0pZM01iRkE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92eHFGdTI5RThSQ3JxajlVckwzRDluUXdDVlRaTGtNTmlwaHdtTVp1SFVBamoxMHR4U2dIUnRQLXNiWFV6TGRIa3F0bFhfamRjRy000gFYQVVfeXFMT2lBTlRveUFVN0ZxODI2RW84emc2c05GQWZkVW9oaFZnZFo5b3RXWk5QZ3FudENaTzBQU1FiR2ZIRUVmR19ycGZZX05sdzU2NkI3QkpfZ252SQ?oc=5"
   },
   {
-   "title": "選務出包？林口撿到北市大安區選舉有效票袋　新北議員李宇翔：太離譜",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fdXpkZFMyVDE5ZzJCdWQyMHlWNjhOaTZpU1hUbjg1QlNvVnFQaWpoZVdISW1xNmFlQWtXZzJjUE95SjJ0ZS00d9IBTEFVX3lxTE5IeHV5M2RaMmdhcTlBQ0YyYzNlblEtaHlHSnlTNmk4bDJJdHRkQTVobTNhVjJYUFFBTWwzUzVFUVhENU1zektYcmFSUms?oc=5"
-  },
-  {
-   "title": "又有詭？花蓮5投開票所「同票」 張峻總部：將請律師驗票時注意",
-   "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41c1Uya005YW5WbGh5Q1AzbUlONDRKSDRFVHkyWmVDUld5Q092TnlFaV8tc1BoUVl2YkdqVVU5VjRCXzVoWlJ1QURZMFR2QU1wdk1lOF8zOEF4WG9hYzV0NlhJWTVhWHRqZ1HSAW9BVV95cUxQUFFTX1BKYWpFeHRtR1F1anpGY0MxMWt2Z0s5NDNpNTMwZUZ0ekU5UjctT1ZJNUdZcmN3Y3VSVTVHNGM1a2hOcmlrVWtPT1ZoNHJFSEo0bXU1RWozZ2RWX2VpZ3M4WVRLOHlxUjQzR3M?oc=5"
-  },
-  {
-   "title": "美軍F-16墜毀荷姆茲海峽！伊朗稱是美軍誤擊",
+   "title": "花蓮縣長今重驗票！他大膽預測「張峻兩大劇本」",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxONFN6ZkwwVk9kNVU2RzdqT2ItMGFwUWd5OTB2WW9tcGdpbXd6ZTJtR1FKc0J2R3kyc1dJbVdlTEkxZzM3LU4tcXI1dHduY212c2F2VThkMmFoUGxBQzloUjN2N3JMZWdwVEE1TjFibktjdzFQc1RKandJLTNmOGtnQjltR2V3a25iak9uWHU4OGJaRUVyVkZQRjZaY3QwNERWamtudDZKOXVLeldJalRsS2thV3pJX0tzR0JZc3ROblVFYjBmMzB5blRvNFZUY0NwWEEtZkc1U2JfU180aXdLSWRaWFMwaGdWX1lxbHk5MERsTEtMQTdwN3lKT1N3N0ZUQXFZQ0RhcUE4M05VME1uNThuaDFkNjNXUklkMUh1ZXZlX2NtTmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOREJWZGdKVWNsUTA3NXpQNnR0NW93cjVrTTBwNkZoUldxdHNSeE13NEFiSm84a1hBNTE3dzNrSGxSVjdsay04dTgzMnR3VEFRLVBnb3VPdDg4Q1ZIMnU1c0VQREh2eVpKd2NacnpkbHpZSmdQRi14VlVhWkRlQURBd1ZFa0Y4aEt1d3A4SUd5OGhhZ2VhSkNITDFTWjZPdkxabUhwWEhNODlBRFROQXRtRDMzWlR4UVhiSHNmT2pUd2lMRWNRYm90Qlc5RmtPWEJJdThCak11RE94bmphUkUwQUJVTmh1VnQtSGpkQ0M2dXRGT1gycTUyZGZIX2hVS1hhN283MkhNdldkWGxWb0d3NGxJN2RPS2h4OUpXZFZpS3VaQTBEdlMxa1hKZFJzRUlWNXBwS292cTVBdw?oc=5"
   },
   {
-   "title": "藍委Threads號召入黨改革奏效 黨務人士：選後不到一周線上申請近千筆",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jcWlVZGt2SHRUZ1A5OE9fbWFVeDRDR19pVXhGQzJCRUlINTFOaFhnb2RRdFVTYkY4WHA3aGtzR2hfNklvc0JSY1JyYklsWWw5Z2hB0gFYQVVfeXFMTVRINFZobDBuRkdFeVh1R1NqT2FwdXcyVU5BelU2WW1LY2NVQkpTMUNLRGw2Rk5WeFhMMkp3M2U1Y3BLVV9hcFpEUG1RLVIzSkxKOW5yaFc1Tg?oc=5"
+   "title": "以色列政局重大轉折艾森科特成功組閣尋求信任投票取代尼坦雅胡",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sRkVmVk0waVdLNXp3eVpGQXhHcU1LVndSNVdkeV91MnYwaVRsZzFHUGlTbnFxdng2NjZJRndPaUJCb0lHWE1vMXVLOXp1dGxBUllIdnc2N1JMM1JrRk1Z?oc=5"
   },
   {
-   "title": "國民黨用「奶昔大哥」宣傳入黨！他傻眼：麥當勞的法務在路上了⋯",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQWVBGVWxwQTMzaGctUGo1VWpWSDNNdFNGekQ4S3VTYXlGWUhSV2RzWlowUFhkbHZGSk5iTXBJQ3FjcHhTYXVqUWtTSkJvTEMwWGlJMVlsOERJbjBhOWk3VldEejg2VW1HYTNiOHM0ODlTZEw1cXhScmtvWnEyM2ZJbnJGWXdBTmJtTldnWWRyUlhZYUx2ZGFYNEQyOGUtV2ZWLVB4RDZwcnRhUnQ0eHF2REd4Y0hJVmw5LUtZcU9oWks3b1BzeXZYc3pRSk5WenhseTZzYjdabHY1MjBiS1gwT0VacWhEVmRqLU9ydmlsUDlFTjRFS2RfSlgzd1ZZenpqQW9JcWg5TDVrTHhVZXZzT3A4QjB4T3hlZkhpREZnSGZqeE40dDEyQXVXQzlMY09rTEYzdGhKZVJRRTRfRl92QkJGdkRKQ0t2akt2Y2VHTHdFQ2JjMjgzeGNVN1kxUmRNYURrRWRQS0dsbXRhNWxLaWZWT3VJa2pXbGdDTUhwX0YtSktW?oc=5"
-  },
-  {
-   "title": "雲林驗票「失蹤選票」找到了！張嘉郡、劉建國誰危險她爆幽靈人口暗流：一票5000起跳",
+   "title": "明天的天氣/冷空氣這1天來襲！「低溫狂降剩15度」濕冷轉雨連下5天， 下週天氣一次看",
    "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KVmFrc2U5SzcyMzRfLUt4aXVIMFpMYndHY0hwWWpFb3NCX2ZZcGkxRVA0NFdBZTBqWmlxQmg4TWhka0s3Nkl3TTh1XzlnUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JM1RFYy1oRG5IOWpLdGl1OXdQM0JhUk9EVmJJOG0xVW9uQTRRU0RfbUpYeHY3a1RIeEdtSlNEcTdYZ2EtN1ppY2ZTMTdvZ3Mx?oc=5"
+  },
+  {
+   "title": "成功市場改建案曾得獎！苗博雅駁電梯「風水說」：沒看過透明香爐",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wNG5oaUdSdGp3ZDI0aWd1anVtQmZZMnpwczVSM0hTWFdiZEwwSi1LZ3RISktQT0xSMmhaRm1JVUtXbDBpNXdENFprZ1lTSmJ1dkJjRk0wLUlSQ1Nkdk5XN2pZV3dZWFdJVnfSAW9BVV95cUxQYzZFbG1WOWc1ekMtSjRvRE9JYWNaMmtDdTJtdFk3OS1wWVR0LUtONFFYVjh0dkx4d3FhU3N3RGJCQWRtdmlETVVCZVpjVXYwZTg3WFREVEQ4X1E4TUxDUHNHWW9FeE9aamlDRzBlYnM?oc=5"
+  },
+  {
+   "title": "藍2028大選誰出馬？作家點名「蔣萬安」列原因酸：台灣政壇奇觀",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPck5tQk5YYUczUE4xZnVWeWxRUWFJa3B0OHJWZFhXQlRna1d2eGV6cXd5bEJJeDR4U2tCamVMc1NvQmZoVVRfYTBrSjROUVVfdFNXLUNuX3BNNXRiaGpCaFVzNVlVRHF4SW1QSDJCTjhxSjNNaEt2TGg0LUlpMVpUSW9BOFg5Ykdpa01DVzFIVVE4UGpweC1RdkZDZ0xIU1o0WTQ5akFuMlE2RklWWk04bnNmTDJybzQwV3pVZV9MZ3gySHlKQzlNU0QyU3R3Y0VQb0VJcnRXT2xGOUp1N3ZkYlQ0WHZrTTlxSWptYzF4cS1xVFgxeUdBREI0MXVkSVBDLTgtQnIwNnpMcm1WZUg2V3VVRTFvZFF4RkF1Z3RRek84bzVUbkR6eDdDZ2htYUtWZjZwVTNDS3FKNG85ajA4ZUJUQkdEWFlucnY3a1gyY29yUzlTNW03ZmlVZDJJek9uWDU3eS1mTXUxay1mX2hJNVhR?oc=5"
+  },
+  {
+   "title": "復刻蔣萬安泡麵竟接到本人來電！醫自爆通話內容 封他「政壇蕭敬騰」",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55UlFHVFA2NmN4X3hTdXpMUENHYl81Q3dzemxmOWd6UnZkSWVCOVhEUHd2SVM4U2NyTUJwRnpSX2hnM3RCdGZVZERMY0ZFazlL0gFWQVVfeXFMT0J0a2FSQlFCd1ZodGI0aFNBU1BhVnZIS0pITUtrblNMNXlYYnBtT0ZwZlBGTDNWZTIwLXhWU2NrRTQzTlFZalRxaW9LWENENnktN2l6OGc?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-06",
- "updated": "09:52"
+ "date": "2026-12-07",
+ "updated": "09:49"
 }
