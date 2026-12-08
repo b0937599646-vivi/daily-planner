@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "22–32°C",
-  "rain": "27%",
-  "umbrella": "不用帶傘",
-  "summary": "陰天"
+  "temp": "22–31°C",
+  "rain": "37%",
+  "umbrella": "可帶備用傘",
+  "summary": "毛毛雨"
  },
  "news": [
   {
-   "title": "台股40K保衛戰開打！輝達利空未散高盛送暖喊買台積電、世芯等7大台廠- 日報",
-   "source": "工商時報",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wTWVSNWEzUjJjUXkxOEY5aW9ibTV5Wnd6VUJycFh0MTlvMGg3NmNCY3I3bkh5T1BtbFN6VFJicFlNVWZ5ck1zY1I1VXVPcXFKTFJNUUNIcktKWFhtM09N?oc=5"
-  },
-  {
-   "title": "台中市長選舉13票所同票！江啟臣籲中選會調查 何欣純點名盧秀燕說明",
+   "title": "今起北台灣變天 吳德榮：周四降溫有感 下周一又1波更強但未達冷氣團",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92eHFGdTI5RThSQ3JxajlVckwzRDluUXdDVlRaTGtNTmlwaHdtTVp1SFVBamoxMHR4U2dIUnRQLXNiWFV6TGRIa3F0bFhfamRjRy000gFYQVVfeXFMT2lBTlRveUFVN0ZxODI2RW84emc2c05GQWZkVW9oaFZnZFo5b3RXWk5QZ3FudENaTzBQU1FiR2ZIRUVmR19ycGZZX05sdzU2NkI3QkpfZ252SQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XZDhUTlFSczZDTXJldHlQbU5DaDFJLVQzYnBrcl9qNUNVRFRXcWV5cHhJaDEwd2RsWW5JTkZsa1BPMlp2cS1jSnpGY0hJblcz0gFWQVVfeXFMTkRVTVMwLXYzUVp3TGc0MVdKY09hUm5xYnRWTDQyWEVOa1hMU1BnaERydm9RYlhDMHdPS3djRURSQzNZb00wZE91dk5WaHZNVmVRNHN4REE?oc=5"
   },
   {
-   "title": "花蓮縣長今重驗票！他大膽預測「張峻兩大劇本」",
+   "title": "馬英九基金會發聲明！曝職場霸凌調查結果",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOREJWZGdKVWNsUTA3NXpQNnR0NW93cjVrTTBwNkZoUldxdHNSeE13NEFiSm84a1hBNTE3dzNrSGxSVjdsay04dTgzMnR3VEFRLVBnb3VPdDg4Q1ZIMnU1c0VQREh2eVpKd2NacnpkbHpZSmdQRi14VlVhWkRlQURBd1ZFa0Y4aEt1d3A4SUd5OGhhZ2VhSkNITDFTWjZPdkxabUhwWEhNODlBRFROQXRtRDMzWlR4UVhiSHNmT2pUd2lMRWNRYm90Qlc5RmtPWEJJdThCak11RE94bmphUkUwQUJVTmh1VnQtSGpkQ0M2dXRGT1gycTUyZGZIX2hVS1hhN283MkhNdldkWGxWb0d3NGxJN2RPS2h4OUpXZFZpS3VaQTBEdlMxa1hKZFJzRUlWNXBwS292cTVBdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNcmNqNlJGeE03Ym1Dc0dkWHFBT3FlNDRHcHZHNGVSRHFTcWZHMWIwSnh6OEI3OWVtclRYWUJ4VjlQODlIOGhscWhaY20ycFpkX25NMG9DOExFZUlsRUp0dGxFX3h4UkNPdl82RXZEajdkdjZGR1AzejVsSUk3VmdHbTFtU1hMbUo3ZXFETnAxOEhfOG12LXM5OEV2QjBpUGpnMW9kSDltSHpSRnFmUlFzZ0YySWpDR0dPRml6U0xwLVAyeUF1QnV5ek1NMl9fS1gwaUNJLXVON204S0RHQkVYZHc3bWE5aEdZT0VMY3BRaXpHLWQ1dVpQQ3hRWVhxcVNUV3ZPTE80bGg3MFpjX3lCLV9qaEtsWk1udzlyZXZCVE4yZXFSclBhZUtoV3U?oc=5"
   },
   {
-   "title": "以色列政局重大轉折艾森科特成功組閣尋求信任投票取代尼坦雅胡",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sRkVmVk0waVdLNXp3eVpGQXhHcU1LVndSNVdkeV91MnYwaVRsZzFHUGlTbnFxdng2NjZJRndPaUJCb0lHWE1vMXVLOXp1dGxBUllIdnc2N1JMM1JrRk1Z?oc=5"
-  },
-  {
-   "title": "明天的天氣/冷空氣這1天來襲！「低溫狂降剩15度」濕冷轉雨連下5天， 下週天氣一次看",
-   "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JM1RFYy1oRG5IOWpLdGl1OXdQM0JhUk9EVmJJOG0xVW9uQTRRU0RfbUpYeHY3a1RIeEdtSlNEcTdYZ2EtN1ppY2ZTMTdvZ3Mx?oc=5"
-  },
-  {
-   "title": "蔣萬安自爆深夜致電找人妻　對方尪警鈴大作逼問「你是誰」",
+   "title": "傳國民黨本土派拱他2028選總統！蔣萬安：未來4年我都會是台北市長",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HN1VReG0wRGR0ZnpNVW9YanJZdE5RZVJGbG8zRGdLN3drd0tfTnRwV2N0YjBCRFVhTUprUUZyaWszYUU3Vkh5N9IBTEFVX3lxTE9GRGNmUGlXSVpoZmdYaXFYY09waXMwQklvT3JrdlZWQWNIc0RfNHVJaEFlMzVNT3ZJTUw0QkFsdlAtOHBRT1plT2otWW0?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqOG1LSUZyaktqQXRiNW1EdnRYa2tDa09uSHJiVFRWaDVhRmZoa0t5Q29pX2Y1Yk9YUUwydEZPSUpXNk9qSDhXdtIBTEFVX3lxTE04X0dTdnVReE1vOGVZMnVuQ2daSmdSV1ZLdmZiX2hHNmFqaVlQZ2prVUZudXZCZDBvaHFtcHU0VmNCcXBUS2VfV0FwNzQ?oc=5"
   },
   {
-   "title": "雲林縣長選舉今起驗票》 劉建國、張嘉郡選後同框 盼公開公正",
+   "title": "劉建國領當選證書突然被取消！中選會臨時放鳥 團隊錯愕：交接卡關",
+   "source": "鏡週刊Mirror Media",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0UU9TN1VlN1E3MFJZcTlHZmJteDdmN0hWd3dLVmFYaFdnbVluaWx3MVVObU9VaXdpR1NRNVpWUExyWF9lejJNRG5ETGxiTVV2RWd6bXFLRm5kTlk?oc=5"
+  },
+  {
+   "title": "川普稱美國政府若停擺恐被迫從亞洲等地撤走美軍",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0OTRMTXg2NzZUTWFFdlc1NnoyOUVEbjBTTVdzTFZacEh6LXo4emlaZVVhUHdwQXc5YUltOTRzSFhUWG1nU2xUWFY0anNPbFY2aV9kbGhqdFpIRzBnWXJr?oc=5"
+  },
+  {
+   "title": "普發2萬元不副署！ 藍委告卓榮泰瀆職 普發1萬最新進度曝光",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQVjBleGxUTnFKM3A2b0VaZXpsZ1Fxa2taN01Md2ZINk4tdUVlc29uSjVyckVtNVctemVlSDdkTFBGMnI3QzZVcGdtek1XdFY5Mm9jVko1X1RjeTRkaWFBeEw2WVhfalExbkxyb0MtN0w0ZTNodm13QUJkYmw5UGJ6YWV3N29mS1VuUVdENUxSTDRSMTQ1MkRlS0FoOHE2eS1pamJpMTV2c3FxdlplQkRvaVBibW1wWnJlbE1GRmpncmFGTHlBYkhmOEtqd1JFNkloQkdvRUNfdjVqV0tLNGQ3MlIyeFBJblJUaFViOTVid2dhSjVZakpYZmFMeEtoVEhiZkJtcjJjeTJaR3NyM3NBZGdfQmNtR2tTRmxDUUZhQkZ6UUdlQUFhR3lncGp2SkFWN1REdzVZTEtEaGRVbVlwTGtiRGZ4cjRBMGEtVjJJLVZMQ1Q5czAwcXd3dVZmT2kzU1FtWlJyWGFKVjV4Y2VfRXJlNGlodFF0TXlycnhyMUg?oc=5"
+  },
+  {
+   "title": "文策院爆職場霸凌！公關室主任遭控冷暴力、挑撥同事聚餐聊約砲",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xUlBzRHlLUktJSmJaODVlSHhzT18xMkZSY3FXQjl3ckdHaENvWFg3RDFwcHdub2o1a0w5XzRuUmJqeG1aMU1ON2dRSG5MTDEw?oc=5"
+  },
+  {
+   "title": "黃國昌喊「贏者正、輸者副」 林俊憲酸「恐嚇式合作」：國民黨準備買單！民眾黨帳單一張張來",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPT01yX1M0Wm9IcS13U29vRktQVHRIbGotMEY5V19UQ1liNUxtZzVYeVA4RmZud0p6ZW5oemh1aHNLaWVDSm9OZ0VUczZuYUhCS0dZS0FJMHhhRC1RcHNpeHJoUWxlejVKYnZCTmFrdk5DT2s2cVRoN2JWM3FmT1JucDZfSUh4SHVOMGRxbDYxWFFHYzlCcUZHYWVtNlVPdHp5VURvOEdDVHpZNVBLX0VxaW5OQlk2aE1NNGhnX1VGTDM2ZUNoLXdzVnUtaU92aUlWRzA4eEc2R29iZHBGX2ozTHJHVHdvUkdEOGJKajBGVFVRcUt2a2YtY1FSeHRTalJYN0swM1RFUUlnTlRuZ1ZDaUNnN0VNU3U4NmRXUzZBb0Rxb3pGd0VNczJLd3dOQ0dZcXJVeTdzQ3V2R01nZUYwUkdmVlJ5Ym9lYk5qU19WYURCS3lGQjEycHdmMTNKWVU1emNxd1lIelpHakFseVUtaHFmbkFXd2xMaTY2Y2VuR0x4Vms?oc=5"
-  },
-  {
-   "title": "快訊／蔣萬安市府突襲強拆成功市場電梯　還派50名警力居民怒抗議",
-   "source": "ETtoday新聞雲",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fS1gyemRxekN3Y3FkVWdDNENwTlc5RFJ2cFZMVURoX3p1bjZndzdTNFB1eWowdEh3M2xzUnQtVG9oRHJFaWFVZlNBZlk0cnlWWXpuTU1acGhqZG9HQWfSAUtBVV95cUxOSktLc2Naam1makVTU1pjMFBMYVlKTENyQ0NONjgzbkxfWFZQSzZjeDk2U2lGdkk1ZGtFUnVycEFmRFFiTGU3dUtBWHc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOZjAxbW5Tb1lnazBDazVHQlotdDV1MldwcTgwT2pYYWFDcVhYTU5XMGc4THdMRGZleF9HU0VPellpY0ZVQ1ZJUjhTMkZqR2pUaVdrMkRuN2Yxd0xUaFl5SWsxMXYzNkFaZXdTLUtDSHExSXJObFd4TmlOaUJadGNpZERhbHU5R25qN3BmclJmN0pUOU8zc0ZkdUN0NXdRNnRHZWdLdzItdWFydHI3cmFreXhua05LMVJiV0tIeHB4dndERUtuNDV2Z3BnOXdoRWFyS3c4UlEzeXVKZEJCZm1yUXNseENSU1JzWG12RXZHVXFYSnVPVTdTU1ozSlc2Tm40ODAxQnBhOVVPZEdEeFpHYXppOWVZYjhNZmNmWXkxWDFrSmE5ajQ0N1hYei1telNxaHVic3ZlSFhqODh1?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-07",
- "updated": "10:02"
+ "date": "2026-12-08",
+ "updated": "14:43"
 }
