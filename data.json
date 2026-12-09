@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "22–30°C",
-  "rain": "37%",
-  "umbrella": "可帶備用傘",
+  "temp": "21–31°C",
+  "rain": "82%",
+  "umbrella": "要帶傘",
   "summary": "毛毛雨"
  },
  "news": [
   {
-   "title": "今起北台灣變天 吳德榮：周四降溫有感 下周一又1波更強但未達冷氣團",
+   "title": "痛心華裔廚師遭未成年毆斃 林書豪轉發5D法則籲制止暴力",
+   "source": "Yahoo運動",
+   "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPWlRpdjJNTHE5WkZ6c1dQeXB6RERheG1zMHJjeTdJb0MtaVNDejFfZFBQeEplRkhCdW9HY3VCUkJIVjNvVmhOMGpNclRHdGZ5YWUycnlLdUV0eHowZC1KQ01nTVExSUsya0R0cnV5VEtpbFlDMkZtYUI3dU1WMGlSSnpuaWZQY2pacjVycktXUS1Qb21DRkZBWC1qNlRrc3ZuUFZRTW1iNS0ySjRMa043QjJtVlM1bWdXU2RVVXhwR0RKSmswTmNSRGtTSkwyV2daNzhPZHNnQVBwdktIeTJHYmduV245R183Y1pjaWV0QlR3R3RXc3RmVkZ2UzNMa1BlelktWlFKSUZwcXRtdUJXaXNXWDROeG5FUkV2ZlNUNDhLUzlsWW02RjVReEhaNE1aVV80OFhDbnRyUzFxTHpCcGNzQ0hrOTlXU09oWUJFVnBYMzNqTUtOZmRvVnBnRERrRUxPOHZIaXlVbGY1OHZPUEIwa2E3a0RVOTNhVUtYM0k?oc=5"
+  },
+  {
+   "title": "酷熱天氣掰了！今鋒面+東北季風挾冷空氣抵達 北部轉雨降溫",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XZDhUTlFSczZDTXJldHlQbU5DaDFJLVQzYnBrcl9qNUNVRFRXcWV5cHhJaDEwd2RsWW5JTkZsa1BPMlp2cS1jSnpGY0hJblcz0gFWQVVfeXFMTkRVTVMwLXYzUVp3TGc0MVdKY09hUm5xYnRWTDQyWEVOa1hMU1BnaERydm9RYlhDMHdPS3djRURSQzNZb00wZE91dk5WaHZNVmVRNHN4REE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wblMxdmp3QUtmdTJlRWQwSHZ6MUJCckRkVlBQVThHTGZGaU40NnNleXpPTElDV2cwMDh6bVVKLVVfRDhYWjZCMU9LRTliejNh0gFWQVVfeXFMTnFZQVhiaVUwbE5rMnc4azh3ZFRQSkwwbU9aZkhULXhhSTdsUy1WM0Z2WEFEN2c3NXozNUZCeDFTcHpIU2p1Q0tydzRTZ281NFFQd3NMSHc?oc=5"
   },
   {
-   "title": "馬英九基金會發聲明！曝職場霸凌調查結果",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNcmNqNlJGeE03Ym1Dc0dkWHFBT3FlNDRHcHZHNGVSRHFTcWZHMWIwSnh6OEI3OWVtclRYWUJ4VjlQODlIOGhscWhaY20ycFpkX25NMG9DOExFZUlsRUp0dGxFX3h4UkNPdl82RXZEajdkdjZGR1AzejVsSUk3VmdHbTFtU1hMbUo3ZXFETnAxOEhfOG12LXM5OEV2QjBpUGpnMW9kSDltSHpSRnFmUlFzZ0YySWpDR0dPRml6U0xwLVAyeUF1QnV5ek1NMl9fS1gwaUNJLXVON204S0RHQkVYZHc3bWE5aEdZT0VMY3BRaXpHLWQ1dVpQQ3hRWVhxcVNUV3ZPTE80bGg3MFpjX3lCLV9qaEtsWk1udzlyZXZCVE4yZXFSclBhZUtoV3U?oc=5"
-  },
-  {
-   "title": "傳國民黨本土派拱他2028選總統！蔣萬安：未來4年我都會是台北市長",
+   "title": "課金戰士破紀錄！沈伯洋直播「被抖內刷一排洗版」 網驚呆：看不到留言",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqOG1LSUZyaktqQXRiNW1EdnRYa2tDa09uSHJiVFRWaDVhRmZoa0t5Q29pX2Y1Yk9YUUwydEZPSUpXNk9qSDhXdtIBTEFVX3lxTE04X0dTdnVReE1vOGVZMnVuQ2daSmdSV1ZLdmZiX2hHNmFqaVlQZ2prVUZudXZCZDBvaHFtcHU0VmNCcXBUS2VfV0FwNzQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nVVI4enV4T0o5WlVEem55QnAzZmMtSU5GeUtFWlFuZ1RKNzA2UndsN29FYlZfWnJaZXk4ajNpV3BlbThKejFLMNIBTEFVX3lxTFBhNUFFWDJuMjdET2tGVmwtMVpxZWYyNTJjOWhlUF9RYmZvbERFdTNlNjF5LS1YNXE2UW9TNGhjamIxeXBnSzFtYmRQZ1U?oc=5"
   },
   {
-   "title": "劉建國領當選證書突然被取消！中選會臨時放鳥 團隊錯愕：交接卡關",
-   "source": "鏡週刊Mirror Media",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0UU9TN1VlN1E3MFJZcTlHZmJteDdmN0hWd3dLVmFYaFdnbVluaWx3MVVObU9VaXdpR1NRNVpWUExyWF9lejJNRG5ETGxiTVV2RWd6bXFLRm5kTlk?oc=5"
-  },
-  {
-   "title": "川普稱美國政府若停擺恐被迫從亞洲等地撤走美軍",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0OTRMTXg2NzZUTWFFdlc1NnoyOUVEbjBTTVdzTFZacEh6LXo4emlaZVVhUHdwQXc5YUltOTRzSFhUWG1nU2xUWFY0anNPbFY2aV9kbGhqdFpIRzBnWXJr?oc=5"
-  },
-  {
-   "title": "普發2萬元不副署！ 藍委告卓榮泰瀆職 普發1萬最新進度曝光",
-   "source": "Yahoo股市",
-   "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQVjBleGxUTnFKM3A2b0VaZXpsZ1Fxa2taN01Md2ZINk4tdUVlc29uSjVyckVtNVctemVlSDdkTFBGMnI3QzZVcGdtek1XdFY5Mm9jVko1X1RjeTRkaWFBeEw2WVhfalExbkxyb0MtN0w0ZTNodm13QUJkYmw5UGJ6YWV3N29mS1VuUVdENUxSTDRSMTQ1MkRlS0FoOHE2eS1pamJpMTV2c3FxdlplQkRvaVBibW1wWnJlbE1GRmpncmFGTHlBYkhmOEtqd1JFNkloQkdvRUNfdjVqV0tLNGQ3MlIyeFBJblJUaFViOTVid2dhSjVZakpYZmFMeEtoVEhiZkJtcjJjeTJaR3NyM3NBZGdfQmNtR2tTRmxDUUZhQkZ6UUdlQUFhR3lncGp2SkFWN1REdzVZTEtEaGRVbVlwTGtiRGZ4cjRBMGEtVjJJLVZMQ1Q5czAwcXd3dVZmT2kzU1FtWlJyWGFKVjV4Y2VfRXJlNGlodFF0TXlycnhyMUg?oc=5"
-  },
-  {
-   "title": "文策院爆職場霸凌！公關室主任遭控冷暴力、挑撥同事聚餐聊約砲",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xUlBzRHlLUktJSmJaODVlSHhzT18xMkZSY3FXQjl3ckdHaENvWFg3RDFwcHdub2o1a0w5XzRuUmJqeG1aMU1ON2dRSG5MTDEw?oc=5"
-  },
-  {
-   "title": "通勤族荷包縮水！北北基小黃明年4月起百元起跳 春節加成漲至50元",
+   "title": "普發2萬不予副署挨批 政院：歲計賸餘僅能運用857億元",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOSGpETEt5ZlZVTE94N0pVYV9rY3pyRmI1T0ZVMEtybVRCak92Y2ZPSkJxTnpHOGhoVzQ0ZTE1NDVpU2o2ZVBDMHdySGU1V203dmJPeEZIOTUwVkZReHNMampKSHl5TDg5Zm5RZk5EeFBEcFNMYUhMc0JWZTJCd055a3NVZG9ON2dNTnFXVDBpZ2RlRzBRaTJNR1RsdHBCdDRLRzlhSl9CaGpzclFzcDkzWnRLOFNweVJ1RFZWb0d3R0JDLWRyX2c3Qm1ZRDFRclZKVzJYb0t4cGFKQlZvSW9GYzNza0t2MlZqd2ljalJjcG9lVUE1eERWamhKNGVDWTYxZ1JvblVObU0wTmRjQ1Y1SGhHa1NJbzhhVngwczdSd2lkR0ZsV3gxaVl6azBVTGdnenVXZ3FId2RlX3RxLUxhWFdYNWNneGMzNTIwNWc1YTF1M1BDUnZoRG80akN0VEM4RU5WcVBUd3VMVDVYeTNGWVlZWjdDYlhoQ2dpX2xmYjd4VUpjanlEcjQ4UXZfWkh1WEdKT1hpNlRMNFpsUmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNUnFUWHk0Yjg0OXRnRklLOV8wbGFqS1g4WjZKbHhoWlpaWEpldVZUQmxfTG1IZ1NlMzJaajRlaWdNNVNiNHdBWjlreDFkQVBnQnpYRXFKanZxWVlUOFdsOU5HcUZMMEZKQmJKZ1JWN0N2NHVNd3pMRTdSemtBYnNDdjhLWDZPM1QyOWsxaTRURF9mR3hyQVRNZ1hQTDZ3UnFEaE81OF8teE9vR0V0UFhzSG5lMmFXeGpvQm9PTjFSSWlXZWJlQ1kxelBKTkp0TzBtQmMtMnVqSktxV1U5YkpmVFV2SVFwN09WRUdUQld2Z0FhaEZGelotZVhxaUlCVkRDa3JBbF9RRGZiM2c1YnQxNExUUnBMd0FySHhmU3JXalM4U2E4U1JtcGdnUnU1SjZ2a1c4WThuZ3g0dUtzOEdGM1ZXSFZJZ21lajhkbWJrVTFlc25hMjBEdDhtMXFTTkxlbnc?oc=5"
+  },
+  {
+   "title": "美官員與顧問團雙軌進駐國防部 台美軍事合作再升級 共抗中國威脅",
+   "source": "自由軍武頻道",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1S1dkRU9iUm1vU0gxSjhDcHdLRzN1VUdkXzUtTVRrM1cxWTh2M0I1Y183Y3dGSGRMdnNQQzYxYTVRb1pMTVpuUXNQUER3ejJnajJXNjI2czdua1BGTDQ2Ng?oc=5"
+  },
+  {
+   "title": "核電公投過關「重啟有望了」？龔明鑫鬆口談：核能綠電可以並行",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNa3d5VmJ4dXRHNHNjYTM5VWlxb3ZtNGthWlExTVRfeEdieVVXTGRkM0FtbTdGZWF5UDNtdnZDbEtWeW9WVGV1TUp0a3F5cmxObl9CV0hLVEtwX3lSV25JNTkwWHlPVzBQOTJCNnhNejNHdmJUTkJVOG42OVFjZ3ZBQVFqNmtGMnhqM1hUTWJuWkkxQkZfNDVWR2lYcTB6U0VzNGtNTC1jRW5GV1B0dG9qaFhJTVRkdzU2ZWVuVV8xMDVBUlZoMlhZNG03M0NKZm5QZnczMktDRFdVWENKMklpLU0zckN4cGxvNE1IUmFMTHd1UmdZeTc4eExNcEtaSG1JN1luM2tWcXJYanhnZnBhaUVqTU5HVWhfUFFwM3RrX1dwck1NaFFtY0pwY2VMcXBlWmRLaDNGTmgtVDZVaFRqNGxLVkZlU3Q3QzJZSG9xcXRrR05sZElFXzZaMVdXTHJycXI2d25qdkdOMkdaWWhsbWp6dnRvZjV4d0t5RnA3eWlETEV3Vi1RTlY3VG1wMW9iWGtSc3VpZDlpbUFwc0JfWDBiaS1tWWNFTW5WdDhQbnItN1dZUWNJ?oc=5"
+  },
+  {
+   "title": "何欣純籌組小內閣！傳衛福次長林靜儀轉戰「台中副市長」？石崇良回應了",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vQ0dmMWFacUJlbFZVUjJjQUNwZnRwWGZrdEM4a2l3VEFaUjZnQ1FNVUJjSFVPUTVMcVdhUzBZVGpTWWZWSHV4MtIBTEFVX3lxTFBhbXdJRjROTW1VakR6bEZhM1J2QmY0THVXam1Uc2FuTHA2ZTBrWEJySDZZZl9NRDlRVmdtM3cwbWN0ZGx6MjhmVm01emE?oc=5"
+  },
+  {
+   "title": "獨／雙城論壇敲定！上海副市長率團時間、備忘錄和可能參訪點曝光",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50TW96ZWRuWGlJYXV3Mi05bVpPdmgtN2NkM1d6NzJrOTFlRDdROUYyLXo0aThtbnpCVjhCSGU0bEFKazZjeWt1eUVSdmdlT0pa0gFWQVVfeXFMT0lhOFFXTjQ3Q0ZNeGJwblNHRjlnRDBrQ1Q1d3o3RW56UXp1UkpRWk4xbnFtdDBIV3hwM054QjlSTERhVnJ6Q2dUMVg4MVJjb1ZrNkE2THc?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-08",
- "updated": "14:53"
+ "date": "2026-12-09",
+ "updated": "12:43"
 }
