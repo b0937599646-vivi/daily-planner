@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "21–31°C",
-  "rain": "82%",
+  "temp": "19–24°C",
+  "rain": "98%",
   "umbrella": "要帶傘",
-  "summary": "毛毛雨"
+  "summary": "陣雨"
  },
  "news": [
   {
-   "title": "痛心華裔廚師遭未成年毆斃 林書豪轉發5D法則籲制止暴力",
+   "title": "NBA》梁傑財遭暴力攻擊身亡 Simmons成首位發聲球員",
    "source": "Yahoo運動",
-   "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPWlRpdjJNTHE5WkZ6c1dQeXB6RERheG1zMHJjeTdJb0MtaVNDejFfZFBQeEplRkhCdW9HY3VCUkJIVjNvVmhOMGpNclRHdGZ5YWUycnlLdUV0eHowZC1KQ01nTVExSUsya0R0cnV5VEtpbFlDMkZtYUI3dU1WMGlSSnpuaWZQY2pacjVycktXUS1Qb21DRkZBWC1qNlRrc3ZuUFZRTW1iNS0ySjRMa043QjJtVlM1bWdXU2RVVXhwR0RKSmswTmNSRGtTSkwyV2daNzhPZHNnQVBwdktIeTJHYmduV245R183Y1pjaWV0QlR3R3RXc3RmVkZ2UzNMa1BlelktWlFKSUZwcXRtdUJXaXNXWDROeG5FUkV2ZlNUNDhLUzlsWW02RjVReEhaNE1aVV80OFhDbnRyUzFxTHpCcGNzQ0hrOTlXU09oWUJFVnBYMzNqTUtOZmRvVnBnRERrRUxPOHZIaXlVbGY1OHZPUEIwa2E3a0RVOTNhVUtYM0k?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNSUsxRFNPZmRKVkJLc1FRYTRfMG9nS1Q1dDdLUXpLeFJ6WlNPalJnOHh6R1JDbzRoRUk3bEdnaUwyTU5FXy1PYnJfQ2ppMVdqbnVSdk15dllyNV9VUGVEa0c2VTl2YjFMQmhVLWdCbXlid2o3dEpEZGhWNG1XUG5yQmJPRGk2SkYyRVo2SXppd00zUVpyS1RZa1ZWakFBTDB1SlpzMjBRbjNsS1hicC1NVE03cDctM1ZuSjI4S0R0cW4xbEU5Rl9rN29md1RPaDMtOURyM3VibE1CSzZsR2dpaWNLLWxXOUxLZUZWdGs0U3pxUG9paDRSTjBpV0w4N3ZYUjhhbjgteGtLcnk1TDlzOG1NOVpEYkhUMjEzRV80N24wZ3I4TDlPclcyb243OWJXOS1venRlaFU?oc=5"
   },
   {
-   "title": "酷熱天氣掰了！今鋒面+東北季風挾冷空氣抵達 北部轉雨降溫",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5wblMxdmp3QUtmdTJlRWQwSHZ6MUJCckRkVlBQVThHTGZGaU40NnNleXpPTElDV2cwMDh6bVVKLVVfRDhYWjZCMU9LRTliejNh0gFWQVVfeXFMTnFZQVhiaVUwbE5rMnc4azh3ZFRQSkwwbU9aZkhULXhhSTdsUy1WM0Z2WEFEN2c3NXozNUZCeDFTcHpIU2p1Q0tydzRTZ281NFFQd3NMSHc?oc=5"
-  },
-  {
-   "title": "普發2萬不予副署挨批 政院：歲計賸餘僅能運用857億元",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNUnFUWHk0Yjg0OXRnRklLOV8wbGFqS1g4WjZKbHhoWlpaWEpldVZUQmxfTG1IZ1NlMzJaajRlaWdNNVNiNHdBWjlreDFkQVBnQnpYRXFKanZxWVlUOFdsOU5HcUZMMEZKQmJKZ1JWN0N2NHVNd3pMRTdSemtBYnNDdjhLWDZPM1QyOWsxaTRURF9mR3hyQVRNZ1hQTDZ3UnFEaE81OF8teE9vR0V0UFhzSG5lMmFXeGpvQm9PTjFSSWlXZWJlQ1kxelBKTkp0TzBtQmMtMnVqSktxV1U5YkpmVFV2SVFwN09WRUdUQld2Z0FhaEZGelotZVhxaUlCVkRDa3JBbF9RRGZiM2c1YnQxNExUUnBMd0FySHhmU3JXalM4U2E4U1JtcGdnUnU1SjZ2a1c4WThuZ3g0dUtzOEdGM1ZXSFZJZ21lajhkbWJrVTFlc25hMjBEdDhtMXFTTkxlbnc?oc=5"
-  },
-  {
-   "title": "美方駐台軍事顧問編制擴大 國防部今公佈9394萬「聯合戰力發展案」",
-   "source": "自由軍武頻道",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tbzcwdUxVeDZiUl9acTdiYnVBX1B0bVdyaTlYb09PM1dHZWFSZENWdGxzZHE1YllsR2ZRM2ZoZkFSSjFWWTVyQWtuQW5NbW9NQjFIcXFDcjlfYXhGQWJIVdIBZkFVX3lxTE14bXd6YkcxMkJHaUdmbDBYeHM2M25DakpmMjJZZjloNFJISk5odFF6NDZQTVdqOUlQNy1SQm1SX3J5Q0VqTlhHajlZUVpNOXczT1RDc1hQQk5qNVRVQjJYMkJPVG8wUQ?oc=5"
-  },
-  {
-   "title": "驗票完成12％！雲林再爆張嘉郡、劉建國5地得票數相同",
-   "source": "NOWnews今日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01MnNJMjYwT1JZaGVqYW1NWnpMdDdKUzNieDJGZzY3dDQ4bDZudGt6azVLZ3hHOGdHNW85cFJfQWhldEVmY3pkaUpXelfSAVJBVV95cUxPMlppbEo2UHFkMUI0SDRUTEY5YnRhckVBT2xvcmRmeWpJU05RbHN3RkdNWmw1X3I5ZGlMcVByaWZkLXdsR2xaOU1yRFMwcm9NZElB?oc=5"
-  },
-  {
-   "title": "課金戰士破紀錄！沈伯洋直播「被抖內刷一排洗版」 網驚呆：看不到留言",
+   "title": "2縣市大雨特報！雨一路下到週六　專家估：下週「大範圍強冷空氣」南潰",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nVVI4enV4T0o5WlVEem55QnAzZmMtSU5GeUtFWlFuZ1RKNzA2UndsN29FYlZfWnJaZXk4ajNpV3BlbThKejFLMNIBTEFVX3lxTFBhNUFFWDJuMjdET2tGVmwtMVpxZWYyNTJjOWhlUF9RYmZvbERFdTNlNjF5LS1YNXE2UW9TNGhjamIxeXBnSzFtYmRQZ1U?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OSWh4dHpDTzctcE5WZTdmYVZrQmxPLVJSZXdNZi16YzlDNUNhY1RIdFdsREFmUXdHa29VTjNaNFM1WWNsYjBpWNIBTEFVX3lxTFAweFdqUDZRdFN3NGtlUTJMUmEyYktnTVlJeUh4b1BvdUFJMFp1VEhGdUgzYklnSkJLSllEdERaaVkyWnhiSHludElDTkY?oc=5"
   },
   {
-   "title": "獨／雙城論壇敲定！上海副市長率團時間、備忘錄和可能參訪點曝光",
+   "title": "行政院修法刪非核家園、專家指3原則入法形同具文 曝下一步重點工作",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50TW96ZWRuWGlJYXV3Mi05bVpPdmgtN2NkM1d6NzJrOTFlRDdROUYyLXo0aThtbnpCVjhCSGU0bEFKazZjeWt1eUVSdmdlT0pa0gFWQVVfeXFMT0lhOFFXTjQ3Q0ZNeGJwblNHRjlnRDBrQ1Q1d3o3RW56UXp1UkpRWk4xbnFtdDBIV3hwM054QjlSTERhVnJ6Q2dUMVg4MVJjb1ZrNkE2THc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96dmlVTXpVQTdMRW9ibzRHbUktcFZoem5oMlJXV3dyM1FmM194RDV3XzRBanBIYjVzbmlzbDNILWkzcTg5U21hTjcyeEFfNVFj0gFWQVVfeXFMTS1uWmctRjZOYlp3ZUFMSl90SEVremZ6Slh2RTFZb05YRUdETWFoOUN5NnVHRUtOSGlhdnVvM0tuV1l1LTRnYWRrU2tfZ1l6VmZGLXJtVkE?oc=5"
   },
   {
-   "title": "核電公投過關「重啟有望了」？龔明鑫鬆口談：核能綠電可以並行",
-   "source": "Yahoo股市",
-   "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNa3d5VmJ4dXRHNHNjYTM5VWlxb3ZtNGthWlExTVRfeEdieVVXTGRkM0FtbTdGZWF5UDNtdnZDbEtWeW9WVGV1TUp0a3F5cmxObl9CV0hLVEtwX3lSV25JNTkwWHlPVzBQOTJCNnhNejNHdmJUTkJVOG42OVFjZ3ZBQVFqNmtGMnhqM1hUTWJuWkkxQkZfNDVWR2lYcTB6U0VzNGtNTC1jRW5GV1B0dG9qaFhJTVRkdzU2ZWVuVV8xMDVBUlZoMlhZNG03M0NKZm5QZnczMktDRFdVWENKMklpLU0zckN4cGxvNE1IUmFMTHd1UmdZeTc4eExNcEtaSG1JN1luM2tWcXJYanhnZnBhaUVqTU5HVWhfUFFwM3RrX1dwck1NaFFtY0pwY2VMcXBlWmRLaDNGTmgtVDZVaFRqNGxLVkZlU3Q3QzJZSG9xcXRrR05sZElFXzZaMVdXTHJycXI2d25qdkdOMkdaWWhsbWp6dnRvZjV4d0t5RnA3eWlETEV3Vi1RTlY3VG1wMW9iWGtSc3VpZDlpbUFwc0JfWDBiaS1tWWNFTW5WdDhQbnItN1dZUWNJ?oc=5"
+   "title": "半年內7教師離世 朝野立委要求教育部專案調查",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oNjlEQWVsUldMM21HcjR1NkprdXMxalNwYTdRN08xd0hESWJXQ0dzVDNZWEVTODNLaktKNTFaNy1zcnZITlY3ZG9GUjV6bVYxaTZwcU83YWZxdVZPQWs0RkFzQVM3NERVNmfSAW9BVV95cUxPcGRMWDUtcnlhU05YZDgybHVjMnRzQnZ0eFdueU1RMWw1NFh2LVB5RnQtc1ZwcHpLakdaNERmdkplZy05SFlhQ0RUQnV4TThVUHpnYlh1akJ6OVZmRkRWanRXelJtS0JTenZBVXViY0U?oc=5"
+  },
+  {
+   "title": "「下次不投給沈伯洋！」家長朝聖直播反崩潰　釣出本尊4字急安撫",
+   "source": "NOWnews今日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85RmlXaDY4b2RoZmRvWFhoY0lfY20zdFJqVnBtU1EzU3gtQXVRTlNWdVktc0FkX3BSNmVpdk1fME5GQkpyc2tqdURONkfSAVJBVV95cUxNdENrR0FhcTdtY3hNcnBxZDRTTmdHd0p1QzdkemVlN0NpUHI5anhCSmNIdE92ZkdNeE1BTklaMHAxT09lZzRUMVdmZ29XaTJ0YTFB?oc=5"
+  },
+  {
+   "title": "不是鄭麗文、黃國昌！2028藍白合有新人選？媒體人點名他「殺出第二條路」：黨籍不是問題",
+   "source": "風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhd3A0Zk81VGxLeXZ0cXdKN0VRU3I5bzhjRm52Rkxxd3lsc2lBOHhLb2U2ZHlyUDF5MkRfdXVMd1NtcWtrNVZtYkp1SWV0UQ?oc=5"
+  },
+  {
+   "title": "張忠謀上 Podcast 不認為台積電是台灣矽盾 強調不會介入地緣政治問題",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xNEZucmZyb3I4SlFyLWJaYTMtUndIajhsNVRSeGVWYkpJN2NyWk02UFdZS2lYOEJwaENmT1RBVEZVaTJwa0o0dVMzalpXWjMwa3Jnb0JhY2pTUdIBX0FVX3lxTE1SVjYwV1cyelN2bDM0ZGtBM3VMUm5fZUdRblF5S3BLREttV3ZaV2wwMXJQM1I4aDNsd1hmTk0zTE9sOGh3TTA3dEZ1anE1UXRiY0paOFBiUUpSOU1tajNF?oc=5"
+  },
+  {
+   "title": "陳亭妃妹會投入立委補選？林俊憲：要看「對黨忠誠度」",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhVl93ZGswZkM4dkxLTTNjNnNjd3FLMmY5MmlIT25uX0U4QkJvR2V2dmRDeng0a3pweHlCODFnSldtR29rd1JuZ9IBTEFVX3lxTFB6MkpVc0tYcVVBM041TjV1SF8xNnBvTzVuYzlDMEF2NDhWN0h0bVFwMHRNSWhfU29obzJpSkM0Y0kwS2N4T0FFVzk5Z2g?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-09",
- "updated": "13:00"
+ "date": "2026-12-10",
+ "updated": "16:48"
 }
