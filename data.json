@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "19–24°C",
-  "rain": "98%",
+  "temp": "18–27°C",
+  "rain": "92%",
   "umbrella": "要帶傘",
-  "summary": "陣雨"
+  "summary": "毛毛雨"
  },
  "news": [
   {
-   "title": "NBA》梁傑財遭暴力攻擊身亡 Simmons成首位發聲球員",
-   "source": "Yahoo運動",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNSUsxRFNPZmRKVkJLc1FRYTRfMG9nS1Q1dDdLUXpLeFJ6WlNPalJnOHh6R1JDbzRoRUk3bEdnaUwyTU5FXy1PYnJfQ2ppMVdqbnVSdk15dllyNV9VUGVEa0c2VTl2YjFMQmhVLWdCbXlid2o3dEpEZGhWNG1XUG5yQmJPRGk2SkYyRVo2SXppd00zUVpyS1RZa1ZWakFBTDB1SlpzMjBRbjNsS1hicC1NVE03cDctM1ZuSjI4S0R0cW4xbEU5Rl9rN29md1RPaDMtOURyM3VibE1CSzZsR2dpaWNLLWxXOUxLZUZWdGs0U3pxUG9paDRSTjBpV0w4N3ZYUjhhbjgteGtLcnk1TDlzOG1NOVpEYkhUMjEzRV80N24wZ3I4TDlPclcyb243OWJXOS1venRlaFU?oc=5"
-  },
-  {
-   "title": "2縣市大雨特報！雨一路下到週六　專家估：下週「大範圍強冷空氣」南潰",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OSWh4dHpDTzctcE5WZTdmYVZrQmxPLVJSZXdNZi16YzlDNUNhY1RIdFdsREFmUXdHa29VTjNaNFM1WWNsYjBpWNIBTEFVX3lxTFAweFdqUDZRdFN3NGtlUTJMUmEyYktnTVlJeUh4b1BvdUFJMFp1VEhGdUgzYklnSkJLSllEdERaaVkyWnhiSHludElDTkY?oc=5"
-  },
-  {
-   "title": "行政院修法刪非核家園、專家指3原則入法形同具文 曝下一步重點工作",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96dmlVTXpVQTdMRW9ibzRHbUktcFZoem5oMlJXV3dyM1FmM194RDV3XzRBanBIYjVzbmlzbDNILWkzcTg5U21hTjcyeEFfNVFj0gFWQVVfeXFMTS1uWmctRjZOYlp3ZUFMSl90SEVremZ6Slh2RTFZb05YRUdETWFoOUN5NnVHRUtOSGlhdnVvM0tuV1l1LTRnYWRrU2tfZ1l6VmZGLXJtVkE?oc=5"
-  },
-  {
-   "title": "半年7教師離世 鄭英耀承諾2周內提調查報告 在野立委續審預算",
+   "title": "抱紅毛猩猩玩偶長大！網紅小猴「Punch」1歲半離世 玩偶伴遺體旁惹鼻酸",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPUXJYY1JSWjFFUmloVE53V0QyRENnektuSkdyOWZmMUZJcWRxNF80QXgxVnF6TFI2RTFRWWV2UzNDMXg1akhiQW9aM0RPbXVIQWhaUXhxaHRFSVExbENnRE93UnJTS0NuS3cwY1pyTUN2aTRqNHBLZWpicGNnWFRmSVlPQS1ia3JmckpWQ0dncmJDOGliUnEwZDFKU2dLUzdsdEhiS2hBNUREMHhJak9ENlpHM1BZNm8wSnhVV0Z3VWFVREhBeEtuZjN4SmNoNEFCZ19yV2N4blVaOTFaZzRBeVgtM2Z1Uld0WjJNY1kwMThpb2hydnctdnI2dDkzOFFJdUdyUUlyOVQ5TWNhbFNMd2MydEdyUm5pZGpFdXppejZBMUxrckE2TzBVVEdOUGhIRGZIV0w0TGhlUlU1VVJRQ0ZpWmpQajIwM3RpT1RjSUxZNFRTdDFMNFZrMzE4QVZGYml4OXBiUFQtd191eUdlUTN6MTduYWI4T2tRbHVWWFZkWG1kYWVXUVNGcHVsbllj?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOanBMZFg3WElBcXhjekkteHRZYndRdHdWMmdSNFcxQV83MkttYWxLQ2hVLUFtaTRPZWl0YnowbWJYRkljTmNpeU5DUGNGTXRvaEMyci16ZVZXOGZYWUg4Wno4RFdnWTRCLVNxTkNlaFFwZjR5eDFoUkpncTRyd3VkOFRyY25tdXRqbU5STDZybklkWFdkQWxxbVZ3ckxtSTNJSjdUWGlRVGtyNlJXa3dFenM0dlpsLTVXRTNIcGVUdWtjVDRGSnJpSm9maWNNM1Z6cU5MSXNqQkItUGN5dW1lUm5YY3VCNTk1cGkyWlBmY2FaRFhaamlCNU1GbWl2TU1SSFpOT2ExdTVJNE9SOHpPV3Z2TWdHSWZIcVloQmNkWUotcWVKd2ZXYkxHYVMtY2VsWFB3azFWX3hTUzhIQTNCbU14ZW9zNVNfbkhuTkVnS2Mzck9ZNE81QlN5ZjhpUjAtRG54M1piT1RULUdXODF4QmkzdnBaZk1SaTh5RGpOUG04Ui0yQjI0dkYzRF9WUnpibUEwNjRWVDM?oc=5"
   },
   {
-   "title": "「下次不投給沈伯洋！」家長朝聖直播反崩潰　釣出本尊4字急安撫",
-   "source": "NOWnews今日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85RmlXaDY4b2RoZmRvWFhoY0lfY20zdFJqVnBtU1EzU3gtQXVRTlNWdVktc0FkX3BSNmVpdk1fME5GQkpyc2tqdURONkfSAVJBVV95cUxNdENrR0FhcTdtY3hNcnBxZDRTTmdHd0p1QzdkemVlN0NpUHI5anhCSmNIdE92ZkdNeE1BTklaMHAxT09lZzRUMVdmZ29XaTJ0YTFB?oc=5"
-  },
-  {
-   "title": "詐5.3億主嫌500萬交保後失聯！李南慶稍早遭拘提　中院今10時開羈押庭",
+   "title": "花蓮縣長驗票今拚完成！僅剩28個票箱　張峻陣營朝選舉無效之訴研議",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5mLVdwQmxsUGg4ejFkSG9Lam1WRnFsVDBQMWhzRm5BUTFCbS1Hb0h0eHRrTFpkcV9rdC1MOWJFRE5wWWtOTl9QaNIBTEFVX3lxTE5KaEJScWlSRXNBYjA2eTh3SERqcWk4NU4xSjdOTmlsdnZ0OVJkbnpVdEhRMFZqSjVDbE02Z2VtOF9NYUtxdDhORkJqS1A?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5CR3Y3TmVpenpjam9Yd1Y5MHpvY2R1Ylk0NnR4N3JySjE3eXJacXc0OXZydUd3OGdYYmJYRmJ0d2lFSFhKdzA2ONIBTEFVX3lxTE44NFAzZ0Y5U2RqdHFTYzJXS0RTbFFtYlpSTkpJV1JzRDBOV2s1NFozYW5GM0czUHczV2Z6X0hpclJCVU5YM3QzWUpvTUY?oc=5"
   },
   {
-   "title": "張忠謀稱台積電赴美因缺電 經部反擊：從未聽聞台積說台灣供電有問題",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpMzN1YXkzdFBMaXE0MHVUWDNNbFJacDdJRk85QWFOXzNBZmRYc08tX3lyVWtYNTlWMDdLdjJjWS0wMml1UTlGVVpoY3dvcXdT0gFWQVVfeXFMTmFOMm5TSWFuLUFtSjZaWW1WWUVScGdCSmJwLU5ORGk0bDlJbmZjSnVUblJQNFVYNk1qdFRfTTkxYkcwRHhoNW41aGlRY1Ftd0lpSGFTUVE?oc=5"
+   "title": "以色列政權變天：納坦雅胡下台後，未解的貪腐、戰爭與在野對立局勢",
+   "source": "轉角國際udn Global",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BcWJuWVBoS3ZLN0FoeG5GcXFSZTJZTXRmZkU2OElxdDVpTEExdnJWcXJCMDJyMWZsU04tZ3BjSFBzNG1LZlZFSllXWXFiRXJ4TmpINHVYNmw5cXNlaWdLOWVHb2NMUdIBa0FVX3lxTE1qWTFnSDN6b0tWN2VfQVhhSzZjcjU3NGVnXzczcWNENmE2Vzhxa3RUVXRSekZ6a1FpeUk1Y09oT2ZPdFNCY1ZvcU83b19RVWV0S09LVGRRT2FVWjB3WnFPSjZCNXl1eW50T0Vv?oc=5"
   },
   {
-   "title": "黃國昌表態選總統機率「趨近於0」！王義川用微積分拆解 網笑：不點破",
+   "title": "獨家》協力者還在查！共諜案傳涉5名中籍金主 法院竟准「馬德」50萬交保",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VQXdpbDNwSDV3RHZkT1pvNC1jbG9wOGtTa2ZVVkxzU2xOc0FvcjB3dV83UGE4eXVLb1RZZkV4NnNGYXNnQVVlVmZmMVJGVlZnMTYzSXJSbnoxamtpb25uTWNPdHFlWm5p0gFuQVVfeXFMUENESGNFMGo1Sk1oc19ZaDIzQkphWUNDemw2Vk9WdzZTWUpVNXpDTEp5Y3VpclNIUEgxWDJ0VC11MFM1azY4Smt4RHN3SDhPckNEZXlfM2RKR3E5RlU3QnZLYzZFOFgxdU5zYXRyZXc?oc=5"
+  },
+  {
+   "title": "明道、吳克群擔任中國文聯「正式代表」 陸委會：違反兩岸條例",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOWEpPWk4wLS1TTTgzMGZOUmFiY0psQ0s0UlEwT2t6NmdYdnlQYnBTS0RWakZ1TVM5VXJMNEpyU3Zzam05SjN6TUNsakVheVh4M1JzUS1zbDlsTS10NHNuMG90MmZISEY2NjViNkZmVUEzZnNqR1paRGlfWjBiYXFKZW0yOTV3TVpGcHhKNFN5NkdzbEJtT1BESW1WWjVXZVczNTd4dWJuZkxRR1E4SFFMaDhqNjZaT2gtS1huS2JMZmFDMWJZSk14ZXc4VWlTVU52YlFXNUtiOTJocm5tZmhnajZQaEtEV25aSHJwWFdTdFg3Vm5WV0pEMGx0OTJ5aGVHRlV5cEFndEFBS0xueUZ4bjBiS3VuUUF4dkJxdHdZWFNIalE1SGhaZ3Fpei1pQjZGXzM3aFJXNy0yRlExRDd4cXpucWpKUjljNWpHV1REb0F4a1U2Nkk2am5DaWRkVjRXVk83VThyTXpYSElyLUdEb25ueDdOa2tHbWVrWDJxaTRxeVBMcnp2cVgyYkNLOUdUdVZDY3ZrX1huejZicGc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQWEpPM1JNNlZIYXAwWnA0dFkyeC13d3J2a21HdTYtbjJZeVFEQ3hRT1ZpczIwa1NnZnZmMHNXdWhvc0xMWVo2TGx4MVBXQ2hyakNldnYyekJTZmNDSE9kVUZvRldLbl83azB3dmh6dXJmcTN2Vm1TUDRULXpSeVhqa1FmQTVwTjBlMXNMUWdWSC1uQjUyNFhoUzZhZ040ZE1pSzM2OVVhdzBDNzZQbk9IM2otQ1FLQXkxX2FNVldPUmxXVV9xOHFUZXdsUjcwYzYta295bWQ2WDZ5QkhXZVgzN3hYdHpHWVFES05wS29aZXhIY3B0UU9tMFhPYjZlVzhrZG55VmU2czRXZURVU3VnN1ZjZGZVTVhNc1hwLUNUNC1WNnZjc3FWS3VKNkN5djZaa2phMHVEZExZbGZwV1hFdVRfX3dnT3VvNGpYVGt2WkJIRG1vTXpMakZFUkRGWlVTdHBBQm5MN052UTNFSzlGREpOckZYVW1R?oc=5"
+  },
+  {
+   "title": "【內幕】台南立委補選掀角力 傳賴清德擬徵召「義川大兵」卡妃",
+   "source": "上報",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hUjVVZ1JVeUZMTi1IWHdmUjN3bEQyU1dmV0ViaVd0eVF3d2lOOHlZU1ZSUm1qZnU3ZElfYWVPaE1VMU12TXJqcUFxdzlfRGpaY3BFQ3JQZWtzMmwwb3BoX09OUmRERHM?oc=5"
+  },
+  {
+   "title": "雲林驗票恐有延長賽？張嘉郡突發文嘆一狀況「不必驗了」 提不提選舉無效她和律師這麼說",
+   "source": "風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Ea3c1TTRmbnN0Tmc1QVdkNlVpd2hnY1c3RmlxUncxNGg2MFlJVm1qdGRJLWtodnpLTlNZdC1wc2RPUGJfRi01NGdCR1VzZw?oc=5"
+  },
+  {
+   "title": "綠又翻車？許淑華指合作機構人員盜兒少存款 社會局駁：非所屬機構",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxSlBVd0RLRkh5QTJtSHZNYW4yY3JtUVBoZ3ZhSlRqOVpseVY5SnFxVUdfajNnWmlPV21hWG90RXg2cXRBV3Y1aFJoeHJMUWp10gFWQVVfeXFMT3NlWW4xZkY5Q1VDVkpyQnlGMmFxUTQyS1FrazBnUGdDYXFBRWY0dmRSN0hMdnFQR096ZzFhWUVSbUVCWGJjRGhzZ3pfdUNiT3lGWjk1b3c?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-10",
- "updated": "16:59"
+ "date": "2026-12-11",
+ "updated": "18:08"
 }
