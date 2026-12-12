@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "18–27°C",
-  "rain": "92%",
-  "umbrella": "要帶傘",
-  "summary": "毛毛雨"
+  "temp": "17–29°C",
+  "rain": "2%",
+  "umbrella": "不用帶傘",
+  "summary": "陰天"
  },
  "news": [
   {
-   "title": "快訊／花蓮縣長驗票完成！張峻「追近百票」沒翻轉 確定提選舉無效之訴",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPVDVxM2Z2cW15OUFCOUJBTVdmTW9Zd1NIYWJUbFhsTzJKcy1ESlBxXzR0SFdUTlgtbVpNcmZJVFR6cGs3UlpoUW9vbkxwR280WWY4NnVGcWNkLTRpb1pZc2Y3anJtaERnM0J1eTJvZG1tbG9FQVRWVDVLQmNqT3RUTHhfTGF6V2UxY1UtUGU3UVVhU1Y3YW5mNUc2cFhnVDNjMUZQRDI5QmMwNVlVZm9veXVhTHhCWFh5OVk0U1lXZUtsdlFVa1Z1Ylp6cXZMQzE4RVVMXzFXeVVIU3JONlY4al8tNFVVOWNibEhtT3RtNVdwT0pSZWZBcW9XU3JCX29pbXdKM2lnX0lWQjVuMXVaSXdfakNvWTdlSWR6d3VVcjZPTXdRNDFFbEtEbUxpQmJXYmpWSzRhWEtJUmFG?oc=5"
-  },
-  {
-   "title": "梁傑財案檢辯交鋒！檢方指少女挑起攻擊 律師辯她無辜、遭川普妖魔化",
+   "title": "張嘉郡不提選舉無效訴訟！尊重驗票結果：與劉建國一起為雲林打拚",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1cmU1ZUdFVEZSM3B0dTM5MW5Eb1Z3YWVTT0E5Q09MaVJMMFVXV1Nfd2RBVWRtZUF1dzBHUVRoNlpKa1A3bGIzWGg3aVY2d2Qy0gFWQVVfeXFMTzdQdUxFdU5taklKSF9tS1NUbTZvaFJ0WHkwQi1rRTY4eGRxd2tURTZjWjF2cEI2eHdQRmliLVVOLUxaX2kyZ1FHaXpWbGJzZnV2UGpNaUE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QTjdEQ3djNFlVc3FsU0phWUt0aDVUOTdxWDQ3ZjBnS1VpX2tGMkNHaDdOclpMMmdOUndZNVVaWEtya0tkcVptdTllemxqb0NrOThN?oc=5"
   },
   {
-   "title": "雲林驗票恐有延長賽？張嘉郡突發文嘆一狀況「不必驗了」 提不提選舉無效她和律師這麼說",
-   "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Ea3c1TTRmbnN0Tmc1QVdkNlVpd2hnY1c3RmlxUncxNGg2MFlJVm1qdGRJLWtodnpLTlNZdC1wc2RPUGJfRi01NGdCR1VzZw?oc=5"
-  },
-  {
-   "title": "快訊／中天主播馬德涉共諜案羈押11個月50萬交保 檢方火速提抗告",
-   "source": "TVBS新聞",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjQTNINklqRVVNMkhPZFpXMjEyWU5zT0dJVlp1UmRjX0tpOEx4MDlld1N5UkREdTBVcWxodmdod1YtY3QzRV9JdEVsZ3Y4NVk?oc=5"
-  },
-  {
-   "title": "以色列政權變天：納坦雅胡下台後，未解的貪腐、戰爭與在野對立局勢",
-   "source": "轉角國際udn Global",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BcWJuWVBoS3ZLN0FoeG5GcXFSZTJZTXRmZkU2OElxdDVpTEExdnJWcXJCMDJyMWZsU04tZ3BjSFBzNG1LZlZFSllXWXFiRXJ4TmpINHVYNmw5cXNlaWdLOWVHb2NMUdIBa0FVX3lxTE1qWTFnSDN6b0tWN2VfQVhhSzZjcjU3NGVnXzczcWNENmE2Vzhxa3RUVXRSekZ6a1FpeUk1Y09oT2ZPdFNCY1ZvcU83b19RVWV0S09LVGRRT2FVWjB3WnFPSjZCNXl1eW50T0Vv?oc=5"
-  },
-  {
-   "title": "抱紅毛猩猩玩偶長大！網紅小猴「Punch」1歲半離世 玩偶伴遺體旁惹鼻酸",
+   "title": "華裔廚師遭圍毆慘死！陳冠希被點名「未發聲」 火大反嗆酸民：非常愚蠢",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOanBMZFg3WElBcXhjekkteHRZYndRdHdWMmdSNFcxQV83MkttYWxLQ2hVLUFtaTRPZWl0YnowbWJYRkljTmNpeU5DUGNGTXRvaEMyci16ZVZXOGZYWUg4Wno4RFdnWTRCLVNxTkNlaFFwZjR5eDFoUkpncTRyd3VkOFRyY25tdXRqbU5STDZybklkWFdkQWxxbVZ3ckxtSTNJSjdUWGlRVGtyNlJXa3dFenM0dlpsLTVXRTNIcGVUdWtjVDRGSnJpSm9maWNNM1Z6cU5MSXNqQkItUGN5dW1lUm5YY3VCNTk1cGkyWlBmY2FaRFhaamlCNU1GbWl2TU1SSFpOT2ExdTVJNE9SOHpPV3Z2TWdHSWZIcVloQmNkWUotcWVKd2ZXYkxHYVMtY2VsWFB3azFWX3hTUzhIQTNCbU14ZW9zNVNfbkhuTkVnS2Mzck9ZNE81QlN5ZjhpUjAtRG54M1piT1RULUdXODF4QmkzdnBaZk1SaTh5RGpOUG04Ui0yQjI0dkYzRF9WUnpibUEwNjRWVDM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPMF93cm5PTFFFelVOMU0zMVZjWmR6V0c1VGU3SklrbW93TkFQU0ZaTkNKUXZhajBLMWJaV2ZFY1BSdDI1bldBMTNXYWNTQnh2d2k2Wm5ndFlqU0xKMkZST0NhX0VNY2IwRFM5YkZwTV9jODB4bU0zS2Vzem4tSkVINE00czZlOVhwbU5kUUU1RE9oVnRJeFg4c3Z4ZDdBZFpfYXVvbmMxS1BNa1RuNk96YktUNk5MUDdfaHhsR19OWkh5TE9zbFFFc3VBZ1M5ODh6Z0QzVHdvRzlsNHhWRHJWNm4xM2h1ek94Q1A1NVdHd3NJUGw4VjhhcFlTaWFoTFJ0aHBmeU9JTmU3bGNKTkk1d29Eb0JMenVBOTRRSjBZa0FKNUk5dDhRa0kwMGZEdWw2U1VpdkJ4aEpJQXFGd1ZKektva0tOZy1JbmNETFU3bUFjZ0VFODd4RnF3Vno1OW1YZXlRRmdQelNHX3RmVDZIejZrM2MxUTFSZkZRTmdNWFZ4SFJ5WTQ2TkZyNUdhc0tvM0RxSGxkZ1BDWFBuVHppNHdsTWZ6dmJ2?oc=5"
   },
   {
-   "title": "民進黨空降王義川補選台南立委「打妃」？ 陳亭妃：尊重黨中央",
+   "title": "花蓮縣長選舉重新計票作業完成張峻陣營將提選舉無效訴訟",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FZXZHV015WHNNNFN1TFlhZU94WnhuX1loY0hZWHRBM0xQcjRXcjRRbWJLcDc1YTlkOXZjeDFsQjBhWEFjQVpJclJvWERqOEJ5aWhZQmNlVTR6QUdBb2FB?oc=5"
+  },
+  {
+   "title": "新北中和清晨死亡車禍！女子疑誤闖馬路遭撞飛、連續12車輾壓倒臥身亡",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJNjhyd1EwbmpJMUpMWTBPTWstQ1RmR3NOMWhNR1JraXJtallMMURVaWpFVjZudTVJeWw2ZTdjdXhjUlFfNVQ5UtIBTEFVX3lxTE9ONEFlT1pQOVhFLTNpNnFkb1NEc1E0b1hNVXJWb2t2dVBKbEZNUTU0QkZqTzZ5bXhtTGtFU3FQYlJUSm5fTzNlZERpM0Y?oc=5"
+  },
+  {
+   "title": "「三班護病比」正式入法！護理界嘆「明年底實施跳票」：上路時間太慢",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOTmRaYm1mMlc3T2lfOXhYQ3lJdXhIZkZHalZ3T2lpMk9Zd1ptOEJnbUNyX1laejR4VFNtRmxnNVNFdHdNVVdjYUx1dFV5dmRJUEVqdGdpNEk1SkxjQW9yeFpuOHRxN3MwQVo2Uk1taEVaZzRYSmtHZ0FER29sTHh5U09tbVYxZkpVVHU1SlZHdmNYdW5pRTJESG50VDhBb3pjLVpENTQ4R2k4SjRCTHpzaWxJeHRtendrQXFidFNxaXc4Z3FkeG9mNElvTmFrR0hxNFZlUUhzZkVnQ2JrZnRCVVhZQWJac2lMNEdDMk9pMTRDZFlrZWl6MGsyQmpRdmFYNlNDcVFxY2pfVUl0ME5pd2lNb1BpcndOTExwMVZBMkpWOGtQUnhySHJGS1lJTFBpbnlCbFQzNkhXRGkzbXMtYTV3TlRJeGZjckZjZVRiVExlNElQa19abHN5c3Frb3FlaTJoS1lQRElzME1YcnhtM3N6TTFlVVdjeFNOMWp6ZGRWQ0JYZThxQkpUWDFaLUk3?oc=5"
+  },
+  {
+   "title": "才剛解召！他又被抽中明年教召14天退休預官曝「選人內幕」",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XX0Z2YzZoODRFVExodUtvNXJ4YTdZQmJUQzg0VkRTV1gyVlVTTGxKc3BZQkV2aWRZTWZqWV9GVk5NOHVVRk9DU0ZLX0EwREhwTHpn0gFYQVVfeXFMTzNIZUlDR3dOZFJ5Y0JQOUlTQlJDUnJ6TGk1V1ZTbGJlOWpMWVhsWTZZTGh2WExSZHdScjhDR3BFN3Q1dFlhR2hkekp6dHVwckdiN1lpWm1CQw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11OU1JWGtmOXhFY3d3TkZkY21aak8xalpjaldLeUJtMHA0bFRFaEc4OFlyNVVGbTRNU2JEd0lZQXAzWnBIN051eWFuLTJURXZmS1E?oc=5"
   },
   {
-   "title": "全國普發一萬有新進度！何時入帳、該搶先登記嗎 專家列3大運用情境：別急著丟股市",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNc1UtUnMtUWgtZ0hnQXk2ZDNFWVJUNWw1bnlwcnJPam1EWjJDS3h3VXpvLWE1QVV0elROc0VLNGs2LWZ5bzh2aVhIclVQRTVoaVVreWxHXzdPY0xYWUUtV2FkOEhkMnM5aVdOQlF1Z2ZzamRxQmxSM3RPcmtiV1pOblljTTJaUXVfSDhLN2Z4ZHhXa1dNRUFxbFZLdW1xUGxlUUhtNFZBMkVJaUJNbjRUNjdQMlpMbFZWRFc4NURmUy1OalB5NV9TcGVkSm1iNGk4MXhBalR2TWRlMUdybmNpUk5aVWh2a0lEQVhwZmdtT2xZLUpXanhTOUo2Q3Z3UE5VSWxuYW5FR0hYeU5maHdFTVBab19LZTdiRnUxQTN4dFVOVWxKcVZGUnlYYUdld1NvaEo2ZDlsVzlCdElOSHFObThxY0VfbmxlX3BGTGVIMkh0VUxxUHZaZVJ3NHpvUmRTcVJORUxLeEl6dHoxQTFlTk84V1dwV0ZxOWNkV0pyYVhWNEs3OEo3WnN0N0RETjUxTEUyYm8xcDBicmNyS0E?oc=5"
+   "title": "影／鄭麗文被問總統大選如何藍白合這樣回應 將出席謝國樑感恩茶會",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aaUNYLTZNUi00NHVzX0dBR0lJNnlIN0owTGFldXpaS0pVV2s0U0RBcExvUFRmWU9WR3ZlSVlpRDlzZU11ZG13M2Q5SkEzektz0gFWQVVfeXFMTXphaU9JQUZOR1RwYWNoZVdSemE0aE9HQkhtUkRaTWwwTjVvZEFFZHFHLXBiOERKcGVVdzl1UHh2cFM0VFlBNTBWal9TTjd5UklQS1U3RVE?oc=5"
+  },
+  {
+   "title": "向民眾黨6席拋橄欖枝！議長選舉爭在野支持　林亮君：保有合作最大彈性",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wNk9SMS1XVFF5RVN2U0dkckRmdmhBTjJmRVRvZXZwNUFyZkpvR3dfTEt0dnpENk5UY2RNRDZDS1dvOXVNSXNGTdIBTEFVX3lxTE8ybEpsTVBxSGZJTm9EVVBOMlVzYTdqcU9QRmwwa01lczBBUERpTHRBVFE4cVg4WkFRcU1DWFRGanllTVA5SWlfQnRzVDM?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-11",
- "updated": "18:36"
+ "date": "2026-12-12",
+ "updated": "18:29"
 }
