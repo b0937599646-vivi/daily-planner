@@ -1,9 +1,9 @@
 {
  "weather": {
-  "temp": "17–29°C",
-  "rain": "2%",
-  "umbrella": "不用帶傘",
-  "summary": "陰天"
+  "temp": "19–28°C",
+  "rain": "67%",
+  "umbrella": "要帶傘",
+  "summary": "毛毛雨"
  },
  "news": [
   {
@@ -47,7 +47,9 @@
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfcmMyc0VNS05UR2lPNnlVbnZGT1owVHpPX1NKN3RITUhiOGNNODFmdWNwS2ZZNGtWZXlaejMteV95Q1ZCSEFNcNIBTEFVX3lxTE5CZ1VRN3RVbDFqNU1pLTVGcm1iQVdqVkN6aWJGUGRKZ0xmZXFpdFJEejhLT3NCaU9KMW9scWgwSlUyYjFrd1AwR1FHTFo?oc=5"
   }
  ],
- "errors": [],
- "date": "2026-12-12",
- "updated": "18:43"
+ "errors": [
+  "news: HTTP Error 503: Service Unavailable"
+ ],
+ "date": "2026-12-13",
+ "updated": "16:30"
 }
