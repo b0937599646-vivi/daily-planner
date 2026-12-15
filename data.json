@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "16–26°C",
-  "rain": "96%",
-  "umbrella": "要帶傘",
-  "summary": "毛毛雨"
+  "temp": "16–25°C",
+  "rain": "2%",
+  "umbrella": "不用帶傘",
+  "summary": "陰天"
  },
  "news": [
   {
-   "title": "信心不足？ 台股漲幅腰斬 南亞、富喬、台玻翻黑 華通殺跌停",
+   "title": "雙城論壇晚宴菜單曝光「滿滿台灣味」 蔣宋美齡生前最愛也入列",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOaFBSNXN6VUFKc203cXVSdlh4cHg3Q0V2R1BKZmZFMVFZaTcwOG5tVHo0YXZkT2ZCd3dLVWpWTm5pQlpGZkJpdDJsN3BHajNqdmlYcWlFbHFBTVVSTjlJdlNIT0dsSEYzWWJuMDROcVIzclJQSGx0T3VPSlpxemlTQW5SVUZFMk4xaXBOZFpRQmxBUG1GSm9mcHpVOGU5WWd5N2hzUUJRUUtxVTFkVmdROXM1TnRLOVZRVUU2S2F3UWxDRDBRLTdxXzk2bzhseGxNNzM3eXB6cWNzTjRlLWZoajBmYUx1bGNjbXVVTGw1UXpCZlRwZXRxbTQtRnhqRVpXeTY4UGZPQnI4SjRDTHdGMkdzcl9WVms1MDA0U1kwamlKR05yVGV2by1CVGJTUG53ZjBrSU9PNU5HZ2RXUmhVRm1vUEMxc2puVm9GZFZ4djJGM2dwR2J2NFBzaWthTWpNWUJVdDV3Y3lERUpyN1YzdEFzaWl0ZDdFNFhSVlZnV3hvUi1lSTNJYWhuOW1NQQ?oc=5"
+  },
+  {
+   "title": "民進黨台南議長假投票邱莉莉勝出 何博文：跑票一律開除黨籍",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15RmxsX1R6YUxTc3ROMFYxemFMWVY5eGFKV2NvS2NtZWFyLVVyQWI2YXE4RDVFWlRKNGNOS2U4LURzd2E3NVN6c3F6dGpKeFJ3YXBV0gFYQVVfeXFMUHl6V3doaXFuSjZkVHUwS3dQZ3dmOHNhYlRyYmxHQ3pEeURIRWxNWExKYWtHMHRlanZPT0VjOGtFbG9sSGVCd3o2QzhWZWdoaVFNUFU4ZDNlMQ?oc=5"
+  },
+  {
+   "title": "大樂透1.54億元獎落雙北！頭獎店家驚訝：曾在斑馬線上救斑鳩",
    "source": "Yahoo股市",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxON1dZVDFUYzhBelFjLVJNUzJnSHNtNlNPSlFJbTdXOWhyaWNsc0pObEFwS2FOTm9lTzY0aHJCMzBLcG0wNUJ1ZVhXeDVyTm5oTzRmbjNWSEhVWWxscWxSdDhkZ201SHRBNWhmWVdPMGJrSFVHODVPLTROa1Nmd0tmd1Y0X2prY2tFdlZnVEhIWnVwNHRFdjh1Ni1Mam8wbkVMckxsNHppRDRQVkhuaVF0anc1TDNQQ2JUa0xjbUtBZmZvRWR2ejJmQll2bDRkekh0c3JTbXlHWXRVYWpWNXNBN0ZDdGxsdGg0V19OMG5BYnFyRXFYdk1lSjI5ZWdEbElUbWhfS0VwTWxhRW4zNWhwdC15S2E5VHVfQ3lUWXM5d0YzenFpdHl4dzRtRzV2MG1JYkJWSWNBcGM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPbWw1dlU3dzNqSWRDd2pBcndZekRTNFJybkM3eVpQV212c3YzNW53c1E5YVlOSUV0S0x3Nl9fV1Z0N2YyRGJzSTE1UkEzTkNvclM0M1F2N1B0cmlfeUlocEZwUXFYWHg1ODY0REJha01oNUJDc0E3N1ZOZmN4cXBIUWZscFB0d2xxU05LQk5ES1B5dFAyRFQtQXlVcUw2UmJveUg0a2lvYUd3eHh6NWZpSDB3clI3MktMcW43QlZtLXhqU2FzY2F6OGpaVlJaajlVQVlJbFp6am5rdjZpLWIzdlRaUFA3enhxVE4xOF9jSnRCVzZielhPSmR2clVwd1o0cy1Oc3MzdEtRMncwZzg2clREbnZHNFlwZUg4ZVZFYXlPTEZMbU41RWZPdlphNEdpT3FhN1NReHZXdkpkWW1kWkNKVnVSYzB2SDcyWjNhTzU5aWNlMTR1NDdHOEF4WHA1UlNWU2ppWS1xOEhtWmRzZWhwaWZ5bGF4eFcwR2VDYi1weGFGMWtKWkxxMTRaNDZkajkzc2lBWQ?oc=5"
   },
   {
-   "title": "爆鄭麗文選後忙找網軍洗訊息 黃國昌：民眾黨付出那麼多得到什麼？",
+   "title": "今年首波大陸冷氣團有望！周六晚間鋒面通過 最冷時段曝光恐探13度",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxOdUlRM2kzX3RSc1JsMHQtR0FUV3RTOW1hbG8zcDMyQ1Y1RHNpYVRTeWdrZmdwaEtSYjBxYVpEUEtTeGlpeGJUdkJIWTM1ZjlWU2M3ZU04T2FIeS1sOTR1S284MUtlRGVKLS13b0hDUXFsMHk1Wlc2ay1LWjMyOFAwVl80U1ZEYjdWQXpTallfVUtIV3VwYnRHOGZYOE9fN2piM0ZwVnRBTU9hRjN2ZGJWazN2QTd5Nkl2U2EwWXU5TEFBd2NmRGxYcThOblBpRk9ONW5pMF9sYWZuaGNCSk5GV25LdThoZzVZb0ZfN3dOZ2tyc2RLOFhhSHVWWFZVSXB5a2FDN0h2Vjc3ZTBjaUlIZUswSVpLeG1qU1RXLTh0YlJ1WldHd0xhU1RqWGhxSlUwbWN5c3lyMnFWc2FTS0ZZYVBrMnFObEE1SExzYWE2QkUxRjhFSlBPZGV5dERMV2xfcllrTHZrMnNyS2N2WmNDY3lOd1VCb0p2M1pWMTJ1N21pcHE0XzFqVjhxSUdGTVo2OW9LOXNQVkw2VFd5eUtfLUtJU1R2dw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPQzQ2TEpTMEdQdEl0OUFZNTZsQV9mNTRRcU1RNG8tQUdkbFJ1NHpfV2Y0Z1dJbFlrM0JxYkNRS1hiV2hmeE52NndGcUljem1XNHRQWV9KS0pLLVpDWGY4a256eXRNUWFjZjBVa3BmR2hPS09jRThIcUdlS2xzS2VjTC1GQW5QYTlhZEFCQ3FYeGw1MjVVS0NUd3QwbEY1dlpScmhwWVBHd3Q0VzJSOVNjM3lqYjZyU0Q3VDFlLXFpT0FvOER5OHlHZUR5VEZPYm42NkIzM1A5ajR1dDEyUjF3aHIxaHNlRTVsUDM3WU1IckNld3BzcG5uckI5X042a2tGS00zY3RrTlJnWGI3RUtjRzRVYkMwYjNQTmFxZ0dEWDRZeS1kMXdFa0xBUHUtWUNELWlLajZHamRVeFFzZ3V1Zml2cUJlUXoxeVF5NUp4OFI2NkNicFVmOW03bGFXMWU1VmRFVVJONVdITk1aMEROYzNvaUFnQnJIYkE1d2NhaU1idk5fVjc3T2dSV2NoSHVCTU9FVVJxV2VhaTM1c1hmSDM5dEowM1hV?oc=5"
   },
   {
-   "title": "紐約梁傑財案掀遊行！中國人舉牌「亞細亞的孤兒」　台網傻眼：文化挪用",
+   "title": "梁傑財紐約遇襲致死：涉案青少年不認罪",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYUk1hN1RXZnhBelFpbERPaDhRb0E1dEdWMXB0ODJReTNWSjRTQVQ0dU5td0NaRHp5eUo1aHdYOEJGMEQ4NktxNjkwWFRlc0pVN2ZNLTlxLW04M0NaTHVoQk5NckZPWGfSAWxBVV95cUxPdm9KS1hvaWtlSWM4M0JvWC1VNkM2MV8yNzI4U2Jxb0pXcUJiTXRtUS1MNFhRZGsyTFgxUi1RQ3hTTnlLMWMyVG9aVWJ3RE5KMTdlb0lrSEYzQkpWZmVsOXVNTUREczQ4N083cUI?oc=5"
+  },
+  {
+   "title": "黃國昌爆鄭麗文黑料「選後忙找網軍」！抖出1內幕　她譏：背骨仔是體質",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SdnlsSV80emprbFI3M3Uzc1RiZXdPV3N5RVByRFczM0hNd2dOTE5abzdjbGN3cW95WHQ2cEc2UEtYajZZSWZBTdIBTEFVX3lxTE1mYXFwbUI2V0NVT3BXNUxFb2hiajVYREtXNjdzZUFULV9ldmNWSnkweFJLYnJUQU51SGVudEgybGxVbVljSVpKM1BydVo?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YLVY5ZkJPbzVXMjV0Q1haOE95aG9kcWMycG5ITGtKR3A1c0NBN09YMkxsb2txcEhtanV1bEg4anJRN3h5alE2UtIBTEFVX3lxTE1Kbk9qT0ZEV3BubWRfUngycWFzTTg4ci1sampXX1hXcTMxbkladnJfUS1BWGVmUV9lYmVJWGFYSTJmUkhBMjVYakEzRXo?oc=5"
   },
   {
-   "title": "國民黨2028誰扛大旗？沈富雄斷言「90%是這人出線」：其他3個太陽都綁死",
-   "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16cFpBbnRHMGN4R0dtV3cwZFdjTnk5U0Y0dS05NzZneHBEd3BDQ1BISWctblBqUE9mNTFKelRaZDN6NkFqUlE4ejVLZjNUdw?oc=5"
+   "title": "小水滴狂刷留言！沈伯洋直播45分鐘　吸16.3萬人觀看「抖內破270萬」",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5wUVViZThicnhOZUYydUlNZEZubUliQjJ3d2NVRjZvYTAwZlZYSVVfa3VWRW9weWdWUzdSV2dzXzhSdlZ6VVJUONIBTEFVX3lxTE5Xald4M2ZycG01ZUVhRC1xSW5MVVZZaFFtdjlQcFFBOUFpOHBaN3hPU2Vxd3liZEFvaWJ5RldXS3lsY0ZhVzk5Q3VqZDc?oc=5"
   },
   {
-   "title": "甘肅5.8地震增至39死88傷 習近平在美指示全力搜救",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oY2dQVEdIenJkUFVuc2FtanJRZHpjeVVfc0FjVjlWZjYtUHI2YkpGdGFaMzZsaTREa0RYeDQyNFlNNlpIT3BIcWlxTGE4NnFq0gFWQVVfeXFMTzFZdUgzMEM1dFJ5X0pza1BkWlRsNGtHcnlrNHhrQ3p6a1N5akJ1SVEwWFpEWG9WUThMTzBoNkkzYlVNdHkwYldMNEFUaUNHUTNtWUN6dFE?oc=5"
-  },
-  {
-   "title": "剝奪感大！每推住宿補助房價調漲 觀光署改規則：未來直接補給旅客",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uU0dnXzl3TnEtRE1CWGtkMDlhN2NGSVBpVUw1NVpiZ1k4OWpNTXZhRnljTnRyaVZ1cGV1bWZiTktYQi1FSFJFUUpGRVowenpq0gFWQVVfeXFMTl9lU1M4LWRFR0R3WXQxUFVKU1VtbWNlM3pPVk1qbTF1YUNVOE9fREdnd1J0RFI5M1JOeUs2QkRLMTVqXzZYemlOMVpwRUxxbW5qSEY2bmc?oc=5"
-  },
-  {
-   "title": "賴清德圓山大宴「蘇巧慧」！遭抓包「當晚真實行蹤」反差震撼網",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPQkNCb0tSd0k0c3FCVmdUeE13TW5LR1JHYXZ2M2YwS2Z5N2E3Z2N2Vi1ScVZIa1NvMjVQU2RmMGZ1ejBPME5tdjFhUTBxM3J6RVNFNmRRcF92WllPQUwtc2JLbjhlTkpKZ3lRN1pQczdzcnpBYVNWVGxXLVlGZmRQWkdEdFFRclViRzdKUXk1RTNPQ3gwZ296bHZDLVZSTUpRYVN3OVdBN2I3eFAyaTMzOGpadWZTamhhUGhjaERKSkNTV0NFNHdILVhXTEh4YVNLYi1zZTd3b2pmcDRIVWdabVptbzJZZ1ZYN1o3Q193Qmg2S3ZpZGh4ckxBT2RSc3RhY2lLU1B6eVppazJITGFKNHhjZ2pEQ3hVdmRhZ2FWSlBvTHNqem5UZVBhb2ZYRzdDb1JRam81cDFReloxMnJtRFNPWkJlQmF1UkFVWHVpUXFWbFFob2lhR1Z3ZWhvMm41YWd4aV8wOW50d25DNThKSjBzX2VTNXQ3?oc=5"
-  },
-  {
-   "title": "選後檢討…鄭麗文赴各縣市閉門會 凌濤砲轟黨中央",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLS2JNdFVwc1NabnduSDBObVRXeEY1NUw4NkFxZGtxWlFMSjhESTR2VjRVTmlWRnBnVlJWc0daMzVKZUZxYURRdFdSU0pDWXl6VzhJ0gFYQVVfeXFMTUlqcjdPVEd4dnJPa3NxMlltMnhfd2hlbHgyT0hwSEMwYllqY1d1N1FrU1JXcDgxWVdRZWlDRkdhQkwyUHU1Q2UxV2xEMl94Q2twbjMxN3BLYQ?oc=5"
+   "title": "花蓮地院公布重新計票結果 游淑貞勝張峻238票",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qT1ZiM2NLZnZLekJvRG9uRWNqX0h1SXNuSE1qeFNzTEZlemtzTkZrVEp6c3VUZkc4LWVwSkFoa0Y1d1Y4U2NqUGFZLVFIc0lmRWFFWnpnaUZjOThLMHhR?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-14",
- "updated": "17:08"
+ "date": "2026-12-15",
+ "updated": "22:57"
 }
