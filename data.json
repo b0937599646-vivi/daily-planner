@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "16–25°C",
-  "rain": "2%",
+  "temp": "16–26°C",
+  "rain": "4%",
   "umbrella": "不用帶傘",
-  "summary": "陰天"
+  "summary": "有霧"
  },
  "news": [
   {
-   "title": "雙城論壇明登場 歡迎晚宴蔣萬安以《暗戀桃花源》喻彼此理解",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOVWFfWW12VXhfMXJQa1QxSVNIUEFsR0g0WjVNTVBPSWsya2ZRekRYbmVNOHAtTWd3MkRrWDBOdUUwSEJNQ2gzMUZOek5sdnFlT09IVW5nU0FyN2hRdElNNHFZN1VGNEtNOWJEa3k4QW9XUlpWTG9XS1V5WnNMTG5WdWJTWDlhaUhTYml5X21QcjVUaUxOQThYRVhzX3NLbGNrdXpnUHphRXlvVVNkWGFrNjFST1h4cVo3bGFJVEg5X01qSkYxaXltdzlULUZZMk9zNTRnS1J0RHpwWXd6dlhRRGpMa3BuR3FJbkRYSjgzSGN0SFRnUEpVODZ5ZVRTRlp3bzZHNVdhX3dBNHBGOWd4TkRkbkJwemxvTHRsWFVNYWFZLXpkU1hQMVZPRmxCbkgyWDJSWXFwbG5MaHY4WVNHUWRqUC1iYjFNc3YzTF9uOWRzbnNVWjRXeGVELVRGWG1sTml0OW5Bd056bHdBVHlaeUdXUjhJMl9JVXQ2OU1sNHpnLTAtWmNqMndJekR6cHN4WGt0Q0E4VjU?oc=5"
+   "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國",
+   "source": "鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5"
   },
   {
-   "title": "民進黨台南議長假投票邱莉莉勝出 何博文：跑票一律開除黨籍",
+   "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15RmxsX1R6YUxTc3ROMFYxemFMWVY5eGFKV2NvS2NtZWFyLVVyQWI2YXE4RDVFWlRKNGNOS2U4LURzd2E3NVN6c3F6dGpKeFJ3YXBV0gFYQVVfeXFMUHl6V3doaXFuSjZkVHUwS3dQZ3dmOHNhYlRyYmxHQ3pEeURIRWxNWExKYWtHMHRlanZPT0VjOGtFbG9sSGVCd3o2QzhWZWdoaVFNUFU4ZDNlMQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5"
   },
   {
-   "title": "今年首波大陸冷氣團有望！周六晚間鋒面通過 最冷時段曝光恐探13度",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPQzQ2TEpTMEdQdEl0OUFZNTZsQV9mNTRRcU1RNG8tQUdkbFJ1NHpfV2Y0Z1dJbFlrM0JxYkNRS1hiV2hmeE52NndGcUljem1XNHRQWV9KS0pLLVpDWGY4a256eXRNUWFjZjBVa3BmR2hPS09jRThIcUdlS2xzS2VjTC1GQW5QYTlhZEFCQ3FYeGw1MjVVS0NUd3QwbEY1dlpScmhwWVBHd3Q0VzJSOVNjM3lqYjZyU0Q3VDFlLXFpT0FvOER5OHlHZUR5VEZPYm42NkIzM1A5ajR1dDEyUjF3aHIxaHNlRTVsUDM3WU1IckNld3BzcG5uckI5X042a2tGS00zY3RrTlJnWGI3RUtjRzRVYkMwYjNQTmFxZ0dEWDRZeS1kMXdFa0xBUHUtWUNELWlLajZHamRVeFFzZ3V1Zml2cUJlUXoxeVF5NUp4OFI2NkNicFVmOW03bGFXMWU1VmRFVVJONVdITk1aMEROYzNvaUFnQnJIYkE1d2NhaU1idk5fVjc3T2dSV2NoSHVCTU9FVVJxV2VhaTM1c1hmSDM5dEowM1hV?oc=5"
-  },
-  {
-   "title": "梁傑財紐約遇襲致死：涉案青少年不認罪",
-   "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYUk1hN1RXZnhBelFpbERPaDhRb0E1dEdWMXB0ODJReTNWSjRTQVQ0dU5td0NaRHp5eUo1aHdYOEJGMEQ4NktxNjkwWFRlc0pVN2ZNLTlxLW04M0NaTHVoQk5NckZPWGfSAWxBVV95cUxPdm9KS1hvaWtlSWM4M0JvWC1VNkM2MV8yNzI4U2Jxb0pXcUJiTXRtUS1MNFhRZGsyTFgxUi1RQ3hTTnlLMWMyVG9aVWJ3RE5KMTdlb0lrSEYzQkpWZmVsOXVNTUREczQ4N083cUI?oc=5"
-  },
-  {
-   "title": "黃國昌爆鄭麗文黑料「選後忙找網軍」！抖出1內幕　她譏：背骨仔是體質",
+   "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5YLVY5ZkJPbzVXMjV0Q1haOE95aG9kcWMycG5ITGtKR3A1c0NBN09YMkxsb2txcEhtanV1bEg4anJRN3h5alE2UtIBTEFVX3lxTE1Kbk9qT0ZEV3BubWRfUngycWFzTTg4ci1sampXX1hXcTMxbkladnJfUS1BWGVmUV9lYmVJWGFYSTJmUkhBMjVYakEzRXo?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5"
   },
   {
-   "title": "G20峰會：特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
-   "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vTXNZVlVGV2sySE5xLVNtXzktVkswQUJlZlhiM1NLMDVRdU1zLUQ3MzMxYjNKMzNkV0pvWHVDRlByMmY2d2JlZDBSM3JjbFJYQW5MVVRGMWRQMmR5VzdMeWhwdVRlSjDSAWxBVV95cUxQYWxxYi03MjNhWFVjeWtfaEsxdTZCSDFINklXRWVSUjNHWnpQSm5IcEx3UllWTmdma29PQXBTcHo0QlBfVm15dTRsYjJuM3BZMG5hM3dmaGVua0hEVG1GeFRFSzlXT3FDRjlDN3I?oc=5"
+   "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5"
   },
   {
-   "title": "沈伯洋45分鐘吸16萬人！斗內金額「破340萬」再刷新紀錄",
+   "title": "全國普發一萬來了！行政院宣布最快入帳時間「郵局ATM領現時程曝」，5地區加碼最高多領10000元",
+   "source": "風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnTW9ZTWlGX1ltQ3d4M1Y3NlBLNEQ5dXN2V0U3cXFKZWgwZ24yUHVtSmlsTUFHMjdCOFlHM1d5ZjVnQ3dFODZOcHNHMUFLcm5h?oc=5"
+  },
+  {
+   "title": "鄭麗文傳抵押房產救黨務！柯志恩再發聲：黨主席不用這麼委屈",
+   "source": "NOWnews今日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FcGF6OC1TbExyQWFKd3dWZkpCYjdWZ194ckxwLThSZV9fbE0zWjJ0R0FKcjgwZGRELWhXMG1LN29pM0FkV1AtRXN4aWPSAVJBVV95cUxOMTIzNUxqSTZWcTBBaXVCNUlBeTZDdWhlci1kdUpPYWgxMzNDdGVSbDhrZGtyOVBodzhsbzZYM09oYi1oV3VwT1NTcXp2enpZYmRn?oc=5"
+  },
+  {
+   "title": "國民黨參加金門縣立委補選 鄭麗文宣布徵召楊鎮浯",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQQ2ZDTFRFTDRIOUROOWNHb1lLdnF4NmdmVllXTDBXTlpjWkoweDdFMWVFWVgzLVNVVU90eG90LU1yeVk2Wk5OYjdhYl92Vmh5TG03OE5lc0pvbk5IdzRIYTBPLWJ4Qm9rQjdLVi1KMXpyNUxOZWJkVGpmVXd3bzRveDNMc2gxTlVfc3l0UnJjMkZqUzY0QWFneHdPWWk4SC0tbTAzTnFiZE04TGEwWC1RbDBQd2VVV21vcFhTUkdVZWpjVm9qeFBEcEF5Y3dSbGZ5U3dnWVc0Uy1HMTNjZTZvanhHaGpnazNmOTJudjNXYXhyNjY3bDAtVURkWHFIOF9MLWFObjJhSGY4VFdQdFlEN21zR1J3Qm5rbWkweHFuMk5DT3pjLWxyX2JzNlIwWjk4WmVybnNlQkFySV9QUXlWaUJfYjc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQWFBqN0x4LTM5RlVJUEh2d0lBVUt5UmZ4X2hBeWVMMzE5SHRFUTlPN25xM2VVeU9EYkgtNEF3THNpU2dBV1kxRUpjN2lRMGN6ZXJnc2RybUF4aTMyQUpGWENFaTFIT0x3LWFHS1laYU5FMjZ4MEp5UlNoR3VmVVMtZ3pHYUNNTXo1aVlnRWVKUDFFOWlNNkl4SW94ellNV3ZmZnc4X2d4OFg0MVd0ZFNuN2QxbDFZbHlLekVjRk9DMzRKdkhpbGJ0VnN6MkUwME1zSlBKVlgzT0FuVmNqN1NXdDJjOTBGLUM2SUtzWWZpclB3UmpSTHMxMlJRWHNhY1lYMFJ5WmxjWmYxdjRUNkRKQ2pfNG1NSWoxOC1UX29jZ2ktcC1Jcmc1VHhzYWlaOEFaX3NiaTN4Q1kxbE1SZVd0S0hfYWw0ZFk3UWpnN3p5RjhLaU9fSlM5SF9QaVE?oc=5"
   },
   {
-   "title": "羅廷瑋喊本國勞工比照移工「生育安置」 他轟：以為高級月子中心？",
-   "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ncWRpNnlqdDlONG5rRVBfbU9SeG5WcGdYSWZvMV9TYkdtLXpMX3dDYndzdnAySng5RHM2bGR6Rkx6X3FuVWFzcXhlY3F6ZGtBdFRudW9lX2hSQVlWNHdSelJBNTRHZk5maWfSAW9BVV95cUxQYVh5TzFIVnN2bEN6djhtRlJMV0hoZlF4ekk4aW9Uc0RMY0MyMy1YQVJRZ0p3UE1SQnNwZ3NnalVENjNHcklEV1BjUExNZ3dMUWZILV92dWhJR2RZeTdJdWVTVWVHYUI2a1Z5Q3YzYkk?oc=5"
+   "title": "備戰2028攤開來談！鄭麗文今中常會後奔台中會盧秀燕",
+   "source": "udn",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TRjlLZzBDTEM1aEpCZVJJNjRKZ3JyVWpIVDFabXQ4NVhZU0hhV1BnMm9xem1RMnJVZzZ4YVdkRHRoZkpIUVZsOXpzQTdLNzFsdFBB0gFYQVVfeXFMUDI4QTVQWjlLRjNNNFNITjk0dE1zZ01RN2FYeGp4OUI3RWk5QlVXNVRUelRidzY3UHJfT0RHb1lpbnNYLVlMeXV4RUVzajhza1JXV2lFYWNPRA?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-15",
- "updated": "23:06"
+ "date": "2026-12-16",
+ "updated": "17:10"
 }
