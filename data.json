@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "16–26°C",
-  "rain": "4%",
-  "umbrella": "不用帶傘",
-  "summary": "有霧"
+  "temp": "18–25°C",
+  "rain": "82%",
+  "umbrella": "要帶傘",
+  "summary": "陣雨"
  },
  "news": [
+  {
+   "title": "今、周六水氣增 吳德榮：首波大陸冷氣團下周日報到低溫8度以下",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05U2tXOFZfajRsdEJpeDVWQTR1Q0NvWmFVMDJvQ0ZFM2wxUU1BSlpGMWl1RmlUcHpENXlvdWFKT1Y3eGZDV0NDQVV6ckZkMlZs0gFWQVVfeXFMTWRlU2pvQmplLTNjZE5SRXBueW5sV2NTVUtzM1lSTlNvUC1kREhlSTZaeHUwb0ZpWXZjWGdrcVFJekdSd1p6QnMwaGg1SU9JQ0ZCenhVM1E?oc=5"
+  },
+  {
+   "title": "陶晶瑩主持雙城論壇挨轟！沈玉琳力挺「主持是她的工作」：錢到位婚喪喜慶都接",
+   "source": "風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xNUtRQkFqbE4zUzdGbmhsbzFnNVBfZExYYmItdnQybmxHaXIzaktlQzFtX0JWMXJkRG1ndTY0QjNpUEJwVTZjT05vQXdBdw?oc=5"
+  },
+  {
+   "title": "民眾黨團欲查任教兼職資料沈伯洋：真的就是雙標",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wR0dFTjk1ZG9WRkZjUkNwRUZyYTdhSEZlTTd2bXpwQ3RYZTAwSWl0X0FhY0FWWGlGTFNNM2hSRVdsaVZuZ092MGxsX1pROXQ3bTg0SGZLMUd1Z1BodTNJ?oc=5"
+  },
   {
    "title": "川習晚宴達成「合作」共識 中方稱川普願賣更多晶片給中國",
    "source": "鉅亨網",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CSVIyMmF6Z2NaVWdVem9GMXZFVFpNSVJaQ2RwVHkwUGpuUjlINGN0Z1E5RGp1U3kzQnBLdXhIcmF4TGV0RW1hUUlQVV9sYlE?oc=5"
   },
   {
-   "title": "國民黨台北市議員汪志冰涉詐領助理費遭聲押禁見",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yUjNzN1BkbkZHSHNnaVl3Q2NfOTZHeTFjSXZONFc3VjV3RTFuLUVvM3RuM1htbHk1cVhhckFRV0VvcXhWRlA2OThOZ0VDOGp3ZXMtYldfR0paX3dubFRr?oc=5"
+   "title": "LTN經濟通》台灣與歐洲命運相連？俄烏戰新啟發",
+   "source": "自由財經",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bkItMnVGU0c0QWRRMl9uYU5PNXJYcUpNRkNoYk9KbmQ5U0VUZkUwNHZGUW83VVVCNXR6U1dOb1RDY1NndEYzRzFEeHBzVEhPcWUtc2NFSVJrTjd2OHVj0gFkQVVfeXFMUHAwUG9GUkpqcVNmQnhHQWdyZ2dBZW84NXBiU0x4X2dzQ3FjTXJFaXVNTF9NOXhEckZaeE1IbXBsQlk5TWJzRDB6eHozWTJ1Z2FaZDN6b0hjUkRNVmxUcE82WU1xeg?oc=5"
   },
   {
-   "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyVDltOUE2ZEFyQTl0a0U4R1dMMHdUc3Q4eFFmR2Zybk10bHRnUjF2TEtTZVYxbW9nTk5BaG9pNkd6N2Iya0xJN1NJMXZ6Q0RO0gFWQVVfeXFMTXdqOE9tdUtDZEpQb1M2TzBLNFpYVXNNTnJoM3VtbVVTUzE2WkdGY25GVm56SFNxbnRKLWxFM2g3Y0tnaXJ0WE1GQWVuWnVZVExmMFpfNHc?oc=5"
+   "title": "沒告知鄭！藍黨團發共同聲明　要求3月中前完成總統提名、須藍白合",
+   "source": "ETtoday新聞雲",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SWHB1OERIeGN5Ym5wT1I4MjlwZERkY0dabTVPdV9VQ19lZ2NjcTUwdmJ6X3NvX3M3T05WcWlDaGVObUREWXBtck1PY2h4TE56dzF1WnpQNy1qa0xKdHfSAUtBVV95cUxPYlZPbVhGMjIxMGdDcDNtb1RVZFdzdnRPNkVwaHc4QkxBdnFEcDM2N2NFamtnemxsZFlMVTJDZHlWUy1qUkdmNU9idDA?oc=5"
   },
   {
-   "title": "主持雙城論壇被出征？蔣萬安挺陶晶瑩：非常不認同網路攻擊與出征",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbk0wXzlIUGU4eFpzYVRjVlE3WnVCdnNoN254Q01GU2o4dW9hdjNBZWZmR1EzSEFxTlRlRXFQZzFDM2JycVdFMNIBTEFVX3lxTE82Uzd0bm44M2Vod25DTUttR0o2bld1ZExRaGVCS3hMSko0S1owcHB2M01OVnZrM19jeFB5bjlaUkJSelVQTllLVnRGcmI?oc=5"
+   "title": "北市議長風雲變／獨家！汪志冰遭羈押！藍搶北市議長過半缺關鍵1票 國民黨排除藍白搭檔",
+   "source": "鏡週刊Mirror Media",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GNlBPREF2eE15UXo3R0N1M0RJalV6WHF1S1h1cFRJenpJWThVbE5KZV9rNThLMjJ0TDZzLW9fOURyclZsaXlFZmlkenVCNGFpbHhrVVN0SGl6bVU?oc=5"
   },
   {
-   "title": "密會蘋果、OpenAI 執行長後發聲，英相柏南：數週內恐見危險 AI 事故",
-   "source": "TechNews 科技新報",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2X1YtWW9ZQzNNNlhoQ256NUUxd3RJUTcwS0ZiSHJBek1qeDZiczJDSmZpLXNSY3A4SldkUlR2VG56VG8td055Ymg5TEFBcUp2aGtxVHdfOGlHUDJuNVJ3WFdZemtjVnlx?oc=5"
-  },
-  {
-   "title": "吳克群赴中喊「罰再多都願意」！台南手搖飲店宣布抵制：不再播他的歌",
+   "title": "沈伯洋書單秒殺卻挨轟？網紅曝「1暗黑原因」酸：難怪島上有一群巨嬰",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQZkdWb1RKVzhaM1lMWjNnT0l6UmM0UU9wZEJSS0RDVXh0aWJydHhmQW9Rb0FYUmxXN0YzVUZmN29TNlZKa3hUTkdRdER2TUtZQ2U1Y1NhYTJndG9wVUtsYV90bWJpSzVhYURzakhNbkMzejVxc3hsUnhtVkNGMF8wSngwMUc4VlZSQWk4RmdEM0Q2UFpURGFfYmtNUEVWa0R4UlZfRUExaUNIekpNa05EUHBkVmVlWjJqNHNvd0c0bXdsYVNvQmU5eHVaTWQzVzUwZU9uRUtlWUZtNkNBOHNDN1JKOEFNYW83ZkI3ZWtWTXJiY2ZvektUaVIwYWNBa080M19URGpkcjd0UkFVWkV3eEdwUmhmeHhmaUNHOUFyclVHQ2p5c0J0S2dMQkQ3eUFmbWZOcERSYWUyNEJDSm1OM3RRNWFod1lZa05LQXVDMGl5QXRiLWRjTnhGd1VEYXY5dnJuZFAwSnhtSlYtdWp1bjJ4cGRzd2NfVmdXM1BRS3N3RURXV2k0SElnVVhaX05CVjhScklZeHRmN3ZGVHM2aGhmbTMyZVE?oc=5"
-  },
-  {
-   "title": "雲林斗六市長選舉驗票結果出爐 藍綠從27票差距拉近只剩個位數",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84WktReEttdGRuTGdVdzBDd3hIdkNXNkVqaVNhTDI1cHhZOHNpSFMwSXBRRnZ1NXhRNFh6ZWJXZHlubzBVR2pqeDk5SGI5REtlY1Vv0gFYQVVfeXFMT0dWdXJSR0o2VG1nNWQwdEZxSkNVYUhUcC15eE1HZjFSMm15S0cwemdxRnV1X1RKckxOVGZCdG9XTW1pMTlZcHdfYU8tZnRiZlk1MzVKRVFzaA?oc=5"
-  },
-  {
-   "title": "國民黨參加金門縣立委補選 鄭麗文宣布徵召楊鎮浯",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQWFBqN0x4LTM5RlVJUEh2d0lBVUt5UmZ4X2hBeWVMMzE5SHRFUTlPN25xM2VVeU9EYkgtNEF3THNpU2dBV1kxRUpjN2lRMGN6ZXJnc2RybUF4aTMyQUpGWENFaTFIT0x3LWFHS1laYU5FMjZ4MEp5UlNoR3VmVVMtZ3pHYUNNTXo1aVlnRWVKUDFFOWlNNkl4SW94ellNV3ZmZnc4X2d4OFg0MVd0ZFNuN2QxbDFZbHlLekVjRk9DMzRKdkhpbGJ0VnN6MkUwME1zSlBKVlgzT0FuVmNqN1NXdDJjOTBGLUM2SUtzWWZpclB3UmpSTHMxMlJRWHNhY1lYMFJ5WmxjWmYxdjRUNkRKQ2pfNG1NSWoxOC1UX29jZ2ktcC1Jcmc1VHhzYWlaOEFaX3NiaTN4Q1kxbE1SZVd0S0hfYWw0ZFk3UWpnN3p5RjhLaU9fSlM5SF9QaVE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNbGZIeVVKTkx3YzY3TXpzeFI1aUJPS1pvMU1FdEJlRFB3RVBBdlBRYVF0RzY2RWp0Q0NnUU9leWZaWEdVcG9hSDhSN1dhaE1XS3Z2T0JfbTFmRVhlNXdjNExab2d1bC1yY0l6M3hUY3hiMTlXM3Y5cTB5MHhhV3c2ZGtHdHNfTzYzRVhTVmMyMGxUMW5faGxQU2l0TTRvNkYyWmdXWi1fMXFRVjlyd3V4T2QzQkZZT0N5cE1WQmI5cTBYNHhha1hSQl9tMUpZS0JJZG1UemtKb3oyeVFiV19PRm96M3lRZVRPR2VYS1ROSUR1ZzA3UE9uVmlQQTE1T1JsR3c3aWFKT3NYU0paYXF2SVF1OTQ0ZWRPMnd5NVhJUmc5clZFNmxITS13Z0VVX21kMHJDNkJLUEFGNjJOQ21ScHpOQnJ6MU9xekRGU2VQc0xlYVZwYlowMVlTTVRuODdrQmF5cWZEempsWGJmNFE?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-16",
- "updated": "17:19"
+ "date": "2026-12-17",
+ "updated": "09:23"
 }
