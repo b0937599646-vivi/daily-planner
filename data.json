@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "17–27°C",
-  "rain": "54%",
+  "temp": "18–25°C",
+  "rain": "100%",
   "umbrella": "要帶傘",
-  "summary": "陰天"
+  "summary": "陣雨"
  },
  "news": [
   {
-   "title": "美股連二揚！輝達飆近12％領軍半導體強彈 費半重返萬點、道瓊大漲逾千點",
-   "source": "Yahoo股市",
-   "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNT0VCVjNXYkNBU3VoRDBsYVU2VmpGaHZZbVBhSFZMQk5ERjQ2NmpsVXBGa2R0TWM2X3EyLXJXOTNlRG11aW9GLVh6Smw2ZlpjT3ZFcWgwZF92akxyOC1LNnZRZnUxeTZWVndmQzdHdUZLbDNDQ1ktNVlTNHZCZEVJdDhqZFJxTEhiVDJoTl9kNzVDU3RHNUp3QkxrZkJ5bkUtZS1GQlZuNUl4UjZQc2FuZ0xBMFBqMW51R0dDamU5N3NZMWt5VU44UldyUkZrNFVvUU5rVnZRWmV2UDFudlRXbEpiVThqczZiTHU3V3cyUUwtSlJDZDJvb09lbFpsQVFDcGtZOFhwUmVDMWNFN2JSajZDZjlmY0JiUG5mQUY4WVpvaER4WWEzakVyUndDYUJjTmE2aDFPam1QbWV3YmttVklIVXh0NjlBdG9OMXZrSDV1YzR5T3BzUDdPdjlJZ09zbHVOMjFfalg4WlZEaTZtQUk5UzlFY0c2WHM4UFZraUxWeDdwUHI4UTJaUWwyUk5kamZwNWhKRW15eTVKUVN1V191c20xeURPdVJrR1poa3hzMnZkMGZfZGRfYTVqWk0?oc=5"
-  },
-  {
-   "title": "今晨大雨濃霧 吳德榮：明晚鋒面挾首波冷氣團 凍到冬至晨下探8度低溫",
+   "title": "今晚鋒面挾首波冷氣團 吳德榮：冬至前探8度低溫 耶誕節又迎強冷空氣",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13Yi0xYVoxQ3pLT19lY0o0RDZVTDJKMVFfUld4bmZLa2dZUFlDWVAxQ0xmOHdHZGp6TTVuLXZ2Smd3VEU5UW12T2I1cXk3ZlJH0gFWQVVfeXFMUGJHdlQ4QU5pQmoyaVdNX1FCd1BsN3U2dzZwZ1RZVzFKNmRVSG41UFpoQnBwWFRVVnJtVjJJZzBGRWlRcUJreXdQcGt5UGplN3lnTXgwOGc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42OUtjTW8ya2NNV0pIbjVpZ1pLNVZpNWxLRm04SUpNMi10RFExYzdOb0ZCM0ttNEViNTBlN0VVVHU1dmR1M2wzUzI4QVMyeDY1?oc=5"
   },
   {
-   "title": "賴清德演講突開罵！國防大學2學員「做1事」遭點名起立，校長也被叫起來， 發言人曝原因",
-   "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oUURhODRuWE9wbXZGeEFFVS1aUktIZFJwaDRyemhMN1FCaXF5d0FmTUVyM003dFRBRWQ0QnZteE9vRkdCUTdlRGdMeUdMbDJn?oc=5"
-  },
-  {
-   "title": "「馬德」涉共諜案重開羈押庭 橋院今晚裁定收押禁見",
-   "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvaEh6SzRQQzRjQVRoX24yTG9oZGRMdmdnRW9QQ0NNT2pFX1NrbnRkUDVZeU5kZEVwa1BJOEI4aEhhT0t2Tk9RcXhOc0R1RlQxb2E1U0dPQXdJalUxT2RPeFVldnZkRW5IblHSAW9BVV95cUxPQzJXZ3pudXlYSVZmbXJGNVJuc1g3QWo2bGg5MVhYNGxJNFBxa19FTGc5OUozX3hFNUVDTENMaTZpSDBZalh5M2E0WURZV21ENDFFU2pUTUFuQTIyNXRtV0puTGhOTVFMaUd1dlBmbVk?oc=5"
-  },
-  {
-   "title": "校事會議最快明年1月中退場！3大修法方向曝　教師遭檢舉處理流程一次看",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zMldlOG1vWHJOcURmcnY2U2VsZzVLOEhMTDhuN0tkYmtua0p6b0pOVDhBZGJiWVVmblRMRHNILUR5YUd0ZTNaS9IBTEFVX3lxTE9zRzFEZ1RjTlJTSWFkeVpKMldMOTN0c3FKWVY2cHBZWTVXbm4yZ0pCQlNqX0pzUVBFeXdEU212M0UwempkSWFDUmVCRUo?oc=5"
-  },
-  {
-   "title": "許芊芊也愛趙建銘？命理師親揭「假戲真愛內幕」陳幸妤早出局",
-   "source": "中時新聞網",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sMU45UmU0TTNHZnp3SlJlb3JKRW1MTWEyTkpVN2s0MG1ZeUZNQ1QyZ0VIdWVKNUkwaWRtMWdvdlpRVTYtOXdWc2trbEdIQTZDT1FxVmRmcGVHdk9DaDNqN01Db0xvOEhLRG1lRHpB?oc=5"
-  },
-  {
-   "title": "行政院通過！中正紀念堂轉型民主教育園區 卓榮泰：成為民主自由的櫥窗",
+   "title": "北海道地震即時畫面曝！台旅客「住飯店19樓」遇1事喊：急死了",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPMFl5Yzg2M2VHVF9YVVJqVkRqUmZQUVhFNG5xRVB0S2VFbExBQTNwa2tCWUJCcGpMbG93cHJLbDY2SV9EY2ZiaXpOQllQNGtJcFhDcUd1ZzZwNVh4VnZDT3haemczaXhXQm4xSWtBVzZzZFRBQ2k3cWpuQWNBN3V5bV9lSnh6bVd1YWx6TXVVWURkUWYwcnIyNHlxVUtzSHp4d0F5NXhxUUNVaXJST0dUZnRDQ0E3WGp4OUlvVHAtcFVwMWpSNmRmenc1ZTlUQ0N3T2lMNHl3SEJMbDRsV3FwZVVOcS1PMGw1amdudXp1emxwTHZyYnJPTHVwalFjZ1lFSWRMLTFHYzczZmJJMjBtQkp5SWNTWW5hN3VjQWV4NTQyajRwd3B5Y0tUbHpLdWdMeFUzOF9LX01KaXpyb3dheVhmM2VIengxOWo0d2tGVEhUYklxYldUQW95bTU2SkF1WkluT0FIazhQaGR4Q0dZZ2JiR1lTR3lIVWVWaW9uWFd6RUJHQXJjeE9kTkMwOFlUZEJiaktQLVVpd1Rsc2tFVVctOFFMYXZFdXZTVDlhQTNxUUw1RXdtSVBqcjhhMHM?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPN3FuQTF1SHdIRGFTb3hPWEVQY25DNFp4TjNIemFCeEtGYjdiRGZkMDZwd0xscTFqbkZxYkt6bzBCZ3Vyc2tSSWFkc0V4S25yeHYxaklBQUFxakV6c3h0c1RkRnBLZGF3MFZpUk1pWThQcGtUQkhXQXlqN1FoM0VwLUk0ZXptbEE1RjV5M19nYmVWVDdNVkpZTnY2WVJXV2JMdzg2WnVHNU1RdDhtMDNjWXg4X0gzSFhHR3lhVDZZWWlBZUhjLVp2Q20tUEVyX0loQWYza243SmFockFCQV9HQXBoRDlvOHVzMmZROF9GeUhJWW9rRHlJbUNSdXFxWFoyVV9URTdqSVQ4VE1zVF84LXFBVnRpMEN2ZG81cWpheWpaQ1MtVVFzNDhQYlZ6X2gwS0U0TndseFNVUDBJUkRDQ0p3WEZuTEdrdmZFM3VmRjlsOF9nd0gxOGswREF1ZXI2cEE4SjU2cHh2S3h5RG12bQ?oc=5"
   },
   {
-   "title": "吳克群喊罰再多都願意　梁文傑直言「不是身不由己」：跟加入共青團一樣",
+   "title": "立院通過總預算普發1萬先予動支案白投反對綠全數棄權",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZNnBKZE83cWtxaUNMZFRwa0tlVTFrV3l5ZG9YaGNLQTNIRkpMT29jVEpBSTBlQWZVM2ZOWWd5N1hBWHhkVlNWYTlpc2M4WnQ5LWw2UXYzX1ZNUDVUeUZN?oc=5"
+  },
+  {
+   "title": "法務部長被嗆「你都講謊話」！黃國昌怒批：鄭銘謙「率領」之下，檢調早淪為當權者的鷹犬",
+   "source": "風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44Ujl1N3JqOWNXXzRxVll3Z3o2NjBRSVlZNUo1aTN6LVF3OWRTTEg2dVRwR0lMMVgyTFZ5VmlQd1J6aG5oTWliODRRWnNyQQ?oc=5"
+  },
+  {
+   "title": "就是要查「客戶的客戶的客戶」 盧特尼克：輝達若沒做好KYC重罰",
+   "source": "自由財經",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCOVFsMnlqbE8xclhrVWxGc1NLQThWbklSWXdndUF6QW1zWkF3cllRdVVXWTY0WUVVNzdEajNCRmE1OGpDMVJ2X0xTOWdTbm9OeHFCT1U1c3EyMi1wN05j0gFkQVVfeXFMT3J6UTZCQXloWkhKdnNBLXZ1X3NOR0hBdWJQb0dTVFdPQkJlU00zZ0tEZXdpYVc2LUlCNl96RzlUNEtQX0hBRng4cUJsc3lmVldQNFJxS1M5Wk10Yzk0cHplY2VyVg?oc=5"
+  },
+  {
+   "title": "定存族有福了！公股銀跟進央行升息12／21起存款利率全面調升- 金融",
+   "source": "工商時報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80SUlDcnpiOS1WcVRqcXhKTEVVOUwycEFGSkJsc0xxV2l4emE5eFVVOE5tcC13czBvSllHOVVpNGc1dGN3UmtBcnYxRmMxSkJBRXhUeEFqdnY2ejAxa1VV?oc=5"
+  },
+  {
+   "title": "移工失聯雇主不能解約？勞動部駁斥：無故連續曠職3天可終止契約",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPNTdIVDFVbWxnNE9kQk9sUXU5aERQdkhGZFVFMmhNWDMyYjZDdXprVWNGU1M1UkUtZW4tWWJwSC1oSWtLQUx0anB1M2Yyd3pfLVJnT1BJbklwbktSZHVsb2x4RjRwclBXelRkbzdPRG80THZCMDBCdEhOX2pDV0JLLXNmcG5GcjRlRmZBTk1VcmllZEJaaWpRbDdod0FaSnY5cFRmYldfZFF3SEhvV25XTjVXZ2I2eVM4Xzk5MTBDc003SXk5VExCZTVxY0NaMTlUMUt1SHFLRV9xcmJraE9nZDVYb1JDYUVDZVN5THg4Und5OUtLYXlab2h4clJCTnNxY2UtS05iam1HMEF3a2RnS3dJeFZEdUN4dVpJN2RYUjZfbEZNRmtNQTEtMGZMWGZjcFY0T1h1TVlfWHZCT1ZnZ3ozdjJWcUJ4R2VPYjZnVTVaZHI2NUYyeXY1RlNST3VkWVIxNDZUb2U0SlZ5V0hiWnhQeVZEdEtSblRfbjBwS0FBV2V3V0tTZDdncHZuR01kVnFjNThTMVpPTk1CdXhVY3BVODBIcU1uQnBfdWRpbUFOTE1XZ0RWUA?oc=5"
+  },
+  {
+   "title": "55刀殺2警！林信吾逆轉逃死　黃偉哲怒發聲",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aZmdGR0QwWHVqYmFwZThQXzI1QnhIbWpnS0JNdlRTYTduaGFLbVEyWHpPQlBUMUJSWkU5LUlaZDdTeXhUVVB3StIBTEFVX3lxTE5WNXF5MW00d25BbVl5QWk4RDlMQjJsVlMxd2lyR0JPY29XN0NjbkV3TEF6b1pOYnZEb1ppY2o4SUVtblpzVnZCQ1VyTks?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05d19aOWQyUENvbDlJVTkya1I0bDdKVWFBLUNNNGZsTXROdllJTjVOa1A4cnM2QU1EdGd3VUxsNnJkcVlCaFhsOdIBTEFVX3lxTE1oWTl3MEFBX09EcENPT0U4Y2F0NXZtVnRJdkRmWDF5djMyVGg0M1M1NVBhaXFBMFBlMUVBaUFUdEV5VW9maUVNd19DWEE?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-18",
- "updated": "07:51"
+ "date": "2026-12-19",
+ "updated": "07:37"
 }
