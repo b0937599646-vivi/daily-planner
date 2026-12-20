@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "11–16°C",
-  "rain": "100%",
-  "umbrella": "要帶傘",
-  "summary": "陣雨"
+  "temp": "10–20°C",
+  "rain": "6%",
+  "umbrella": "不用帶傘",
+  "summary": "多雲時晴"
  },
  "news": [
   {
-   "title": "獨家／1219北捷隨機殺人案1周年！余家昶母「不恨張文父母」：我生了偉大的兒子",
-   "source": "TVBS新聞",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yRVBoTEIzMnRhX3NQNEdZRkxZajhnaWQ3aW9Rc3UzYWFFdlVaeUJxRW9ZWlBUZDdQU2NYSzdRX3BzVXV5VF9FN1RoQkdiZDg?oc=5"
+   "title": "天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
+   "source": "今周刊",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSmItbUFtSXNsY0JvNy1paGc2b19tZEhhRzdJbnM1ZE5RY3c1UFh5RXA4WVBjSzhMNVljUHJpSkFqQTdNY3pBNUZRc2V2c09VTkF5dldJR2RsVXF0MjROWVJsVmZIalpIdkdSeDVmMUpfYWQwWjkxaXc4OWxPc0k2cQ?oc=5"
   },
   {
-   "title": "不是黃國昌！民眾黨大將任新北副市長 李四川小內閣名單曝光：楊智伃也入閣",
+   "title": "林信吾殺兩警卻逃死　徐國勇痛批判決並籲上訴：司法不能孤立於民意之外",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YQk42MGV3d0RZQjY1dlBfSXR2cE5PSmlXUjFZd1F3LTlSSGVYNEJ1ZEZzZTBZSk5rdXVsdmYybUtZZHB5dThrMtIBTEFVX3lxTE1wNFlOMFJjRDQ0a2U5Z2dic0RNN2htb1FveFJKMWhld0pwODRqTE9yUkhIUk5uYkotYnhKMVdDSFBqNWYycFRqWnR4ZXA?oc=5"
+  },
+  {
+   "title": "影／「細漢達達」遭槍殺！槍手棄車萬丹香社公墓焚毀 火燒現場曝光",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hb1h4SFFrU2dQcEJYUTc4M3dVcFl4cTcxOTRZbXVFdzRYUlktcFlONE5iMTNwUFM0eTlrTnV3a3lYU191VkxTdTlET0NKU3Mt0gFWQVVfeXFMUHFpR1VTQVBiSlFtejREWEp5aU5PNG1xdzZyWEZXcWMzRk5LSkJiNTFJRHBLeVptTnR1QXljQzNxcTVhamdGbURseEJTbFVNeXRIMWFSWVE?oc=5"
+  },
+  {
+   "title": "影／超美！合歡山雪霰狂飄 不到2小時積雪3公分",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TX1ZSY1BZT19EZW5RQUVuZ2ZIVG1SbzJDcXZ3MHhYa0lCcFlMMG1qZm5HcTlqVWFLMVZLTHZyRjZpZktzb2RkWEhHZzVnT1Nl0gFWQVVfeXFMTjdNcERISFduTmIwaFBTeXJrZlBBZC1Gc3lBRlRJOVhabGQ3WGZqUWo0a2xacmhQMUs4bnQzN1VqSzhIX00tX056bGdZalRkQi1nZVkwSHc?oc=5"
+  },
+  {
+   "title": "台灣移工議題吵翻！網批刻意製造對立 質疑「為引進中國移工鋪路？」",
+   "source": "自由財經",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NGVQTUluTVhicEZIMTBNbmpKcjQ1My1vd0pWVFBXM082a1FrekhqNm9iZmRLVGdnYmFpU3BSQ180UmtRQVpzMkRHWU5uSzM4OWVqR2dJZzVPSFVSZFJz0gFkQVVfeXFMTTVuOHNvYVBqMTZ6SXJEeHVmUXRReWtRcm00b1RMelFCaGd2T18zTl8zY2trbTRIYl9GNkZrSGZrdlFnS1Rnd2tNUGNHLWNoS005aFAwcFRNY0YxQ1R4c0lsZnRSZA?oc=5"
+  },
+  {
+   "title": "不只全民普發一萬元！6縣市地區加碼「每人最高20000元」 入帳發放時間資格一次看",
    "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNFpPN2lYQ0FnbnhFbWtSaUNTdjRrUmc4RGVMT3hEczhYeDQ5a2xhYXY5Zm5kUWlRUWhvU09vVl9yNkNXQTV2T1BkdzBwQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56MlV3SUVrQ2RRVVdWWUVzbUtWVzJZQ3lHN25HeEdTazJweVMwUngwaDZJWkM2c19selBwOWJ5cWNFenR5TXNQby03TGNkbE8y?oc=5"
   },
   {
-   "title": "台製晶片川普稱中國製造 學者點1關鍵恐刻意非口誤：凸顯美國優先急迫性",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SLTdDX1luWDJUU3AtNzBDaVI4N3FGSzI5RUE2cjlaWENNLVF3VVRQeEdXSFVJVDdDcDl2OVAwd2c0Rlk1YUoyc2FOa3NGT2900gFWQVVfeXFMTzZuTjFsR2wtTXBLdjZYTzMzelA1UVRCUkpJT2Z3OVk5enlsVVR5TFNxcFE1S1F0b0RUR0FiV3h6TE9DeGZ4cUJfd1FyakpnWFhtS255N1E?oc=5"
+   "title": "川普稱台灣晶片中國製 科技專家嗆「噴垃圾話」：若真的美國早跪地上",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPT3ZXTHNpYzhRblNVZzNhYWtRa3R3cVNHSEhiY1VQdGZZQVRqekpDSFBrNzh3WVh2eTdrMlExeW11WXhnREd4YVlBcl93N0toV2lFMlF0cXFYSVJOckxhaGZybG80cGFJYnQ1Vms0eTM5cHB5THFyS0xDY1Nfb3g0QXNFY1lwb0hZYTlnTExseklNY29CcFBGdlctMGdoLTVHRkV0VFVGRHZaZjBMTGFUSHNsVU9fd0lxR3ZsMThweEtsU2VtS3l1anVubXFkVU1tUWptSHlmQnVGZVNGXzFmWDBUV0VxTWVLWTdDdUgwNWt5TENDcjBPV21QM2ZIcjJZSjZXVmhNeEhEcTVLMkNSR0NROGJkY0tBcjJjZjNteVVxVUZiZHlOcDE0SExSWTA3dG9wcmU0dlZUS0VZZENBOURQa1FxemNqaG1WOXYyX0RZVzB0S19YSGFJOXoxeXVOMXNrQWozUVc3T3ptaDRITTFDZHM2Yk1vZmkyOHg2Nkg1R0JMdnhGdVgybTZwQ010emY0czJobWJIMFZjZzBQamRhd3lWOUU?oc=5"
   },
   {
-   "title": "北極渦旋逼近歷史低溫紀錄！鄭明典曬1圖揭最新預測：「1現象」恐再發生",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5mUERXd0cwdjE1VUp3eUpsN0NpWUtEY0F1NFRJVnNQbnkta3ZEYnJNTVFyRTRGd0VTODhJd1V1a0EzejNob1VDadIBTEFVX3lxTE5qNXBIRmd2d0diSFlQazF1b0EwWnFnVVI3UTh3QXBvamZPdkY1UE55bjNnbEY3bWEzYWFiTjFxUnBESWVwT3lGaEVrOS0?oc=5"
-  },
-  {
-   "title": "「你是不是台灣人」包商防曬包緊緊慘被公審 台電發聲了",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FQmpNVGJ0dUpiekdfWmFrRW1oOFV2anJ2bWp0ZXNCaFFGdjY1WTFWZ0ZyX3pLTGtVdG9uNTJHSFRDb1NsX1B3NG9iTllTX1hJ0gFWQVVfeXFMUDZHUk1taEowb0ZLMzdsWF85X3d5R3h5TEo3dTZOYmxlVjdMTVdkM3NlRkJCbW82bmp5Y28wd1M4MnZJdWZFVEREb2kwaGRWMzJ0V0R2b3c?oc=5"
-  },
-  {
-   "title": "台南殺警二審改無期…翁曉玲：蔡英文、賴總統廢死縱容 司法向凶手傾斜",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sTnptZmxCWWxfUkNBSE9WcVJici02WkgwdElXWU1MczVzaHlhbVVfV19qSDUtMC1aNERONkY4YjRqZnJtTWZfMWQxbmJVTmdq0gFWQVVfeXFMT3pycnI4M1BneEFQV0R1ZjZEdUEtY1BUNG5OUExQa0VBR2VlV09hWElmbjNydmdVMnVFeDZGbndUdE1vUVVnaGo0a0JDLVVpUEM1ak1SYmc?oc=5"
-  },
-  {
-   "title": "彰化立委補選民進黨3議員出局？陳素月表態了",
+   "title": "批盧秀燕軟趴趴選什麼總統？沈富雄：最好不要選",
    "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Cbjkwd3J4aC1RMDB1MFdzVEc4eHN1R2Q1Szk0ZjhDMTVTOU1Ub2otODM4U3VqdjBOczMxazNDcE1xbWJtLXRma1dNYk04cWV2VFNTZ2NZQkxGQW5IUWN2YW5NSVBuRlZXM3fSAW9BVV95cUxQUTBPRXFmemg2eFlWVlJpTjZDMGk5cm8xczRvZ3hCcDVrdjdwZTJlOWdib2pzZGhZcUlpc1B1WHptelNDSVk4cTU1b2dvMVBxdVVHcjRrcmt2Z19aa1VtNVB4ZXVXTGVXaTNhT0lWWFk?oc=5"
-  },
-  {
-   "title": "民眾黨索資北大查沈伯洋！秦慧珠揪「1點」打臉白營",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhcU54V1hTc3FRUlFKZjRieU04dml3a3BjVDhTdDFEZDVUWm1sWXpGdF9Nam9NXzR6ZkpUZ1I4VXRzMW9qSlVOX9IBTEFVX3lxTFBUcFZHT2pUeEx2elhWSWZsd3EtNElncG91SGd1UDFwRVhhdWhVVFp5WjI2VnZWaFUxeHlZeEZRcFZSbE56UzZ3YzJoMUk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zeWR3bDQwb0I2TFM5YktGYV9MVkM3Nlc5V2xmcVBFUTUxaUVpUXp3VjR6UE50cHc5aUp6RFNYTFhNZkJ4V01aLWdtZjZmTS1TazZNOTVqTjlxSldjZkhQclBLdjI4UUYxSmfSAW9BVV95cUxPVGlQWDVfaG9lbl9lWnpKM1hrb2thcDlZRWFJaXlpVHltb3ZVYllHREF5SlVCaklHVXlhQXlCeDZlSnZRbEVXTHVDNkgzSlIyc19fcWEwbHhiaElKOFZpSVpTX0FBd2dJc0pxY3ZfWE0?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-20",
- "updated": "07:27"
+ "date": "2026-12-21",
+ "updated": "07:26"
 }
