@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "10–20°C",
-  "rain": "6%",
+  "temp": "13–23°C",
+  "rain": "0%",
   "umbrella": "不用帶傘",
-  "summary": "多雲時晴"
+  "summary": "有霧"
  },
  "news": [
   {
-   "title": "天氣／冷氣團低溫特報！5縣市恐「跌破10度」，強烈冷空氣持續南侵，真正威力還在後頭？10日預報先看",
-   "source": "今周刊",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSmItbUFtSXNsY0JvNy1paGc2b19tZEhhRzdJbnM1ZE5RY3c1UFh5RXA4WVBjSzhMNVljUHJpSkFqQTdNY3pBNUZRc2V2c09VTkF5dldJR2RsVXF0MjROWVJsVmZIalpIdkdSeDVmMUpfYWQwWjkxaXc4OWxPc0k2cQ?oc=5"
+   "title": "黃仁勳一致歉、台積電跌35元終結連4漲！分析師：守穩2117元能反攻",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPQjk0a20yTlNiYTEzSXBwZFN6ZWJyc253OXA0aEtqOE9zcXFySl8wYmN0SjlaREU2RXB2OHpJbng4cnZDWVNLQkVzdk54SE1jQjNqazBPdHNpQ1VFZjU1Nmx3Q3U3eFNVUVNsSVJOTExpMHo0cm15Y18yelo3U1U1cE41SmdDc2ZfcEUyci1PRG82M0p4RmVKM2dETlUtVGFYdEhyNmpKV0doMnRGV3NpWjhpTmJmNm1zRi1qYjlNLTAxVGdzMUp0R2RZOGxYRzNIV1ZOSXhOS2FIcWVhakNvMmRMYWUzTGF3T0R2bUhmSWVfall5N1pLYzFPXzZpdk9lelAzUEpZNU1oSTNpbml5djdyOHZqRG1WVDdZbHRqakhlOU9XQ1hDQkhRYlpKMlY2SDFOOFNvNmRTanpjZXBFa0NkY3FENDhqNHl3NWVQRngzOERUbXUwZDYtRXc5THk0X3FoTExoNUExU3RlaUlpd1FUckdKem5vZUlMd0Q2cllrRmZtTFY3WS1pYzk3ekVZU0d5SGQ4ZzZpanAxZ3FHaGpYVTFBcTNU?oc=5"
   },
   {
-   "title": "林信吾殺兩警卻逃死　徐國勇痛批判決並籲上訴：司法不能孤立於民意之外",
+   "title": "林信吾殺2警逃死！台南高檢提三審上訴　總統府：司法應回應社會期待",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YQk42MGV3d0RZQjY1dlBfSXR2cE5PSmlXUjFZd1F3LTlSSGVYNEJ1ZEZzZTBZSk5rdXVsdmYybUtZZHB5dThrMtIBTEFVX3lxTE1wNFlOMFJjRDQ0a2U5Z2dic0RNN2htb1FveFJKMWhld0pwODRqTE9yUkhIUk5uYkotYnhKMVdDSFBqNWYycFRqWnR4ZXA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QajV1bUQ2WTQwQ1hDNks5c0ZqNFNZdUVIREVFdkduak9pSmhHRzdDeGRVeHZOVmRvaElzUm5mOVphbjB6NlE4YtIBTEFVX3lxTE4xM3o5Xzl0NUZUYkRBcDVnNnJ5dmkwRTM5ZVhoX29qcTFOZUhOSGYtdjJRaG0yakNUY2U4M2Y3dkhGZ3dnS284Z08zZV8?oc=5"
   },
   {
-   "title": "再一次服務雲林人？傳張麗善卸任後北漂 新職是李四川副市長",
+   "title": "華碩副總裁不倫／外遇人妻下屬遭控以私害公 直擊華碩副總裁婚外同居生活",
+   "source": "鏡週刊Mirror Media",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERGxFdHZ3MW1RNVVjamhzQ0ZXbDVUckJzUzVxNUprYXJDcjllMzljaXRIUjQzaUdsNmNnbVd2MnFSWklZMUdoMUo2UkxzMUdtSi1BSEVqVGk1NWM?oc=5"
+  },
+  {
+   "title": "川普宣佈對無煙煤加徵100％進口關稅 台灣等夥伴享15％上限",
+   "source": "自由財經",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nbFpvMWRJUGpZdWNSeWFUeEhCTnF6YXBfMW5yRlk5djZmaS13MGY1MFY4ZVZZTWtVSXpydkJSRkptQ3VqUEViSS0tbmtReksxSW1ZODFlR25kX2RFYnFJ0gFkQVVfeXFMTWZaT3psc1M0cUFDc1pGN2FXYkpQWVppTnBjOExtcXZFV0ROVlU3cWRDRHRRdkN0Zm5iN2VFYkE5SUkyUEltNjVXOTV2V2VjbDI0M3Y5aGg5NkZKWVdJUklFamdLWg?oc=5"
+  },
+  {
+   "title": "今起回暖 吳德榮：周五首波強烈大陸冷氣團報到 周末恐再創入冬低溫",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3SE1mQV9HS3BJVkVnR09nV3NEeEhPWWJHLVN6UE1PNVZwS25JcmNveEJYS2ZRbGdVcWM2dlI2NjdBM25PVDJULTRpZzE2UEFNZXhn0gFYQVVfeXFMTWMtWkFnZGZDeUFEc0pFWDllQzBPbnlRaWZHY2d1ZVQ5cm5ZdzhraXdxWm1JTExiSFdLcHUxRFJSczc1X01lWHhua3BZS1R0QlZ6ZmhrdUNPdQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96NXFxRGZRX29tUWFZVWIzbjVjOWhnaWNPNlNNV2xSR1ZGcWhUcEo4NlRqMHRldlVHOFZiZTJ4akNRRU5DSnkzN1cwZ2ZzQmhL0gFWQVVfeXFMTll5QlNOY2hoV2k2UENiaWd5TUNNRFhqN3Y4YmxLMHhOaXprX2UyVzYzSmhOX2tJSDZRc3BOR1hxWUp1TzJzeHlrQUpkVDNQaWRGN0ljSVE?oc=5"
   },
   {
-   "title": "出私人招待所連挨5槍！高雄知名角頭「細漢達達」妻友面前遭狙殺",
-   "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54Slg0aWptWXdjTHZMYVcxd283b3gycFRxMEJ2MHNtTi04YWNMcVQ5a0I1S0VUOHc4UmF2TERrYlRsdVhzZ18yTXdjcEc5WHMzN0RwWFdEemNFcElFZ1ZhUzVHLU9PQU1F0gFuQVVfeXFMTVhHMkFkUGJpaThoRFJFMFAxTW9zRmVtZ0tVYzFmb0FQMWc3NXRGeWRVZFVkMTQ5eEFBQlZ4SnhHMDRGWWtrbGI2U2dTMEtIYlpKNzY2cTEybmMxQzhfR09aS0lVY2VJZWhGdFhhYmc?oc=5"
-  },
-  {
-   "title": "影／超美！合歡山雪霰狂飄 不到2小時積雪3公分",
+   "title": "基隆生變…國民黨2資深議員退黨 衝擊議長選舉",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TX1ZSY1BZT19EZW5RQUVuZ2ZIVG1SbzJDcXZ3MHhYa0lCcFlMMG1qZm5HcTlqVWFLMVZLTHZyRjZpZktzb2RkWEhHZzVnT1Nl0gFWQVVfeXFMTjdNcERISFduTmIwaFBTeXJrZlBBZC1Gc3lBRlRJOVhabGQ3WGZqUWo0a2xacmhQMUs4bnQzN1VqSzhIX00tX056bGdZalRkQi1nZVkwSHc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsYXY2NmpnRlZSZVJacmptM1hadmx3QW1IZTl0SFZtRU43OHRwUzVoLWpacm0weWo3a1QtREEzeXNjc2lxMDhqeGFKUU9qMUg2Rm840gFYQVVfeXFMT2stR1BhWDFWNGJmRzJLdjlhTGNwOFgzLTlkaVlZM3ZIdm1tSndIaXQxRlAyZXQ3b3hTa1p2eVJXNUFfcGIxZ2Y5U2VKdlRJTVhwcnlpMTlvZg?oc=5"
   },
   {
-   "title": "移工集會繞行台北車站訴求正視低薪及過勞問題",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tU0phc0Uyd1Jtb2ZMREhyVlBkR0lNZDRHNWRlcDRUeTMyNFh5cEdvVWxzSEUzRHRrZU1hVFRmUjkxZzlBUTNyc3M0OERJclBwbl9nVkdlNFhud1RfTGNR?oc=5"
+   "title": "奧美廣告總監獵巫台電測量員大翻車！公司粉專被灌爆 集團2點聲明急滅火",
+   "source": "風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13QmREZll4QjRzaHc4WFJPRVBuamFvN2dNOERSTmRrRl8xOEZrTXRvTE90ejVWUzNMOWxsYlR5dkNiTThwQS1tQ0trZDYzUQ?oc=5"
   },
   {
-   "title": "川普稱台灣晶片「中國製造」 許美華：若真的美國早就跪地上",
+   "title": "桃園副市長從台東借將？傳張善政全力勸進饒慶鈴",
    "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Cc2JCY1lrcHRtazBKdzNsRFNqc2gtcVA5TGRhX3dPaE9qTjhDSUVZdUx1R1dkWTNJeklnbjdQYUlmejVZNk9IcmU5ZWNyTjJhQUFmZDJjWjh2SkhvOGhDcmsyYmlSREl5N0HSAW9BVV95cUxQb3o0RmIzX2o4ZmJpMnk2M2NxV2ZKaWc4bmJva28tYXd6bi1kdUpWRHFZcTBSWG12dmJjUDFMUURDT0NxMXFBSDZlZGRmc29oYlVwSzFPcGJuSXhIVUo0ZzNwM0pIQU9ZVEhwVy1ZOTA?oc=5"
-  },
-  {
-   "title": "2028藍軍誰來戰大位？沈富雄：很擔心她不選後面就沒人了- 政治",
-   "source": "中時新聞網",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wUDRzNkd0bHJEZW9TRDh3cWpuYndRVFl5YU0yQ29qTXZadzFoZmJyRC1SYllHSnZFTklOWGtvaGJ6OVdQeDRYOFFwYUI4T2JWd1lsU2NWYnlTQjlNT1k0eDlWV1FMSXNXZGdDbDhB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hNnhCZWRTVTF6OW1VTEczaHJILVU0dlJJQ2l6OWdDR2JlWkxJaW05SkQ5c0hEUUdJdWxtNV9NT0lpdjhsNzRvdWZNaUU0aFExYUt4UjhXbzFweGhCSkpmb2pnNmZWX1M3c2fSAW9BVV95cUxQdEFkdUl2NTNFZGZ4N3hBUTlER0VpQlpFRm5IQ1J1NWFmSjg0VUp2eGI3VTZaZkY3MENRdmFZUzQ2dmlJMXpMaE1xaWlJM1JEd251em94Nm5ZYzZlSGJoLVUwRzJva2JQWVlIWmhRWms?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-21",
- "updated": "07:48"
+ "date": "2026-12-22",
+ "updated": "10:03"
 }
