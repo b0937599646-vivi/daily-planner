@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "13–24°C",
-  "rain": "0%",
-  "umbrella": "不用帶傘",
-  "summary": "有霧"
+  "temp": "17–23°C",
+  "rain": "47%",
+  "umbrella": "可帶備用傘",
+  "summary": "陣雨"
  },
  "news": [
   {
-   "title": "黃仁勳一致歉、台積電跌35元終結連4漲！分析師：守穩2117元能反攻",
-   "source": "Yahoo股市",
-   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPQjk0a20yTlNiYTEzSXBwZFN6ZWJyc253OXA0aEtqOE9zcXFySl8wYmN0SjlaREU2RXB2OHpJbng4cnZDWVNLQkVzdk54SE1jQjNqazBPdHNpQ1VFZjU1Nmx3Q3U3eFNVUVNsSVJOTExpMHo0cm15Y18yelo3U1U1cE41SmdDc2ZfcEUyci1PRG82M0p4RmVKM2dETlUtVGFYdEhyNmpKV0doMnRGV3NpWjhpTmJmNm1zRi1qYjlNLTAxVGdzMUp0R2RZOGxYRzNIV1ZOSXhOS2FIcWVhakNvMmRMYWUzTGF3T0R2bUhmSWVfall5N1pLYzFPXzZpdk9lelAzUEpZNU1oSTNpbml5djdyOHZqRG1WVDdZbHRqakhlOU9XQ1hDQkhRYlpKMlY2SDFOOFNvNmRTanpjZXBFa0NkY3FENDhqNHl3NWVQRngzOERUbXUwZDYtRXc5THk0X3FoTExoNUExU3RlaUlpd1FUckdKem5vZUlMd0Q2cllrRmZtTFY3WS1pYzk3ekVZU0d5SGQ4ZzZpanAxZ3FHaGpYVTFBcTNU?oc=5"
+   "title": "殺警案林信吾逃死！她揭「國民黨可惡操作手法」：想提煉成2028政治柴火",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNekNYOVViU3oxQzlXdXMxeFduSGxsMDJjSlJFUHhXTnVfTi1FQTlrb2xXNndUNkJKQURHUDJiY3JaT3UwUlhtZU5GcVI3b09OelhvR3JEby0xcnhRTWpFOWc0UWJIMWx3OHJRcF9KR0trNExkZkNOZkJxeXFqTVFkSHBHa3V6X0RSUUhOQ0FzY2tlaWl0OTFfdXY0bF9rOUZLMjdqNGFCWlJPMnh0enlMc0xNNXpJQktCdDZNUWtNdGMtYkVOTWktU3RNdWVYUWVVeW0wRlBGRFF2TWZaOW5fVVFmbUoxb2czdjU4TnRpejJqdHFTQXZvQ253S3Ewb20wa3VuZGdTSHZjVWNGMG9NTmpkVzhaWmIwNzVid3gxUGNSQWZPbDRLNENybEVQZnd0Q0VFTjNLc2t3NmJITG83ZFhfSWlnM2Qta3lpZFVhUno0ZHNqT0NOT1RoT2RfZjV5MEplVXE3NUl3V3dBUmlOOHpVelAtVHlUOFRKNkFjbGFFOWcwQkpiZWVfczFtYzVDUHh4RzJLX1lxdXFhbWIwQw?oc=5"
   },
   {
-   "title": "林信吾殺2警逃死！台南高檢提三審上訴　總統府：司法應回應社會期待",
+   "title": "今回暖！連假急凍轉雨挑戰「首波寒流」　低溫下探9度專家示警了",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QajV1bUQ2WTQwQ1hDNks5c0ZqNFNZdUVIREVFdkduak9pSmhHRzdDeGRVeHZOVmRvaElzUm5mOVphbjB6NlE4YtIBTEFVX3lxTE4xM3o5Xzl0NUZUYkRBcDVnNnJ5dmkwRTM5ZVhoX29qcTFOZUhOSGYtdjJRaG0yakNUY2U4M2Y3dkhGZ3dnS284Z08zZV8?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BNW9PU2VlWVN1Z3pBM3N0d2ZWUTgxZ3ZlX1NnY2tobzEycTVqOUctak85NURRUFV3LVZ3R2VUb216RmJvTEhLUdIBTEFVX3lxTFB1Q0VPdEprRnhOTEdIUmFadmJySmtTN3l0WVZaTW5vTk5wYy1ZOElBZDl4NHRsQTc4UmV5V1BHdkNzNXNSYUZKLWZmbWc?oc=5"
   },
   {
-   "title": "今起回暖 吳德榮：周五首波強烈大陸冷氣團報到 周末恐再創入冬低溫",
+   "title": "病主法修正…善終自主 家屬不能阻撓",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96NXFxRGZRX29tUWFZVWIzbjVjOWhnaWNPNlNNV2xSR1ZGcWhUcEo4NlRqMHRldlVHOFZiZTJ4akNRRU5DSnkzN1cwZ2ZzQmhL0gFWQVVfeXFMTll5QlNOY2hoV2k2UENiaWd5TUNNRFhqN3Y4YmxLMHhOaXprX2UyVzYzSmhOX2tJSDZRc3BOR1hxWUp1TzJzeHlrQUpkVDNQaWRGN0ljSVE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83WkdOemIxZ04zZWtYZEg3VkJkbHRkTVR0M3JNdFZWVE91U04wV0cwYnV5MWxER0VJelR1ZXNKT2Q3UkFWQXdRT1podmd3bXhx0gFWQVVfeXFMT05NX2Q5bUFvZ3lZa0JIWU1TY2RMSjM2SDVVcVFSMEVUUG1aSHZ6eVJMV3lSSENBS2R2ZUozOF81OXZfMjZLUDBNT2pEaTY1NnRGWW9WS1E?oc=5"
   },
   {
-   "title": "美國宣布1物課徵100%關稅！台灣稅率曝光",
-   "source": "東森新聞",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Bd2NyNTBYZkNmZm5KZXBMa1lKTU9aT1ZRbEVMbi1tMWRNc29XWkFCTUFVREpxSXhiUHo1bG93ZG9DcVF2NmhDd2FWcHNmV3psMmNN?oc=5"
+   "title": "談晶片總Cue台灣 郭明錤揭川普在蓋防火牆 晶片管制恐還沒完！",
+   "source": "工商時報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mSUlRMlNvakRuYWN2VGV4clhJVnA3UXBFLWN2cTJYNS1sOXNxYS11ZmNUY0VHX2J4VzYxSlJBR0lNNWpkQ3poczVLdzBvT21qcjBLUHhUMDRJRXQwd25z?oc=5"
   },
   {
-   "title": "華碩全球副總裁驚爆不淪人妻 女下屬被酸地下副總裁",
-   "source": "自由財經",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93V3BvaThmank0X3R5Y2JhajBlTWROVjhNdG1aS1cwVmUtM2RzSV9RYUxYLVNrSHdNWEo3bzMxN3Q4Q3hJUHJqTGZkdW9CQ0tGREpLcHhobzFQU1ZlcVdZ0gFkQVVfeXFMTUduSXluOXFXNjRvR1dLa0NTLU5YeXM3bVNzQVJDaEl3clR2MGMxNmNRLVJ0MlcxMGVjSWhsc0NITGNrZ3VsQjd4S2RsRXdQTkpFSmtQdEJCUmhsWFFhTkdTc2FENg?oc=5"
-  },
-  {
-   "title": "基隆生變…國民黨2資深議員退黨 衝擊議長選舉",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsYXY2NmpnRlZSZVJacmptM1hadmx3QW1IZTl0SFZtRU43OHRwUzVoLWpacm0weWo3a1QtREEzeXNjc2lxMDhqeGFKUU9qMUg2Rm840gFYQVVfeXFMT2stR1BhWDFWNGJmRzJLdjlhTGNwOFgzLTlkaVlZM3ZIdm1tSndIaXQxRlAyZXQ3b3hTa1p2eVJXNUFfcGIxZ2Y5U2VKdlRJTVhwcnlpMTlvZg?oc=5"
-  },
-  {
-   "title": "桃園副市長從台東借將？傳張善政全力勸進饒慶鈴",
-   "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hNnhCZWRTVTF6OW1VTEczaHJILVU0dlJJQ2l6OWdDR2JlWkxJaW05SkQ5c0hEUUdJdWxtNV9NT0lpdjhsNzRvdWZNaUU0aFExYUt4UjhXbzFweGhCSkpmb2pnNmZWX1M3c2fSAW9BVV95cUxQdEFkdUl2NTNFZGZ4N3hBUTlER0VpQlpFRm5IQ1J1NWFmSjg0VUp2eGI3VTZaZkY3MENRdmFZUzQ2dmlJMXpMaE1xaWlJM1JEd251em94Nm5ZYzZlSGJoLVUwRzJva2JQWVlIWmhRWms?oc=5"
-  },
-  {
-   "title": "奧美廣告總監獵巫台電測量員大翻車！公司粉專被灌爆 集團2點聲明急滅火",
+   "title": "趕快儲水！明天10縣市大停水「最長10小時早上就沒水洗澡煮飯」， 家裡停水範圍一鍵查詢",
    "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13QmREZll4QjRzaHc4WFJPRVBuamFvN2dNOERSTmRrRl8xOEZrTXRvTE90ejVWUzNMOWxsYlR5dkNiTThwQS1tQ0trZDYzUQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpMGxNcC12N0c0ZmpSbkVzTGwwaFBlRV9TQmIxa1BlVk9UM01qSkU5S19MSFVVWExSUzRKalhYNi1DY0o0MHhBOVZTMEo4NVI2?oc=5"
+  },
+  {
+   "title": "中國時隔11年再現MERS釀1死！感染源成謎 病毒有多危險？",
+   "source": "鉅亨網",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HQllrdTc2U2tLXzcySXdzT2dHSzA2SnhpdTY2NkpKblpSWFJJRUpva084LVhOR0VnSjYyd1QyMTFYTkNFaGhxLUFrT1pCaU0?oc=5"
+  },
+  {
+   "title": "奧美高層接連翻車 游淑慧曝經濟部10年70億行銷…長期列得標廠商",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96WXJkNlZ6Wm5pVnQ0LUdxQkgxMDNqWlB2YUI2cnUxYnFOaUhjNFMxWGtkekROUjZXOEwzRU5UOFh3QmRSN0k5N01XT1RCaTF30gFWQVVfeXFMTllyc0lJR2VuNDRxTzZEaVNJUjBsNVVMTzRMM1JFUWtLdWg4a1ZPdmZTMWJzSXlreFZPdGxIR3dDdmJ2dWpLeDlSNmZ5Ni1sTlFxTU00V2c?oc=5"
+  },
+  {
+   "title": "告別25年北市議會生涯! 秦慧珠化身網紅開箱\"蔣稿機\"",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQNXhNSWllZWN0akVmUVBaTHFXNTY3WXpXTlBEanZDRXJneFhuRVlUTnVJcDBZcWhQWnRLRUtYaUVvOUxabWpGN2JkSEJsWGR5d2ZianlHRFR4clpfZHFnSFFFNUh1WThsdlBVdm4yRlFuRW5NejlxM0RuelJ3V0prUFNqNGtTQzcwMXhxb2xKV0tid2dSRVpmTmo3VnlxLUlGVXJhakNuTWt0ZEUyOGxLV0FBZ2RmS0MzT2wwT18yRU9lU3NCWEhOZ252eEJZZ1NzeV9qdkYwdEVwSGRkckRUOVhIaHF6M09JQ0JwYkREU1BIazhZQ0QwaFpUWVMyTG5xRG0wNDBWRXY5ektYOGdYYU8wb0VSeXZKY3E1Nk5CeVhlc1lKVDNSYXMxc3RrN2ZfUnhWOHJtTUotT0JpZklpYU1EOFlnMks4eXhGNTlVdW55ZVBl?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-22",
- "updated": "10:22"
+ "date": "2026-12-23",
+ "updated": "08:24"
 }
