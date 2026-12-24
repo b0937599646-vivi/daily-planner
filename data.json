@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "17–24°C",
-  "rain": "47%",
-  "umbrella": "可帶備用傘",
-  "summary": "陣雨"
+  "temp": "19–28°C",
+  "rain": "2%",
+  "umbrella": "不用帶傘",
+  "summary": "陰天"
  },
  "news": [
   {
-   "title": "川普質疑晶片出口管制法案！警告晶片股恐大跌 未承諾簽署",
-   "source": "鉅亨網",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oekhxT015cWFQUWVtRUVsSE5UVDhPVmJFOEZ6UWRINmxzblZkTmF6MndoS045NEZoTmFMeXg5amp3cGtQWXNHN0pSU0VnRTA?oc=5"
+   "title": "影／逾千人「路過」台南高分院！警攔宣傳車引爆怒火 群眾喊「衝進去」法院急關大門",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10ZmJUYWZsc1VhTS1fOGljeVR0WkpPdTdkNEw1WHoxOHpSN3N3RExMallFZmpGTXVYVGZ4UmljZlRvcVBSeS1Nclk3X1ZxZlV1OXBV0gFYQVVfeXFMTXE1X3RWdTZ4dU0xUWYwNTBBSUduTVdYaDRQS3FaeEZiajJlZ3E1Vk9TNDJocjExUWJmTlpLZTVqRmpfc3VhV2ZvZ1daNFQ4cHZUcDl0NmRHNg?oc=5"
   },
   {
-   "title": "今回溫高溫飆27度！週五挑戰寒流「全台斷崖式降溫」：最低溫恐不到6℃",
+   "title": "明雪崩式降溫！連假「挑戰今冬最冷」估跌破6℃ 跨年夜天氣曝",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQWkRzSVcyX3lTQ1NQdnF2UHRRODJrS05sWHpPSFRnTW8wSGl1Q1NnSmlRLXNYZjJ4b1ppNkZtMzM5TmZodWlfVFo0UlNXWDBxNnVkeHFlS014SERSU1hPc2dlS3hGR0diSWZsc2w4Y2I4VEs0dE0tMERfWTZiTTRYU2g2MzZhOTh2MFotUURQYk5KMmY3MFF1ejZOZjNkNW1OR1Rzb2gtXzlISDVnWlZCRm52MjNHekVtVEJMbFZPRUJHdEVLMHZzejZsYjlydEhNNmxyZVVMRUE4TUhIWFZfdDR5ZE9wZTlETUVmbjhIV01vMmZSTGhScWdMdGVsREd3OUQyd3Y4bnl2TEZWWG05Wm1wbXhtWV9qQmdWcWtjd0wzTnBFZW5pRW9FaEc1UnVac1l1ZmxENndqM0Qyd3pud2lvbUdKdndjRnBScUVCZGViblJBbDJtTVFHMXB0WHplWnotRFh4V1hxdlRybm9JUDkzX3BaNWFzemVudlg2SDlRWXdjTC1MNHA1UFBZcU1tX2dJ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQNktjQ0o3WTBVSVhZVmlwd1RWMGItVmtMSXEwYV9yTGtPM01yNUc4NXNONXY4WWRUTzgtS0w0V3R5R2N5QWJyTG1VenFkNXNpNzYydmdJWUtRUXpBNmg0UkJ2d3ljT2RxdFV5ZkdnVGZUMlNGMDYySVpTdGNyT3p5aDhNdzhDNDdiRkl3Z2h3aUFKRHFHTmhHZThsN3FLelVoN29YeFF0X1pOb0Yzd2tZWjJtdGg0QUxtY1JUZHpuV1NxZ3ZXNGtTM2lVMDl0dE5OWnB1YWFubmM0OFV1LTJITXFOOWQyRXFsQ0JTYlV4U1l0ekgtTFg0bkxvdS1tRWI2aUdmTjNsN3RWOXRIZGxGc1FuSWxrRzJYZU1LR0QtdllyZXEyWEdob3VpUHdnRkx2OEJRVjh5Z0Jfd2xmVnZFV3F4N1FENFYteUlTRUoyWHlwV1VoUjQwbUNGQnA4RmgtT0JXa2VicHdrTkR4eFE?oc=5"
   },
   {
-   "title": "林信吾逃死掀戰！王定宇翻舊片：藍營的他提「減少死刑」　迴力鏢網看傻",
+   "title": "普發1萬時程出爐財部：5管道領取、1/20起分流登記",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhYU1qT19WT3NPb1V6TG8xaVU0N015REEwQlVnYm5vM0dPWGQ2YndHQlZRVXpHMlZuTld0MmxlOFBkU1pUaUVGMTU0UE5zdTZSTE9qd3ZOYk8zbkVGRnc?oc=5"
+  },
+  {
+   "title": "陳世軒宣布角逐新北市副議長　喊爭取「和他」搭配",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83RzdpdjRvWEdwN3F5VTZFTE8ySU1XazZkR3FxazN2Wm9qWnB6WlVEZlRvM1VlZ2F5QUxxeHJ6V3VsdkpWR1JWMdIBTEFVX3lxTE5mVjJpODZVSVhzZkRoS21NMVdINE0tUVRJYzVFTWo0c3NzSEdWZEtCRlJUMmlBVlNOLURxOVhVQWNyZ01FQVAzSmFuSEg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1tdzVMODV4aWZpbjZoR2cycGY4WVNUb05DYTlKTzhmNS1MY2UtQkZrWW01OElwc252LXd4MkkwRXQzV0hYUk1zM9IBTEFVX3lxTE5la0RMb3RNR0pDNGhUOVJjeEJVYnBEZ3NOVWdJWmt0ZTdORGtpZWJFVEZXYW9PWVE0YXI4d0daM2FkTmpkNG1UWEVfZUg?oc=5"
   },
   {
-   "title": "病主法修正…善終自主 家屬不能阻撓",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83WkdOemIxZ04zZWtYZEg3VkJkbHRkTVR0M3JNdFZWVE91U04wV0cwYnV5MWxER0VJelR1ZXNKT2Q3UkFWQXdRT1podmd3bXhx0gFWQVVfeXFMT05NX2Q5bUFvZ3lZa0JIWU1TY2RMSjM2SDVVcVFSMEVUUG1aSHZ6eVJMV3lSSENBS2R2ZUozOF81OXZfMjZLUDBNT2pEaTY1NnRGWW9WS1E?oc=5"
+   "title": "LTN經濟通》致死率高病毒 印度南部現蹤",
+   "source": "自由財經",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nSVRhYXhobjdodUFUOUM0UHAydzJsQ3BqZTNZQ2taTFcxSVU2djJTbWtWR3JCS0xfbXVueWpJdHhjM0s1b0twNHJMcDZGQXVqN0IyS1E4ZkpLMTVwZnJr0gFkQVVfeXFMTlQ5cllGRktzMXpWaERYdEFLcTRvWWpiR3hfZ1l1NzlzcG9EMzNPajVOZE5KaTJTMVh4RTZsYlcwQ3gtSHZNaGtMSmpyVnRlVnN6UmYwUHJzb29vNUc5SzkxRDVnTA?oc=5"
   },
   {
-   "title": "三重分局巡邏車執勤與機車猛撞！21歲騎士身亡 2影片還原撞擊瞬間",
+   "title": "章家瑄50歲尪睡夢中猝逝！曾參與《寒單》、《粽邪3》 遺作明年上映",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQbkhfREc4a3B4c25mVzFLM3NORWJjZHhTZzk0M2Rub2VkWUtGX2RzWHFWclNHLUZKRFZTNFNtYWdyQ3ZaM2RtZFZlUjIzTUlTb2ZsVERBeTlOV1lORFl4Sk5qb2lQaHNNQXZoTmRmOExZMTZvOW1mNnV3RGxXQlFpM1BCYnltbC16SG14SUl4bVo4dGtEdERwSkx5Y1d2VlBILVRzTEs0Z0NRNXZ2R3VuZW5ySXgzQkRxblRraUZqaS1FSWd4ZEJESUFFRzBfWHZLdS1LRDB1aDNsdlhtbG9fU0FGdGM4V2ZQQXBvelZNbzB1RkpUTzBUWWNaTHZTM05uMHhMeXotT2FKNjdhaW5EVEtUTGVWZGRPSXhKS1JXNmJDQ2VoOXN4ZWo0Zi1CcmNGX202UEdTQmpNMUZZV0xLcnlCN2lfeEN2R2dHV2JmdFIyLS1jZU5jOWNCdTdUSHF2Z2MxMWE4cVNDRmU3c2RHSmFENEhud3ZsZHAwNmVFejR6dFhpcWNjUWR6RTNFRXBGTlNjNGFxZDkxa2h3ZEE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPcW1ZNEJlYzJXZTdSbFhiMHNUa3N0YnF3ZHQwY3k0c3VueFlPZnppUjhIQmJ3czF4RjlCdVI2TjF5MzFGazJreVBvUW9TOUNXS05TckNaSnpUQW5pVVlIaWpyUWMwYzQza3pTbGNIRjJ0QXZoU2NyNnIwQWk2S1ZCQU4tX013RnRTejM3blhydklBaUhveVM5Q3FHNUNwZGxmeWl0ZFpXaW02eGhXdldTcno1SXdoQnFzZHVqM3JsRUpzdlpGV1lhQkVaQ2xmZkJxR2F2S0JXX0pWcHNJX1F2Ym5fY1hEeEZ4VGZKaGZkOFlLV2p6WTluSE5GQ3VpLWpuQVUzR1dWbjMyMEp5dVZsM2d6eFR0RDFEUEcyQ1NhMHJEX2RXNENSZHlPVF9MXzNLVWVrREJCc0xQR1liMllJTkQ1aGdpNlFiUV9kaWF2MDN5V3JqdDNpUVBBVGptMVFSdUVyeUZvZFlmY2RtemtwZg?oc=5"
   },
   {
-   "title": "趕快儲水！明天10縣市大停水「最長10小時早上就沒水洗澡煮飯」， 家裡停水範圍一鍵查詢",
-   "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpMGxNcC12N0c0ZmpSbkVzTGwwaFBlRV9TQmIxa1BlVk9UM01qSkU5S19MSFVVWExSUzRKalhYNi1DY0o0MHhBOVZTMEo4NVI2?oc=5"
-  },
-  {
-   "title": "獵巫惹議…奧美廣告 10年獲經部2.64億元",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2Rmc4clVLaGFydWhCbExzbWlBb0pDMjdvZXNqQndfMFNPVDdBSHFsWkllYi1YVkI2SzFUV3BLSDVxLWQ2UGMzTlZfSnpzeDJ30gFWQVVfeXFMTlZSS2Y4MEgtYXNyVlhSaXBjMU1BU3N0SkFad0xQZkR0WkpFLVJPa0RXT2ktbWJvblJCVXUyc2RZN0pNbG5laUhXRzJZLUJCZVF4dzVDSUE?oc=5"
-  },
-  {
-   "title": "北市正副議長選舉藍不理白 趙少康批混蛋：用心非常壞",
+   "title": "「沒有妃系賴系」 陳亭妃率13綠議員表態挺黨中央正副議長決定",
    "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DYURGd3V0YUh3ZHVVMmI3TzkwYXQyM01Mc3kzZ1phLVdRYjY1VWRoN0lnTjlLWnpDRXd0RHM1LWlvekI4aklFNTJITTVUdUtQSGhaTmZZY0Y1WGdSbzRRSkJqWWd3ODNEMFHSAW9BVV95cUxNVXl0bHl0UHc3el9CalBVWVhsZzBieEViU2JTTXlHXzVTSlV1cXRDaW13N2FQS211SnMwUFN5bVJaa3JjaDBhSG05bWIxUFNpeUhTTEdWLXNKeUhHM01KMDY2Y203UGxQTjVnVDRIUkk?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4LUszTndoa1hQa3NpZlB6Zm1PVVl6NkxrVGpfRFZfZGVkRU1rVG1WX290Rl96Q0VRX29nY2lfM3B5U2tVVUZLQ21mVFFaZmxJczFmUTVjTzdJY2daVWVsanZ6UHc0M3dibmfSAW9BVV95cUxQTGpnUl9Nc2ZHQXdfb0xoT3RuNWpucnU0ZWl1bU5Wck1jMG5ZVU42Nks3X3B3Vk5MOThFS0txT01zRlAzalUyYlVSbk5OaUFuX0pRbUowdzdoTFFxV29vX29Zek9SZkR5Y3hQeXNIRFU?oc=5"
+  },
+  {
+   "title": "剛當選議員就遭約談！林姿妙2兒子、前立委捲信大水泥案全聲押",
+   "source": "中時新聞網",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93c0VDcExWM1ZTTEJJbDhuSF9QTVlnX2JIMHlJVHFWVW8zeXJhdHVNRHRmcmxEelEtM3FyWUFhN1V0cFZheC1pMFlWX0NudjVCRHhEOUpGWjMtbVFhV3RYV2l2ajd5NXpMdENhZ2p3?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-23",
- "updated": "08:43"
+ "date": "2026-12-24",
+ "updated": "08:12"
 }
