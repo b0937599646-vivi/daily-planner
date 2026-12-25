@@ -1,9 +1,9 @@
 {
  "weather": {
-  "temp": "13–22°C",
+  "temp": "12–24°C",
   "rain": "43%",
   "umbrella": "可帶備用傘",
-  "summary": "毛毛雨"
+  "summary": "陰天"
  },
  "news": [
   {
@@ -22,6 +22,16 @@
    "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNdnQtNWJsQWpzUnpRd1FjSmNKYkVCZ3BCNWFiV1VmSktIemFIWmtkak82VmMzUnRGX1pHQW9zYm1hTGFrNjF4aTdqWkdXMHZtVFhfaVMxTzdFMkdMczNZQ0VDTmdBdTZDdUNoOUctVmVrSHpuRldZdVJESldnbk4welA2NWFORkNOektrM05HWFU0d3EtRnlGc1V4QmUxTjVxQ3hrMGo4NUI1WjNaVnJ6eWJ3LUFINjJmT3FWczkyYTJLT0lXRmNmZm0ydUhmUEUyUnNDVmwtNU5qMHRRb19wRGhoSnNibjlpTmdGSmlScVdoMjNxOVZQd3ZObnlrUTFsamFDU1NlSUlMWVl1X3ZIMFRsMmE5dWNIaW9GX2RfOGNZZEZVRDM0R25VakcyYVdielJpR1djRkk1cVFWcUhVZWFyeHhHaTdrelIydVl6RW0wMmI0aUJFQmxZdnN3bkRFU3pJcXJjOTJGTm9jT2lLbjhBa0ZVMUJWa1ViMHAzSUU2RXFhSHVFaC01OGdmU3I4clppcE1GcG0zVm5yLXc?oc=5"
   },
   {
+   "title": "百人默哀55秒抗議林信吾逃死！曹兄舉血衣：法官滾出來　網紅悄現身聲援",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aNExxMjJxRFhqck9VSTdGQXZ5Z21yRnllVjBiYlJEQTNBMWxONDd3S1BGNnhpMF9UeVotb2NMWlpFaDF1dGJkZNIBTEFVX3lxTFBvd1FOVnlIbm4yb2Rxd3hjUGtwaHNZWUJEZ1l6UWgzUDNyS0l0YnBGcm9Ja0oyS3lJUGdBalBIOFdwbzBiWE83Zl8tVHY?oc=5"
+  },
+  {
+   "title": "33年黨齡面臨二度開除！嘉義縣議員黃榮利宣布退出民進黨",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DbnRWdzVSMll5WVZYZDYtWTlPUm91UDQ2SjBsaVd3bU1KaXhGNjIyS1Q0TmptSmZlSGNveW9YSjZrZXJEM19fUFpQblFFVTJnaHg4TWdEN1F3Q0cxMTdkbWw1ZHBSbWNFVEHSAW9BVV95cUxOZUhQV2UxTkFNUmpvbWhrS0U0LV9fLWpoMVBBc3VxUEVtSjB6TGRodEg4OXJ3STF4ZE5CUU9iekVqUHo5bDE0T1ZaX3B4ai1xTWt0OExkMnNURmNoYW5iWFVfNUNDVjVkVVBTX0x0cHM?oc=5"
+  },
+  {
    "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
    "source": "BBC",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWWG5FbVAtaU10OVdsS3FyRU40OTR4LTV2ZE1qaU5zclpmUS0weTVqZEhGbU01ZGExNlA1c3ZZbTgtcGk4QWItNTU2ek16VnhadmIxcGtZMS1tNzdSNDVEQnFRY19mRknSAWxBVV95cUxOV1BBRkVneEFVUUNFdGtBYU96UjVQNGZ6SnNkUFBQckFzR2VTMG9SNWZoUzZscWFBNHB4QW9EcWJKYWtVNUhrbUVXU0xnd2djYWpyMW40NTd5azZXUVhnUTliZEdrTTNFeHZ3Skg?oc=5"
@@ -32,22 +42,12 @@
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uQ2REclRaQVJUQ2hrRWprRU1Xb2djWVA1QWRFMVdKeVBsVjlaLUhVVmJkUXVrZV96VHNZbWpIWWtHeU9jdTd3TtIBTEFVX3lxTE1ySXJQbTNjRGNsOXIyU05aYjVsVXg1RFgxWVV2cnhsRUdKaVpNYzNESmRQVmgyLWRNSGFrR2tjR29KRFViRXRhQ1I3YVo?oc=5"
   },
   {
-   "title": "普發1萬最快1/26入帳 領取資格、方式懶人包一次看懂",
-   "source": "自由財經",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43SGJEZU5ZcmdTYXgzektMczBkMElkVHhxcEhmRFpiSG1PZEFkalJVeDNnSjhBV2FwNU1pTlk4SWc5NGxoNXNMakthTTVaUzJkTmhRUUdsbGF3VUV3YTJ30gFkQVVfeXFMTVNhcHZWUlhTMXVSZ0hHc0NPc29PNkIxQVRlSTl3UDJ2VlNqWEVfRHNNeWNWcVB6QXJTbEY3OTFGQVFLYV95Z3FSZU1tWWlWcWNtdGN0OHJUTTg3YTJuUnlGcFdzMA?oc=5"
-  },
-  {
-   "title": "連假期間存在資安漏洞 林飛帆：政府研議精進或調整非必要服務",
-   "source": "Yahoo股市",
-   "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNMi1NSHNlNDhjU2UzNy05LXowMnd4cUVzcjV4ZFJkbWRVc3ZzZ3k3WnM0cGs3WUt2aFRfTVNWRHlhbWpmV3I4bThxLVlyWFh3aklSV25SYlRqTkxIZXRNTUJqVlA3eUh0QVBQTjFXMFpqMjBIaFZPa3c5X011TTQ5bE9HQ1hseldhTUh6eUFfQy1KZG9KVjJsbFNNekhjVHhEdXp3bVgzWVQ0Z0lYUFJSUUs2RlhlYVBaZ09mRko3ejZrLTZPelFnWHJ1YzZZT3pVR3g4NjZFYkRtMHE4eEFKZjdkTmpIRWxhQU96dGdXb1BYQWxsQlNXbzdheklTOF9lY0NISHFycUUzRWRwbEJ0TEE4YlVqSkhUUmhoX25uZFVJUnpZTjVBN3E3c0lqQzZ0MGtSdHVvZ3pRWkdqSG92amtzNDBKYklOQVRUUm0xZGRnTkNuNU1PX0lnVTRnbzhPcXdXekVibnRveXZ6bXQtLU5DVmEtcGJDYlhmQVdfd2ZUWWxGcXVSQUQ1RUQ4VVhUb3BJcVhDT1lLM3FvX2M2aVln?oc=5"
-  },
-  {
-   "title": "藍營立委、議員對藍白合態度不同！秦慧珠揭背後考量、黃暐瀚：茅塞頓開",
-   "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JVjl4WkVjazF5RnpVekxSSDh5VlJvaGhfamt0TkFBZEhONUFhSWhLaWhMazg3YzBIUUZOYmluWUZYWkM2N1EzTU9FSWpHM2plZnhKaUt4b2hGaTltN05rdllFcFNfalQ5U3fSAW9BVV95cUxONWFCSzJtS3p5ZUNoNTR6SHVTbTZ5LXNGLUFtTWE3VHh5VmpMZU8wZTRHcG9MYlBvTGJNWkt4bUNDekgtNUZaZ1VkWGJ1ZzlkYUF3WEpJWVF6Tkh4cU9keklhRkwtWDBVTUJmb2JjN28?oc=5"
+   "title": "驚訝沈伯洋選舉花破億？他轟陶晶瑩沒有做功課：12年前柯文哲就花1.4億",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNVXNpUElFajdJZldISllreXVPbV9POWZvZGpqUk9YTXpUUU5aZ1ZmTV96b0NXcEFWNUpNbFIzVHpOMlNCaWVJTlBseDI3T1ZuVU4wc3JvdXluS00ybzMwd3NXQkl4YVB3Z1BfSnJ0dV9FQVRjNFBCbWFSc1J2MHplTHEzVVVmYjVVenJkRWxqVjRqZVVJdXN4N1ZRLWlpX0tTZG0xZXM4dThzR2JoX0EyVjNaSGZDeEpxYUc2amFMS3lMRlRRRkxFMmRFS3IzTDd4UGVwYkZLMWY0Z1NjNGxfTFFqcVkzS3FYazhuRGhOYU4wc2RIR1E3Mk9MLUlmak15ZmN2VDdtbUZvZUpxdXlFaEVZZkloZGNkbE5YYUdPX3FEQTZQY1RkcXZyRlY2a1IzV1RvMHRzSU5qbzIya3p2REJZOXFYNkZzYlk5ZHhsZTI0UUdILTU0eWQ0eHlmazFkaG00c0s1aEdrelo4bGd3d0hYRlBwQWlFdkJXeHVZMkZRUnl6QVBHc0NqQ0RXWmtWR0FpQXBGX0hfVExXc2lFUnZPY3pvaVJlWkdncw?oc=5"
   }
  ],
  "errors": [],
  "date": "2026-12-25",
- "updated": "08:06"
+ "updated": "08:40"
 }
