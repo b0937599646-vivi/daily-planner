@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "12–24°C",
-  "rain": "43%",
-  "umbrella": "可帶備用傘",
-  "summary": "陰天"
+  "temp": "10–12°C",
+  "rain": "100%",
+  "umbrella": "要帶傘",
+  "summary": "毛毛雨"
  },
  "news": [
   {
-   "title": "入冬首波寒流報到全台凍番薯 專家曝最冷時段 台南以北恐風寒效應顯著",
-   "source": "udn",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CM1hlbnE2dHp2Nk9UZVVDeGhaZmV3Yk1Yd0Q4eDJvTTgyaVVaLXhNaEZLbFFicXVMU3JybnhiOHZmdGhqY093bjBRcDJWbFRR0gFWQVVfeXFMTXNLd21oWmh6MGg5RGh0QWthYmFLZ3ZrMXlIXzYzR25KMFpOZ0d2LTBmTjJ6dDNqU1dnZC1oX1ZZRlNxeFpCTDdWRU1NdGdncTF1N2Y3WkE?oc=5"
-  },
-  {
-   "title": "暗網兜售 逾422萬筆台灣病患資料外洩",
-   "source": "udn",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BOGYzZzlSTHJMcTFXVGZEWDJYZ2lJTzNkVEp4Z1RVN3hFc3BlcFJ6VGIzR3FWT1hURW91d1ZBYlpzUklTcHJxdFBCY2pSb24x0gFWQVVfeXFMTXNPMjhfNnVFOGh5MTEzTGtQUG0tbkYxUTZLaW9fUURveVk0cUYyeG9YZkxGZHFqVzViazFtWTdjZVlXUjNwX19ZcUZGb2p5Vm53bWVOaHc?oc=5"
-  },
-  {
-   "title": "不是情侶吵架！男大生撞三重馳援警車亡 真相曝：「5分鐘狂接5通報案」",
+   "title": "下探6度！寒流殺到18縣市低溫特報 雨彈連炸2天",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNdnQtNWJsQWpzUnpRd1FjSmNKYkVCZ3BCNWFiV1VmSktIemFIWmtkak82VmMzUnRGX1pHQW9zYm1hTGFrNjF4aTdqWkdXMHZtVFhfaVMxTzdFMkdMczNZQ0VDTmdBdTZDdUNoOUctVmVrSHpuRldZdVJESldnbk4welA2NWFORkNOektrM05HWFU0d3EtRnlGc1V4QmUxTjVxQ3hrMGo4NUI1WjNaVnJ6eWJ3LUFINjJmT3FWczkyYTJLT0lXRmNmZm0ydUhmUEUyUnNDVmwtNU5qMHRRb19wRGhoSnNibjlpTmdGSmlScVdoMjNxOVZQd3ZObnlrUTFsamFDU1NlSUlMWVl1X3ZIMFRsMmE5dWNIaW9GX2RfOGNZZEZVRDM0R25VakcyYVdielJpR1djRkk1cVFWcUhVZWFyeHhHaTdrelIydVl6RW0wMmI0aUJFQmxZdnN3bkRFU3pJcXJjOTJGTm9jT2lLbjhBa0ZVMUJWa1ViMHAzSUU2RXFhSHVFaC01OGdmU3I4clppcE1GcG0zVm5yLXc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNLXNXQWVUZ0FPX2xfYWVHbFBJSkRpWHlUX2puSkV1Q2VZbnF5OWlocUdkS2Y1VDZNeGlhNlZ1NVA3UEtnY0NaVGpsck1JRGFBWUxUZ2M1SUFkTVRXNFhmeTVlVHd5ekNvZTVFWlduX0dRQVNjOGYyb0NrMUM3aTRfMDdLZ3FYNlk2SGw4NDkwbXFKX3ZuMlRld3lPUEhzamp2X1BNUjB0VHZGR3dMd2I2cVBFZWZESFdoTVMyNzlfMHhfakNSd2NjMW5ZZV9aa0tkVTZsclhJQUxGMmRnUkNHZkdLVnRKV0hIZTc0SGo0Zk1QTlpURFo2Y0RjUm1DM2ZYbTJLQ2M2S1lEZ3Rod2U1dFZyaUVpd2FiQV9oei0zMEpFa3NVdlRVWDNCckZFdkdTbThv?oc=5"
   },
   {
-   "title": "百人默哀55秒抗議林信吾逃死！曹兄舉血衣：法官滾出來　網紅悄現身聲援",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aNExxMjJxRFhqck9VSTdGQXZ5Z21yRnllVjBiYlJEQTNBMWxONDd3S1BGNnhpMF9UeVotb2NMWlpFaDF1dGJkZNIBTEFVX3lxTFBvd1FOVnlIbm4yb2Rxd3hjUGtwaHNZWUJEZ1l6UWgzUDNyS0l0YnBGcm9Ja0oyS3lJUGdBalBIOFdwbzBiWE83Zl8tVHY?oc=5"
-  },
-  {
-   "title": "33年黨齡面臨二度開除！嘉義縣議員黃榮利宣布退出民進黨",
-   "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DbnRWdzVSMll5WVZYZDYtWTlPUm91UDQ2SjBsaVd3bU1KaXhGNjIyS1Q0TmptSmZlSGNveW9YSjZrZXJEM19fUFpQblFFVTJnaHg4TWdEN1F3Q0cxMTdkbWw1ZHBSbWNFVEHSAW9BVV95cUxOZUhQV2UxTkFNUmpvbWhrS0U0LV9fLWpoMVBBc3VxUEVtSjB6TGRodEg4OXJ3STF4ZE5CUU9iekVqUHo5bDE0T1ZaX3B4ai1xTWt0OExkMnNURmNoYW5iWFVfNUNDVjVkVVBTX0x0cHM?oc=5"
-  },
-  {
-   "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
-   "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWWG5FbVAtaU10OVdsS3FyRU40OTR4LTV2ZE1qaU5zclpmUS0weTVqZEhGbU01ZGExNlA1c3ZZbTgtcGk4QWItNTU2ek16VnhadmIxcGtZMS1tNzdSNDVEQnFRY19mRknSAWxBVV95cUxOV1BBRkVneEFVUUNFdGtBYU96UjVQNGZ6SnNkUFBQckFzR2VTMG9SNWZoUzZscWFBNHB4QW9EcWJKYWtVNUhrbUVXU0xnd2djYWpyMW40NTd5azZXUVhnUTliZEdrTTNFeHZ3Skg?oc=5"
-  },
-  {
-   "title": "蔣萬安出手「藍白合」半套？黃國昌令議長投藍：副議長投張志豪",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uQ2REclRaQVJUQ2hrRWprRU1Xb2djWVA1QWRFMVdKeVBsVjlaLUhVVmJkUXVrZV96VHNZbWpIWWtHeU9jdTd3TtIBTEFVX3lxTE1ySXJQbTNjRGNsOXIyU05aYjVsVXg1RFgxWVV2cnhsRUdKaVpNYzNESmRQVmgyLWRNSGFrR2tjR29KRFViRXRhQ1I3YVo?oc=5"
-  },
-  {
-   "title": "驚訝沈伯洋選舉花破億？他轟陶晶瑩沒有做功課：12年前柯文哲就花1.4億",
+   "title": "行憲紀念日連假首日國道晚間順暢 明留意16地雷路段 國5北向恐塞至深夜",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNVXNpUElFajdJZldISllreXVPbV9POWZvZGpqUk9YTXpUUU5aZ1ZmTV96b0NXcEFWNUpNbFIzVHpOMlNCaWVJTlBseDI3T1ZuVU4wc3JvdXluS00ybzMwd3NXQkl4YVB3Z1BfSnJ0dV9FQVRjNFBCbWFSc1J2MHplTHEzVVVmYjVVenJkRWxqVjRqZVVJdXN4N1ZRLWlpX0tTZG0xZXM4dThzR2JoX0EyVjNaSGZDeEpxYUc2amFMS3lMRlRRRkxFMmRFS3IzTDd4UGVwYkZLMWY0Z1NjNGxfTFFqcVkzS3FYazhuRGhOYU4wc2RIR1E3Mk9MLUlmak15ZmN2VDdtbUZvZUpxdXlFaEVZZkloZGNkbE5YYUdPX3FEQTZQY1RkcXZyRlY2a1IzV1RvMHRzSU5qbzIya3p2REJZOXFYNkZzYlk5ZHhsZTI0UUdILTU0eWQ0eHlmazFkaG00c0s1aEdrelo4bGd3d0hYRlBwQWlFdkJXeHVZMkZRUnl6QVBHc0NqQ0RXWmtWR0FpQXBGX0hfVExXc2lFUnZPY3pvaVJlWkdncw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOQ2R6VG54eW9lVWtsQ2tBQ2Vhd3dMVUExSk1qOTMtaTRrdkJRcURTSDJRazladHFGR05KU3ZrTXd4QmhNV3U5WTlXQXk1TGZZVTIzSFA1ODR2VFlCQkU5c2dEUHRwcmE0RlAtY2hiMjhrZldpVk9ya0s1WmlyWlBjdTBXZFZyeWJIOVM5TF8tNGNaZjJ6Zlo3aXpndEhIYjBSeTd1OHNhdF9NVV9FVUptR2cwMWF1c1MxTmZoanJQcE45bFlOR1NDUWo5blNOazVUcVlfNWRRcVpmdE5Md0pVU2VaaDdYekpXS0x3bEZYUkJoY1Z1bjdyOHJTYXA0QkhzVmprckdITk5IT3VSYngyZUc2ZXp0bWVoYlhlUVRIcWRpZ3BjNkx1U2FXMURaUGNvQ2RnS3BjZ2dCTERYS3FGcmRLb0hRQzlUOTZhYURJSVQ3dEVobUZrQWFMNEdRN1c1TlAtWm9Ed0dpcFVEQ3Q5N1NRWnU4Vkhpel9MNjVpWXZGSTMwTHQ2VXNTNWM0VUtRTWx1cDBpVE5QNWlvM29FY2xmZy1zemdkSERnY3IwVm5WQk55LUtNN2syZzFTbm5kSnZub3JrTHYzRkR0MnlqVWxCVFBFRHhROHZGVzJqWFVxSWJjR0JDWlRiaS1qeHdkajNuVnBTR2w1UEdEb0E?oc=5"
+  },
+  {
+   "title": "黑馬殺出…台鋼力薦沈柏洋任中職會長 蔡其昌稱不知球團會選誰",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iRkR0emVlQkoyRVVWUjVfeWo5dVZUSnBYVFJ0X01wUldmcDZ5cWo5SVNUYzNoZ3NfOUJmUTIwS1hyUGZ6TF9NRlJoU25PcUF00gFWQVVfeXFMT3kyTmJYZE9fMHVGMExJNjR4a2Q2YVpoeDRtdWNlUGJOVm5JaGlqeUJUZ0QtdkEtZGhZNm45NnpUb0x5RjNVVXF5NXAtdDBDZXdDR3ZQNVE?oc=5"
+  },
+  {
+   "title": "李四川兒子罕見曝光！神情、招牌眉毛神似老爸低調現身就職典禮",
+   "source": "NOWnews今日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUcGo3TGlBTHJ4V2pLT08ySHBFS1dGWTh2amlwYk1sQTlVQk5SOHdKUTh0eGNUdjlKbUN5U2EzYmRadVVVcDI4eXA5MWM?oc=5"
+  },
+  {
+   "title": "22縣市議長選舉結果出爐 藍14席綠3席無黨籍5席",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1td21HSVNSWUE5Y19acThqdUFuRGJvejFVa05FZ2FYMV9jVlhIQW9xVjNueDRnUGttanA0TVVzZklVZTdDdkdaTE1TWlhiVjMxTGhYX2NLY3JLc0VXZzU0?oc=5"
+  },
+  {
+   "title": "全國普發1萬元入帳倒數！游庭皓曝「大普發時代」平均負債：萬一股市不如預期呢？",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOeTZxWXZHd3U1NVNfOFJOby1ldURCNlRQVlFWeGZZaHZmOVRoYkZWLWRVRGFVY2JwaWVaTFE1S0lIVlNsVjRHOC1tMDVuam5MUkJTR2x5c2J6eTZSWF9CMGpzSkI1TEhPeGFqdWUtX2o3b19vUWV0ckltcnhQek5NYlZSNDFjSGs1MlRNNlN0NFNxOFZKTUxqbjVTVjY1aUtjd09Zc2xDaHVHeDg0LWwtT0t6UDV3QlZqeXFiWFhrYXF5SkU3ekx0eHhUYlRxckp2X0tmQ1M5Vmg2c0tGVHpGRmI1V2V4V1BYNV9aTXNQcWpBMkRXMTJTYzZ2MUxOZWI1eDRYMFFWZExCVnF2bDhEWV9OQWRKRF9ITlFpbmtpZ3c3eEQwcnZUcVJvampNbkRsWEp5RDNqcFFuOFFnYkxrQlUwNDFFYVAxb3YtWDZaUHRWb2k3ODdpMC1BVmtWMkNNUmFzVDJYRVI4Z0d4dXRNNFB1NlZoc2VCX3c?oc=5"
+  },
+  {
+   "title": "「王妃」就職掀波…小商人稱藍綠議員「貼臉開大」 萬美玲駁斥：今未到議會",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tOG9yRDI3WFE5MUxBWG90THgyNGFiam1GZmFLS2dOZnNPTW1ENkk1ZnpqY1dLajg2T19IVVcyOFM2OUZfWWdLNjhGSm5wZE9LQVpz0gFYQVVfeXFMTUlTa3ZXQktjazJaWENObkNuTHdFVUk1YWxpNUhvVU1UaVpZSTNkRm1ub0VOSWFxUWVVazFHVmRZdWwtcXlKcGFXQ01zVThLWkprUjdaLTl5UA?oc=5"
+  },
+  {
+   "title": "苗博雅時隔兩週發文！慘遭洗版狂問「殺警案逃死」 賈永婕現身暖喊1句",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQNkxrblRqZUl0WXFEVjlrVEpWNVZNLWJkX1Qtb1dISXZaUTJjajh3eUh5Z25ic3VwanQxTFdRMUItcV8tWi1PTmtFRXJOMExlWHpaMmFGbmFlalBUeVBmS0w2ZTFMbHEwT1ZoTmJRSUlhdzBhR0lnVW12alZySTBpaW9xeFNLenVVSXFIVnkxMTJ5TEdVbFpzQm0tSk9vSWZ1N1pnWUlzQlVZV0pCRE50d2FCdVpuVU1JekxHS1RNTEFzVGlsYV94RzRIS2lrTmVyeWZMdHYxclJubzB2R0dyc1VJeWM3U01OTDFxVXJmNldRTnVXTS1rTlVvd0JHVnJsU3ozejlEMWlMcEtlb1RWSS1DVkE5bmZNeG41bC1BaFgtLVlTaEh5dnBSQzdfVUk0azJzV1RHMWlnZVZfcldPTUZuM3dPR3UyT1dqUkZhY3I4amVhdWc3bEU1dHQ2VlU2V3A3bkNudDRRaVMwaXQ2ZWh1SE9ZWml2bU5WdEMzSUdLbFVJMlBaeGNJbXFYb2pRa0o2dHNONVBqLU5IN3VpMWFLWTQ5UlV6?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-25",
- "updated": "08:40"
+ "date": "2026-12-26",
+ "updated": "07:53"
 }
