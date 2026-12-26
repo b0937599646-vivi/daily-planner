@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "9–12°C",
-  "rain": "100%",
-  "umbrella": "要帶傘",
-  "summary": "毛毛雨"
+  "temp": "9–14°C",
+  "rain": "16%",
+  "umbrella": "不用帶傘",
+  "summary": "陰天"
  },
  "news": [
   {
-   "title": "寒流全台急凍 吳德榮：下午由北而南轉乾冷探6度低溫 高山飄雪機率高",
+   "title": "寒流發威！19縣市低溫特報　「3地恐跌破6度」最凍時刻曝",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoLV9SLXpsbG11Z2Q5ZkVpRmN3V3FNMmpzMVE2NTZRNEZsdE5ZTTZuMmQ3SjRMN0RxdW8xYkpMUW9aT0hNYThrQdIBTEFVX3lxTE1KMzRXYmRBR1M1bExJZzlvUXlWMTVIRG1aX2NWZlg4VkoxYmZvSXFSNTRsajVDZVVUZFpmMXkyTWxLSGQtOS1iclpyODk?oc=5"
+  },
+  {
+   "title": "盧秀燕喊國民黨重返執政：我走在藍白合正確路上",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83eHA3Uk5ucnQ0NUFrNDdSRGJkM05CSWFIc2w1RW4zaU8yaW80R2g1akpxWVQwMm9KaU81NHBkUUVGRlpkN0Z3bUZUbkZpQ1VT0gFWQVVfeXFMUHRhNzcwbm1QajA2YzhYd3BzTkZ1OHFpbFQyNC0teUZ6Y3BfMVpCYjVna3VhdlVBSHQ5S0Z4bGJMdEl1VFRmdkF4VnZkOHF3VDk1UEtBZGc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iNDg1eDJDc3N0a1pIbldFVU4yeGVQUXBaaUJ4WVRmYlNyLVZxN1J6VjM3Z0ExQ0RQR09FbEpKNjhyeFotY1E4Q2tkdmE5UUtI0gFWQVVfeXFMTmVwOFk5RGlvVnVFWHMzUlJudE1CMWR6c21FUy1oNktuVkRNRmptUzFTMVNub3JiMFN2emwzbm43ZG1oWGk3RkRPX1hBUkZpSjNCLTRzZ3c?oc=5"
   },
   {
-   "title": "黑馬殺出…台鋼力薦沈柏洋任中職會長 蔡其昌稱不知球團會選誰",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iRkR0emVlQkoyRVVWUjVfeWo5dVZUSnBYVFJ0X01wUldmcDZ5cWo5SVNUYzNoZ3NfOUJmUTIwS1hyUGZ6TF9NRlJoU25PcUF00gFWQVVfeXFMT3kyTmJYZE9fMHVGMExJNjR4a2Q2YVpoeDRtdWNlUGJOVm5JaGlqeUJUZ0QtdkEtZGhZNm45NnpUb0x5RjNVVXF5NXAtdDBDZXdDR3ZQNVE?oc=5"
-  },
-  {
-   "title": "行憲紀念日連假首日國道晚間順暢 明留意16地雷路段 國5北向恐塞至深夜",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOQ2R6VG54eW9lVWtsQ2tBQ2Vhd3dMVUExSk1qOTMtaTRrdkJRcURTSDJRazladHFGR05KU3ZrTXd4QmhNV3U5WTlXQXk1TGZZVTIzSFA1ODR2VFlCQkU5c2dEUHRwcmE0RlAtY2hiMjhrZldpVk9ya0s1WmlyWlBjdTBXZFZyeWJIOVM5TF8tNGNaZjJ6Zlo3aXpndEhIYjBSeTd1OHNhdF9NVV9FVUptR2cwMWF1c1MxTmZoanJQcE45bFlOR1NDUWo5blNOazVUcVlfNWRRcVpmdE5Md0pVU2VaaDdYekpXS0x3bEZYUkJoY1Z1bjdyOHJTYXA0QkhzVmprckdITk5IT3VSYngyZUc2ZXp0bWVoYlhlUVRIcWRpZ3BjNkx1U2FXMURaUGNvQ2RnS3BjZ2dCTERYS3FGcmRLb0hRQzlUOTZhYURJSVQ3dEVobUZrQWFMNEdRN1c1TlAtWm9Ed0dpcFVEQ3Q5N1NRWnU4Vkhpel9MNjVpWXZGSTMwTHQ2VXNTNWM0VUtRTWx1cDBpVE5QNWlvM29FY2xmZy1zemdkSERnY3IwVm5WQk55LUtNN2syZzFTbm5kSnZub3JrTHYzRkR0MnlqVWxCVFBFRHhROHZGVzJqWFVxSWJjR0JDWlRiaS1qeHdkajNuVnBTR2w1UEdEb0E?oc=5"
-  },
-  {
-   "title": "李四川兒子罕見曝光！神情、招牌眉毛神似老爸低調現身就職典禮",
-   "source": "NOWnews今日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUcGo3TGlBTHJ4V2pLT08ySHBFS1dGWTh2amlwYk1sQTlVQk5SOHdKUTh0eGNUdjlKbUN5U2EzYmRadVVVcDI4eXA5MWM?oc=5"
-  },
-  {
-   "title": "全國普發一萬元最新進度！2縣市加碼「最高領16000元」，財政部登記、ATM 郵局領取時間一次看懂",
-   "source": "風傳媒",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BUGlyWmZnWWQycldRWTdWWjVVdnpDSDlweG93ekhwMkZrT0JJellqVG9KVDlSMGdFUm1PZTJOQ1VyUG83RjdQRi1IR1doSy1h?oc=5"
-  },
-  {
-   "title": "22縣市議長選舉結果出爐 藍14席綠3席無黨籍5席",
+   "title": "台鐵新自強號台南柳營站出軌暫單線雙向行車",
    "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1td21HSVNSWUE5Y19acThqdUFuRGJvejFVa05FZ2FYMV9jVlhIQW9xVjNueDRnUGttanA0TVVzZklVZTdDdkdaTE1TWlhiVjMxTGhYX2NLY3JLc0VXZzU0?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyX2RBZDctdmRRQUJlcU1pS3VPbjBwTjhHOHd4T3IwMFJpcG5VdUFLczdfYjJENW96TUNZWTloeW1WVFVxZXRSaG9oaHFldDNSbkRNREZFYW45VUJTUnJz?oc=5"
   },
   {
-   "title": "【重磅快評】盧秀燕卸任第一天綠營急著開戰2028？",
+   "title": "促成社會平等 性平講師諶淑婷：從母姓是家庭裡的性別實踐",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tdmdxWm44SGsxVklFcFVSa2VsZXFVTU93Z2p2X19mUlVtSm5sVks5d3NRcEdYS2VaZVZoRHFfVEZYR1lCdjBIU3BiY2RLdmpp?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uSUVtSGRQSzRsUzM4T3F2SEJGTkM0QklaLWRneUpWSHJlMzIxMnFabTRxMmM0cG1Kai1vU3NfdGlPMlFSaW5SdktNWTZFRXVtSFNr0gFYQVVfeXFMUEtYcjdiSUdhMzlyNG1xc0pOQ2VBcXR0emRjdm9JREwzYTVZeGFxZi1wSTZfSGdnbnl2VF85UHZFcDFhb1pLRW41ZjU2QV8wNy1MODh6Q192dQ?oc=5"
   },
   {
-   "title": "黃偉哲逃離市府！自介秒改「前台南市長」 黃智賢讚爆：現在我不能噴了",
+   "title": "徐永明宣布加入民眾黨！揭黃國昌親自邀請曝重返政壇原因",
+   "source": "NOWnews今日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ndG1HTjZRX2xWMElpMy0yLWQ3QTJURXdkZFNhMUtUSG80VHFFRDNka3d2enlod0kxY0dsTkVwNXJEck92U3l0YTVVMnU?oc=5"
+  },
+  {
+   "title": "賈永婕頻惹爭議！網友抵制出招「34萬大單」轉往新光三越 「1塊都不想讓101賺」",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQdW1ld2VBZlFqWGN2S0kzY1V5bkZWSXRJbEtvR01GcHBHaUVXRE5TTDdzTnB2UWhvY25KMlQzbGFOMHdFcEpFY0YtZEEyYjVKdExPV2MyaEdSVExFSmdYVi0xcmR6aWFEQVhJVnd5Q3NacFlLdG9KZTdzbVNnb0tORUJ5UFk1NVlXalFTU3FZS2FzWWlIYjUxTUs5M01OZlhPUFoxalB6cXQ4djlpakF2MTNjX3IwcVRiQXRqcmFTMjFiRkVRcVlXNU1KOHFHMnllREszd1JlRmlaVUJXem1ycGNZY01pS3RpZWV2TmVTQkp4cU9XVzhGa1c4aTJiY3lxQVdOdXZYbTBOTFBJdmpPV2p5NFQyR3I5YjY0NVJmWEl3Mndra0UyR1dUQ1NfdUlEazlmcUVDbDEzY3g3OHAtelpKLXlvRktQR21SWkFvTEw0NG1tNzFzaG5Yd2dHTXVlQlhWQWIxVU8yR2xMLWlmbHZtR0VzX0o2cGVsZEtwbUNFbFVPS2pNWmxrbFZzNHhzSFNyYTVvTXVLeXdYMWVSN25DeERnaTRR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxPak9NSWVXS2JoZTFkNW5hSi11eTJCTzZjUTc3bVpHLUx6MGJNckFSZE55ZThtdGpJZlBiblNOUmplZ0ZBcXozc0pfRHhuemRaYzJlLUdkRlhCamxYdFV1UkV3MVpEdVRwTnh0UlQ1NElCekpIQV9NYkNlOHUwMHFVWThjUHR1eE9OWjhObXhQOTYtX0FEbDVDc1RwTUZCbnNCa0hDVDdrWUY0NDdWYzR3Q2taeUJZUm82Ti1PbmtvbVdvQ2dDdG9fTERNWjlydG9JV2hHcTlCU2RBa1VGODlSTmQyanZoMk5IbHIwTmQ3clFTNmVvOFdWOGlLZkRNRVFHZm5mczdzSVlXZUpmZnIwTTlmOFpta1daU2VBZXJlTlY0OFJsUGZfQm1mcFNneUwxYW5BY0xEYmVhV2JnLWNMQ3NRRS1Fem1xQVlvYzcwN09XV0dwMENmVzc5dFlCZDJ2WExfSmF6MEpBRy1BSjZFaGU3VmRQTlBDQnhsVGdZTTZUaEtNUkVEb3ZqQU5QRFNfRHg5NmVHMUk1SnlsSEZnbEpQUjJtWU5KMzRKZkc5a3E?oc=5"
+  },
+  {
+   "title": "台南殺警案林信吾逃死！遭洗版追問廢死 苗博雅首回應：不干預司法",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQa0ZUMGFDZjFjSXAwemt6aVY2YVRmY3pQQkhFbmV6SEJYZnE0WmFEdllKTjA1SjB1ekNrZUhXUEJDM09RUkZ3cVVELWxRZS1aQTFBcTlIa2t2cWpJRk9raGhNUVpyV2xEQ2dBR2JiWDI0ZHJ2Z3YyRktzeHFvYk9sV2ZfVndYRmdTMXJIa3cwdTlYN3UtaHZhWXVKdkxFZkl1WW9ESE9oVzY2V2FCYW9OWDJyNGVQZGNPUE5sTmMyUXU4RUNXeDVkRDVlTU5lNWtrWHNLWkFpZmhMdHQyWXZpNHY5TS1Na1A0V3RORUZraVZZLWNYNHZlbW4yZ09aSFNEdmVtRi1BV2tCMF9TUzRXdGk4SmlneTRFRTF5MVNybUprUFlHSC1ZVktSWHFqNHNGemc3Z2JZT3BZU2J2a3JPQ2xUUk9kU3VRbEF1YWxyVkxaTFZ1RGw0UXduOEl0dFNFLXJZcjVCai1YWVV3a0c1N2FMWllkOEJwbXpLT2ZQZVhGNXZFYzFNUXBUNm9xVnRkXy1FQnZlOU0xYWNIZC1ISngyZUZ1WWs?oc=5"
+  },
+  {
+   "title": "蔣萬安才喊「即刻上工」！網怨跨年封路 北市觀傳局回嗆「政治操作」",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wQ0M5cWJSNDRZTTBORDBQMEJHR2JkQzFtR2VYRi1ORHIxZDdZc3dYMHY5V2pmVXBSYUJ0NU5qdFpncVpWV2VicGR2M3l1UHlyQlM3UThSdHBIUk1sVVlDMWJIcXB3eF96Q0HSAW9BVV95cUxNWWxCOFBYMUUySDZFakVFYnA0QmEzMVVEcjUzRUJFV3V5cjY1d0lrRnl5Z3kzYTYwVF9Wc3NsS1VocHJSeXpaQW05OTRaMG5fZWwzS2J4TEhla2ZvWEEyYXk5eUdOa2o5RGhSUnJ1dTQ?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-26",
- "updated": "08:31"
+ "date": "2026-12-27",
+ "updated": "07:36"
 }
