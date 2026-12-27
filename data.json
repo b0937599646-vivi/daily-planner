@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "9–14°C",
-  "rain": "16%",
+  "temp": "12–22°C",
+  "rain": "20%",
   "umbrella": "不用帶傘",
-  "summary": "陰天"
+  "summary": "毛毛雨"
  },
  "news": [
   {
-   "title": "入冬首波寒流報到！太平山降初雪、大屯山飄冰霰 兩波低溫探6度",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WalNaNzlsS01YdzB5dU9CUE9PREFMTzI0LXdzeVBwVjhWQ0VHYnJhNDkxcmdWalNGc2Nnc1dWckhPNExuYkdCdGhLVHBzZUxI0gFWQVVfeXFMTXF4MVpva1hWVFp4dUhJQmxqQ1VwUWFYcmZBUWNWcGNMMnBHaEFGLWNXcGZHSEtBeDNLUDlFNmFqc3E2UU56MUlUTEhiZExJLXpKRUhOcGc?oc=5"
+   "title": "投資人皮繃緊？川普點頭簽晶片管制法 郭明錤示警股市2變數",
+   "source": "自由財經",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2cGlOamhHSXRtUjlWZXEtQm9zcnA5dE5KNlVDM0JOdFZEYlEyWVF6bGZYaFJraUdnWUJ5bFZGYmU2bWlvZU1MM1Q0Z0h0N1UxSmNKaHd6c0pHWmtFdDFz0gFkQVVfeXFMT2JCcThEaTNnWWFMNDZxUXlnNXdwNm1KMWpaallFZ19rY1RvcjA0VWVmMlVFM0JjR1ZfOTRYRXZSZ0hSN0xrQnExUTVZZ0RXV29UMHdRcHJoUC1FRWc5MFg3ajFfUg?oc=5"
   },
   {
-   "title": "台鐵新自強號台南柳營站出軌暫單線雙向行車",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyX2RBZDctdmRRQUJlcU1pS3VPbjBwTjhHOHd4T3IwMFJpcG5VdUFLczdfYjJENW96TUNZWTloeW1WVFVxZXRSaG9oaHFldDNSbkRNREZFYW45VUJTUnJz?oc=5"
-  },
-  {
-   "title": "馬祖從母姓比率衝全台第三 當地人霧煞煞：傳統沒這習俗",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ENTFWVkdzSmdCOFNYTWxFNHR3OXBXYUxYVFlMcGpWbmNKRVBtaHFCQlBwUFhRaWlWbGRkNFRPVTJzX0U3Ym5zNExhOEUyX2FvV2pn0gFYQVVfeXFMTkJyOEJCU08wM2pBVFgwY29JNTBHRTlLbGkwU2w5NUw3Z1FmbmRIR0RlcUhDdWxGOGE1QTJHcDN6LXpHZmpqWF9HbTdmc2pLb294d3BKclByVg?oc=5"
-  },
-  {
-   "title": "徐永明宣布加入民眾黨！揭黃國昌親自邀請曝重返政壇原因",
-   "source": "NOWnews今日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ndG1HTjZRX2xWMElpMy0yLWQ3QTJURXdkZFNhMUtUSG80VHFFRDNka3d2enlod0kxY0dsTkVwNXJEck92U3l0YTVVMnU?oc=5"
-  },
-  {
-   "title": "賈永婕頻惹爭議！網友抵制出招「34萬大單」轉往新光三越 「1塊都不想讓101賺」",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxPak9NSWVXS2JoZTFkNW5hSi11eTJCTzZjUTc3bVpHLUx6MGJNckFSZE55ZThtdGpJZlBiblNOUmplZ0ZBcXozc0pfRHhuemRaYzJlLUdkRlhCamxYdFV1UkV3MVpEdVRwTnh0UlQ1NElCekpIQV9NYkNlOHUwMHFVWThjUHR1eE9OWjhObXhQOTYtX0FEbDVDc1RwTUZCbnNCa0hDVDdrWUY0NDdWYzR3Q2taeUJZUm82Ti1PbmtvbVdvQ2dDdG9fTERNWjlydG9JV2hHcTlCU2RBa1VGODlSTmQyanZoMk5IbHIwTmQ3clFTNmVvOFdWOGlLZkRNRVFHZm5mczdzSVlXZUpmZnIwTTlmOFpta1daU2VBZXJlTlY0OFJsUGZfQm1mcFNneUwxYW5BY0xEYmVhV2JnLWNMQ3NRRS1Fem1xQVlvYzcwN09XV0dwMENmVzc5dFlCZDJ2WExfSmF6MEpBRy1BSjZFaGU3VmRQTlBDQnhsVGdZTTZUaEtNUkVEb3ZqQU5QRFNfRHg5NmVHMUk1SnlsSEZnbEpQUjJtWU5KMzRKZkc5a3E?oc=5"
-  },
-  {
-   "title": "盧秀燕證實獲谷立言邀請訪美！今啟動「聽台灣之旅」…行程規劃中",
+   "title": "明晨再冷一波！急凍低溫「下探8度」　元旦冷氣團又殺到",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnaGN0anlBYkZMcmxHclhjWkJjMFVlN3BlYXNZSE9ISmlJdFZoSnJRVWhhTEMzZlF5Nk9jZG5oMVZ1ZWwwRlZyZNIBTEFVX3lxTE1vNzFhNnFDaFI0MW9RMktEbVRtSmNQOG1rMklBcEN3VXBNWXFGODh5cmlGWUdaVFdvN2JYdEZvbUt2dzU3aG9FQUV1eks?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBIbE1wbGRvaU9DWkN1alhzam5kMl9WRE9zV1JyTGhJQWFiV1NjZFVackk5QmJlQTJPU0kzcUJGLVZWVEN3TUdHONIBTEFVX3lxTE11bkRXWE1jZ1AtX09wYUtIQnZCNXViZDdXaUl5b082Ml96X3RJNEpJX0c4Nkt4V085N1RqUXktbS1EMDJTT2szc3hVdWM?oc=5"
   },
   {
-   "title": "台南殺警案林信吾逃死！遭洗版追問廢死 苗博雅首回應：不干預司法",
+   "title": "出軌究因…專家：台鐵軌道狀況糟糕 應被重視",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3VmFCZmwyTlByY3RudEVOb25Ua05NdENDRl8wWWJBc01nVl9QaWozOXFNbDlvd2N5enFISS1GVWxpdmZ3M1VjNDQ0cEZFMmI30gFWQVVfeXFMTV95eFc1ZXFRNGY0TjNhSGVHa1BIWWZhMklWMm91Y3FNNGJmRTYxY19PYWlQcC1iVV9kYUZnN25sSVZ0ZTBDNVJmR0MyQkVPb0MxUHhUX2c?oc=5"
+  },
+  {
+   "title": "侯友宜若再戰2028年總統 李四川表態了：做任何決定都支持他",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQa0ZUMGFDZjFjSXAwemt6aVY2YVRmY3pQQkhFbmV6SEJYZnE0WmFEdllKTjA1SjB1ekNrZUhXUEJDM09RUkZ3cVVELWxRZS1aQTFBcTlIa2t2cWpJRk9raGhNUVpyV2xEQ2dBR2JiWDI0ZHJ2Z3YyRktzeHFvYk9sV2ZfVndYRmdTMXJIa3cwdTlYN3UtaHZhWXVKdkxFZkl1WW9ESE9oVzY2V2FCYW9OWDJyNGVQZGNPUE5sTmMyUXU4RUNXeDVkRDVlTU5lNWtrWHNLWkFpZmhMdHQyWXZpNHY5TS1Na1A0V3RORUZraVZZLWNYNHZlbW4yZ09aSFNEdmVtRi1BV2tCMF9TUzRXdGk4SmlneTRFRTF5MVNybUprUFlHSC1ZVktSWHFqNHNGemc3Z2JZT3BZU2J2a3JPQ2xUUk9kU3VRbEF1YWxyVkxaTFZ1RGw0UXduOEl0dFNFLXJZcjVCai1YWVV3a0c1N2FMWllkOEJwbXpLT2ZQZVhGNXZFYzFNUXBUNm9xVnRkXy1FQnZlOU0xYWNIZC1ISngyZUZ1WWs?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxObUduVGM0QnA2THZnajdrSHBMY1owc080RGprSHYzU0NIRFRPcGJjUi1oNTFDR25IbnNTdk52OUs3cTZ5Z3REemV1Qkt1VjctOHNEZ19lZ2hxc1FhRS1iMDYzWElfUm9fYUdSSEhYeUQxSFdyX2xBRUducmMtc0hnY0dYTmdBS0ZSQmpsbmlOeHRHbzlROFE1RTFoVHZwRTlCYmtXbXR4emVQT2FkNkZOOUhlbENvMWtHSHRZdWk4ejZhUTFHazUyUF9IZ0tVMkJibkc0UWVfZ21JWVlwQ2dKVmlaenhWZGF6RzhmWmN1QkJ3UktKWHdaNFpyOGpEa093MUktNDMwMlQ5T1Z2TWJSeUl5azFKTTJGWUdPMUNPTzRnc2JXblNyOFZfUWJKckI0SkxsWmVQa1gwR3lDQ2FJU0ltMHpxazdYbkpINXhQdGZiQUFVUkI4S21XUjNQMEpoaUl4ZGlDSHNDNGpKaUVJS2tWMUcza2VWSm9Z?oc=5"
   },
   {
-   "title": "秦慧珠對丁瑀怒氣未消詹江村起底家庭背景- 政治",
-   "source": "中時新聞網",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iQ0s2SHFVVll0dXJWNG8taTRCNkFWeHJwXzBnWFJqa2FVY3pYblo3VlA2WUhLQ1hDNENFbVVmdFNhdVBWRkFUSVpLLVRwOUNaNzJPOTRfQUVkcjVxbHNSUm1nZ0d4SnhscUMtLWt3?oc=5"
+   "title": "憶選前之夜蔣萬安2暖事 羅智強：他比沈伯洋更值得當台北市長",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SS2RmUFVySnJ6QnhRZF9EWFQwazF3Um55UUktM1FJUnY0Q2s5YWxURFpWZV9ZZThwcGRhNldXeXE1WTJYeWJnRnNrbnlkdzY5ODBN0gFYQVVfeXFMT3ZIVFRJSk5EZEl3QjdqUm1OT1Q2VDVIeXhHdGFaYXRQSlcybExmUWs0LVhFNjUtSm1sNDJNX083V0xlaEc1TjdtMTFWZXJhUVctWGFqenJXSA?oc=5"
+  },
+  {
+   "title": "川普考慮對古巴動武美媒：美軍10多架空中加油機抵佛羅里達州",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0R2M0UXZRNTVWTzk2bEF3TGZBRTVZZTU5c3pOenl1QjJWVDhlQzFQMnkxSXhVcTVGOGF6ekhLLXF4a1dpbG1icEM5aGlRMzVCZkxmNFRKbFdiWDR3WW9F?oc=5"
+  },
+  {
+   "title": "昔嗆柯「去呷賽」！徐永明入民眾黨被母親飆罵 她酸：腦袋比教授兒清楚",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNWnYzbTVGdWU1aTNyWk83ZFRqLVo2NEJ3cFhGeUp3TnJCSXA5WUxnb01ZbUdaNUpZdWdRVk9JZTFQaElIQmpLTXBvaFF1aGFSVW43MWFQOXp4cmEzLTZTcmk0aVlPemFKSWRBTkNiYXJidnQyUjhCbkdkZDFudEtad29zYnJqb3pvNGU4bklDVkxmeUVqMFNWZHFRVllMR1JqT1I0bDVKUlZDUGZ5ZjR4WWlzVVN4bzdHampBRVlTRXQ4eDdhRUtfOTVGRG1MQ2U5azRPZFUwaEdHTExRdnd4eU5UODZ2YUVXTmxELWVOczdSaXBQN1FkZ2doLTZsSldvM3pxUjZQV0RWRENpMl9KN1pDSXhLMXJHZmc5WUQ3NzFWeWpPVHpMV29yREVkRk1ReDFKREUwWnUtTTFpWDVDY21vSzhhV0lnWTVHSUpMUnp1aEQxM2FXMllOREdpVnlyRDFoZmJueXI2b3R0STBZTi1oYmdrcHhxaEVIaGpBODkxZ1UxWE1SVXRma01BREFndW9jcmIySkEzM0ZwZV9xTW9YTGFNdXhE?oc=5"
+  },
+  {
+   "title": "林信吾逃死掀怒火！中正二副分局長諷判決：缺一記現實耳光",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOeURKY08xaTZPODlSSFVLU0Z1TVM1SXUxY1pXZ3VSSUdCTmVtUFRRUXhiMUdiTmJnWjJwZF9veDNNa2k5cUNfbGxsUy15ejRSeHJTbE92Z1gxTkVyN2lvMUlOYmlNM2tKZElzYmZlajJqbjNhYm1pLThqREkwTng0M1dwQXMtVU1nUXhWVFV3aTB5LVZwRmlXdkg3WW5tLVJtSnBTM1FLLXhvVFVkUkRSZWI4M0ZWeUhVQWY2UllKVThIWl9HMFRJQkdMZ3VndnMtZG9fblI3azBBOGQtV1VraXpNaXdrQXBFdG1wbl94QW9mRHZtVkhqV1pjbGN5aHMyeEswcHFNcXBlSjU1Y1FSU1NsVjBIal9udERHdHNKaHJ0UUtyNnZDYlpWTi1EQzJSTGQ3WmpNMU51NG45QmtJNGhMeXd1TG1HcU5SYnJmWTJkQ21NUm1rRjJBRnlxUWJOd0VkWFVXdC1CUEtkMzg1b0FvUGtIT0U?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-27",
- "updated": "07:59"
+ "date": "2026-12-28",
+ "updated": "07:43"
 }
