@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "12–22°C",
-  "rain": "20%",
-  "umbrella": "不用帶傘",
-  "summary": "毛毛雨"
+  "temp": "16–22°C",
+  "rain": "82%",
+  "umbrella": "要帶傘",
+  "summary": "小雨"
  },
  "news": [
   {
-   "title": "川普又變了：不簽不否決晶片管制法案 批美中最好關係毀了 CNN揭盤算",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rRWNHdnF4UC11d2FHMVk1QlVqeDVZeHRINFZEZG9lMlN4cENmQzNFbURKSHF6TWN2NF9qb3dpanh6U3pVT3ktS2ljUkZVUTZn?oc=5"
-  },
-  {
-   "title": "低溫特報續發探6.5℃！一週天氣三段變 跨年、元旦連假天氣1圖看懂",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQcU5vdnd3bHhvTUQ1Q0Rpc1k4QzhDemNzRk5EeW1Cck9zRTFYdUxHSlBGeDlzeG5SS2pLUmVBMkgyMVlad25kLWg3T3Eta2I2M1JMMWNSVEt1NEhQRm01ZjBENmlEdkgtZ1RVSU1nZHFxWjRYWVQ2cnFabFlrLWpObVg1N2diclp5aWhtUkNoVHhvMmc2UWExa1U5QW4tbGlhOTlHQkV3ejF2RFA0RnRZTW9ZaDFXbHJGUG5yVlhNWVp4b1dIN0JlVERsNlJRaGxnV2EzLUJWQnRmSWMwWnZ3ZmFicHZuS3g0akJ5Vy00ZkFKajBQeGxHQlZaYTU2RW5UMEl6V2xKbHB0YmwwbGowNlJONlBWYUljUmpLTXVGRDFSRnIzUlRfdGVHZFdnT2FtNGJsTG1EeEhKMHRoSy1KV0l1c25kRExrR0ExajROME5aRTMtYTB1VEhOeW5zd25SV2tBaWd6ZURhVlBxd2NtODh6MXB6bHdhV2MweA?oc=5"
-  },
-  {
-   "title": "盧秀燕2028拚總統大位？江柏樂斷言：100％沒機會、沒總統命",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BeExRZDhwYnVBblNqZlNmWXAwbHNmdHFlTWxEUGpBYzlhMXZBcFNJRVNRd0RTcUZMOHg4bFNKNlkyRWc5TC1qMtIBTEFVX3lxTE9aVlZrZjJDU1FTdWt1NFQ4b25ZTlVpczBKY3lSY1hteE9VbHVyMWd0dlBjOXF2R004VUNHdG83cU9fQWVCM01fbl9WaFM?oc=5"
-  },
-  {
-   "title": "出軌究因…專家：台鐵軌道狀況糟糕 應被重視",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3VmFCZmwyTlByY3RudEVOb25Ua05NdENDRl8wWWJBc01nVl9QaWozOXFNbDlvd2N5enFISS1GVWxpdmZ3M1VjNDQ0cEZFMmI30gFWQVVfeXFMTV95eFc1ZXFRNGY0TjNhSGVHa1BIWWZhMklWMm91Y3FNNGJmRTYxY19PYWlQcC1iVV9kYUZnN25sSVZ0ZTBDNVJmR0MyQkVPb0MxUHhUX2c?oc=5"
-  },
-  {
-   "title": "跨年舞台搭9天！羅智強挨批雙標 今發長文說「早有先例」",
+   "title": "川普攻擊古巴凸顯「唐羅主義」決心 中國西半球影響力再受挫",
    "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qSnFVTHdoRUItUVRyNXJuNS1SRUZxQ0l1Rl9MX3RaUFRzQkl6a29tYXFMN0lTNXR2V1R0V2cyaEVLRGY0d19CVUREUGV0QnJrMTNZckpzVDJaVkNCRlM3c2MyLWlZTnFQclHSAW9BVV95cUxPRFVaREx6UERoQ0ZoU3QxVWVfV1JWM3NfbTRpM1VFQmJoT0pCcDJocVNrLUIxUmoxUzdDMnJueVI0OWVieUJ3N2RlU2hTZkZ0NDB5MU1XN2l5UmNQVjNoelVMTlE5MUo2VXotVnRTdDQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wTzVGUmtxOXdQMW9hVS0wMkxjS2U4Vk8xUk5pRnRnVDJHTk42blA1SHFoRWJIeTZyVW9FMXpPbXg0aXVjU0VPZVlGNHJNNlkwcWJoX3lmTk9jMmN2YWRteFBtRXNWQdIBa0FVX3lxTE0zcGhLSlFLWFljQVllZDJsUnA5N202WFV0aGVPX2QwS1lrUE83aFJWdGdpY21oWF9RWVBWUVJOZlp1cmVkY0FVQlltX2wtZVFGOUR2X0lMUXlkdFJPVHJYN1ZFRElmVkh6Zndr?oc=5"
   },
   {
-   "title": "習近平急了？川普若打古巴 1文看懂中國恐吞慘烈代價",
-   "source": "自由財經",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OT3dGTmNiaTVzeERzMEI0RW1UUmpQUG54WDUwVUxmVW1oMGk2cnRHRFk0Y0lCc2NHUXI2N3JObGFVaHNSMk5qS0VOZEgzblZWTWc2QU9zcFV0VE5CUlhR0gFkQVVfeXFMTjFfWW1Wc1ZkNU1menlMdEo5TzBwZnl5SXotcmltUVZYUTdjSUd4SjVGTzNyenlON0FSSzM0RUhDTE00WmZCcjlmMkdlYmlQeEE1Mkc2RldsRDllZjhyNDFsdXVHZA?oc=5"
-  },
-  {
-   "title": "林信吾逃死掀怒火！中正二副分局長諷判決：缺一記現實耳光",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOeURKY08xaTZPODlSSFVLU0Z1TVM1SXUxY1pXZ3VSSUdCTmVtUFRRUXhiMUdiTmJnWjJwZF9veDNNa2k5cUNfbGxsUy15ejRSeHJTbE92Z1gxTkVyN2lvMUlOYmlNM2tKZElzYmZlajJqbjNhYm1pLThqREkwTng0M1dwQXMtVU1nUXhWVFV3aTB5LVZwRmlXdkg3WW5tLVJtSnBTM1FLLXhvVFVkUkRSZWI4M0ZWeUhVQWY2UllKVThIWl9HMFRJQkdMZ3VndnMtZG9fblI3azBBOGQtV1VraXpNaXdrQXBFdG1wbl94QW9mRHZtVkhqV1pjbGN5aHMyeEswcHFNcXBlSjU1Y1FSU1NsVjBIal9udERHdHNKaHJ0UUtyNnZDYlpWTi1EQzJSTGQ3WmpNMU51NG45QmtJNGhMeXd1TG1HcU5SYnJmWTJkQ21NUm1rRjJBRnlxUWJOd0VkWFVXdC1CUEtkMzg1b0FvUGtIT0U?oc=5"
-  },
-  {
-   "title": "昔嗆柯文哲「去吃X」 徐永明今入民眾黨！黃國昌公布他新職位：進政策會",
+   "title": "快訊／疑涉貪？國會辦公室及服務處遭搜索！藍委鄭正鈐100萬交保候傳",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aT3Q0SElfSXd6amhYQWNNSEVlWThmYzFZWEJVZ0tsbWd0UWhnbUdLRVBvdzJSN1hoSXUtcF90YjdjU0FSV2ZTU9IBTEFVX3lxTFBjMEhxREhCZHNQdWZ2VWdJWTFyLW9mTjFuSTlKbjVHVzh2SHNCSjdkYndKVmFHdVlpNUdBRlJhTmFHQjVrNjVfcWtobk4?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vbzJqUXY1VTVGcG5CdGhRNy1BZmx6WV9vUEVrT3B2NWRSU1l3aTB2Um1Rd2NPLWdvNm1nSXRUYzRmbXhfRTRWSg?oc=5"
+  },
+  {
+   "title": "跨年夜恐強烈冷氣團來襲 北東轉雨急凍 元旦曙光專家指這些地方機率低",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Od3dWeVh4d3E0M0d3VzJOZDJkMk9KUVFWNEZuNkl6ZWVHWDhSeXA3UlpWTW05aUgyMWtwel9wR0tONzM0ZHhxb3RfSW9NWVhr0gFWQVVfeXFMTWl0NnVTbVl2LUpoOVNOVWFTc19uc3BpMlVrVDJKcS03UEtUXzdRSmN6cWRXYTlRaE9qSlVDbUhpSEYtbmoxdTh0dHJ1Q09PSWk3TTdzaUE?oc=5"
+  },
+  {
+   "title": "內幕／侯友宜選後翻紅！藍營力拱「搭檔盧秀燕」再戰2028",
+   "source": "TVBS新聞",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wdW1TdmFOU2RZVUMwb3hDcnczMWsxWXptODd3ZHdyX290dEJWcF9tWXVmTXpkVXdYRUtBTHUxazI4WmVxX2pmb3BWQjBLX0I0YjlN?oc=5"
+  },
+  {
+   "title": "麥當勞潑飲料男提早到案 辯制止無效才動手",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPYnJxMld4a2hiaEczaVZOTUtrTHljcG9acnlMSU9Wdjg5b0NTOHlScU4ySWFaWDNuMWIyVmUzRFNxTmpJbEtpN2ZYbW5XRXdCS2NWaDlDY1BSS0R2S19XckdGMjVhNU9BTXBSX2tFYlR6Z3dEZVhpQWpBZkkwLUoycjhWVC1fREFjbUFXdnZxY2lpY3BHM3lSNDdmaU94YzU3NkpORERNdjBfQmN5ZlBlam01YXVFeU5XN002Mjl4QVZQWHFnNnRndElnNTg5elgzUlpQSE1rbGo5VFpPbEpXT3JCM0RXeWp2YTRXUThqaUo0Z254SlZ0WXV1T2NtQ0xjaDRIT3pxakdndzdReVRpSldZZF9pME9qX0llQjlZbFkwc0lHb0lHOVpaSnRNUU1oUG1hVmx3T0E?oc=5"
+  },
+  {
+   "title": "木柵死亡車禍畫面曝！女駕駛暴衝撞死熊貓外送員　行人飛起重砸地",
+   "source": "ETtoday新聞雲",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfdXkxOURJOVF3SUNxNFNzVHdaNHVtcFRxMkdKenJIVFNFOF9CY1BpWXAxOTZDVm1YOUVJQ01MRmRWVEdzTDZWem4yOXpCcGNXX0FhYVRpRDVIb29DQ1HSAUtBVV95cUxOWkxSdmJZc2U2VlpQcE9yeHgwTW9ldmxrV0VvY255MjRmU0tzU2FfQlRXNDNDd3Fpd0pwczAyaHZTY2ZWRV9WSzVZbHc?oc=5"
+  },
+  {
+   "title": "藍營彰化立委補選「4搶1」啟動民調！王惠美現身關切曝下一步",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GLXJUc0oxOFptcWZua0JuWkMyRUY2Z2xjbXVELWFOd3hoUE5mZ0NaME1uRlVhWWFwc3g5WS1DTjR4OVJPMFlIUtIBTEFVX3lxTE1Ld3RlU3VNOTZ3NUFGQkVpWUpFbXJzb212ODZ2Q2lkWC1LTXZmQm5aV2VSV1k4UE55Ukpjckd3ZDJ4d1paeDVUQndDa2c?oc=5"
+  },
+  {
+   "title": "盧秀燕傾聽之旅 被拱「快宣布選總統」",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDOGFVLXFoUEVaYTg1c0FFa2lxQ2pqYVdfbVBQc2lYX2NNUWQ3V01iOTJTdjdOSTVzbGV5SVpJM2Vhb1A0RXktLXB2ZVhHd1NS0gFWQVVfeXFMTTY4a3h0N0hZaFdPczhpbWpieDd1b1pGNDZoVmZpcjZ2NmdEVXdESTRxMTd6bGJfVExSQXNsb1UyUndmYWtJOTVuczY2SldSNThYaWttUEE?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-28",
- "updated": "08:12"
+ "date": "2026-12-29",
+ "updated": "10:54"
 }
