@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "16–22°C",
-  "rain": "95%",
-  "umbrella": "要帶傘",
-  "summary": "小雨"
+  "temp": "16–25°C",
+  "rain": "2%",
+  "umbrella": "不用帶傘",
+  "summary": "陰天"
  },
  "news": [
   {
-   "title": "彭博：川普稱美國對古巴發動精準打擊",
+   "title": "美軍空襲古巴 聯合國召開緊急會議、美大使提解除禁運4要求",
    "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6bkNOOGl0eVlyQXFEVVZ4bW5YX3JfQ3hoUWtHbGo4TkQ2cEl4bWFfcVc2ZU9zWU5JVnFYaXBRQS1qYnBmXzhJUExncjA3d3hmM1NXSWtfSHVXa28zekhn?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wMmdIclYwb1RBWHg5NlN0aTZWajZXSTBKWmhGbHZZS2JLb201dFZ5T3AyakxiLV9IUzdIZUIwQlppblZybzZtRnM0cDZvOTFfMVF6MFQ2UkJVTFR2UGRF?oc=5"
   },
   {
-   "title": "快訊／疑涉貪？國會辦公室及服務處遭搜索！藍委鄭正鈐100萬交保候傳",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vbzJqUXY1VTVGcG5CdGhRNy1BZmx6WV9vUEVrT3B2NWRSU1l3aTB2Um1Rd2NPLWdvNm1nSXRUYzRmbXhfRTRWSg?oc=5"
+   "title": "美女主播劉方慈出線選台中立委 綠33年資深黨員曝隱憂：心臟真大顆",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQbjdRMzdwdG5nQUpHMmdlSzByVTRsd0RETWpXOHcwZ05DQnpXY3FhMDlLV3lTNUdTc29USThBMmx4TmROZXZadmpGeU92dy1JYnFEMDQwQjBqTzNqSFhHUG81aWFHRHZjUkRoSE9Bbi0wdzdheHc2cXBwMmE5NFptNUFaYVZDSnpuc2x2eHlFT0U1NERNTW1XajV3Z0hDb2pfY19xYTdJWjBUbEtHU1ROWkdrNWFNeTRtSldIc19fYmtzRVl6eGFZejlyOV9wNFJ4MHVtT1NRcy1kQkRhdngtTzFHeU9MM0o4RHlra1E5SUNiemdFVE5LeUZMUGZ5ZU42azhZX192cmg5M0N1cEJobXRYdG50YjZCLVZIU1h6SERhcU9IdkZMQnUyWm9Mc2dDZGFpRGJwVWJDZHNBa2MxanJLT3ZhTi1TWXFWd09jamRwblZabU9uVlVMSjJyT2VvbG5ySy1SYjdEM2FGTnVIcldJMldQX1ZnVWRIRmZIVXFvY0MtcHZ2MlZtWVMtbUVKVkg3UVplRjVCeDk2aUFULVVRUzBJR0dS?oc=5"
   },
   {
-   "title": "癌症時鐘再快轉！每3分47秒1人罹癌 肺癌連4年居首、攝護腺癌超車肝癌",
+   "title": "麥當勞潑飲料事件被「蛤」不是理由 律師曝前例下場都慘：最重恐關1年",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wLUJObFNhbF9mYUVjYWp5VlJJMGQ4SVhhaHk5X28zMUsxSmJlOW9uVmNnYnJna1lFZ0pmNnNfWVp5OTVNM21GTXhBRXB0SWlD0gFWQVVfeXFMTS1oZ250WVpDM1ZrNXdRQlNpQnJnUFFlX0FYT09lOXh2QmM4dFNYSmIyRWFuQ1ZkbmRiQ1Z2Mmo0TEZNamFOU25iZ3pyVk9YVGNmcm5JQlE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LSkhSRVFNMnozSTlRX1MzZUZNRWVDdnRWMWRxWXZZbDJ6d0xhaUd0Tm9fdkRJUENCMkZmVUxyalFhTDhlMml0QlNMVW5SWFZ20gFWQVVfeXFMTkNhV2dUX0d3OGZSaWVsUUtMWnZScWN2SG5YdmpDVk1IaHNUR3pkMlctOUJUeS1QX0NYdkQ0SEIzczFlQjBGSDI1blhpaUZJQV80RkhZVmc?oc=5"
   },
   {
-   "title": "明天天氣／週二回暖半個台灣轉雨 元旦連假下探10度",
+   "title": "我駐美F-16戰機 驚傳滑行撞機事故 飛行員人安",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0N1ozVG9wMFZJYkJUY2M5YXBob1RNRG1tVW1jdlNLTnpJUVFZRzdpcHU0Tnc1eGdWQm5tNExoRjZIZ3pqSVZjeU93RlZ1TTRKUlHSAVdBVV95cUxNeVJRSVpiSl9GVjFYVk1qaHZyQ18yNzZhUjZXbzRLcW1Bdk5LZDh3MGc0MFF6Tk9USVY4THdaN2xWMnU5QmstdWR5UjBXcXk0bnpkaG1qdmM?oc=5"
+  },
+  {
+   "title": "排名首超肝癌！攝護腺癌新增逾萬人 將試辦公費篩檢",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPX1VsMTdoQnpFUjdUbE00MzBuYVQ3MWIwS1VqOG02LXFZeGY3R2gtWWtyc0V4Um85UlEtY0ZqS2xfbHZOT3R5TEVlb1FOZ0Ns0gFWQVVfeXFMTWp2RTNjUFJ4Y1NfTGZQNEpvVTJBUk56NmRFVlV2b0lPck9vdHVDNVpaVjlVWHZickhoLUhNc2s5eFpUTE9PczIwcWNaM3pqR1B4ekdVRXc?oc=5"
+  },
+  {
+   "title": "跨年倒數水氣也到了！氣溫圖北台灣一路降 冷氣團南侵「完美包覆連假三天」",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1veUJrSDRjb19Td282MjZCaTBScHc4SWwyVnh4YjZjYlZBVUhuS1BvYnI5djYtbWtZSk5rbWxrWkJTemowajF4Z0RTaWRna1NJ?oc=5"
+  },
+  {
+   "title": "沈伯洋直播勞動部長上火線！洪申翰闢謠：絕對優先保障本國勞工",
    "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YeVFVZ2RTRmpyQmVLNGNMQ1E1YzduOUt1ekEzWGViVlpRX1BoWHJnRlFsY05jOU9FRDRGQjRJaGg3RWhuVE5VaHV5ZFA5QnZNWWpUWF9jTktOQlBvS0cwV0pqOEfSAWpBVV95cUxNTTRCcXJDeDg2UkRfWHlDZEtfajJfMXd1NlRYajcyTzRNZHhpYlAwdm52VHN4LUNOSHhhakRQV1VBR1dvQTloX2thSURXSEI4MDZ5NFJUU2RwWGNwN0xKencyejMzRXdNOWFR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GMGw2RGROY1pESkR3WkJRVEhaSURiZTFjRnQ1Zk9lc3lGeEdQUlJHajhLUlVqTDNycG12cVFZcXFJTHVaV3FIWktsdC1VN0RvT0dVX1loUVVBanBTdDNKTF9venc3aHBVS0HSAW9BVV95cUxOMXdRTmVYZkt2VHY4ZElFOV8tWG1UZldKalhGVlFmSVZodjdPVnRvZmZBVEt2dGJxMDI3N3hwSEpVRkx3VGRVcVAzN0RHRXA2U1BmYWpvQWZSbUwzcDhCdHB0MXoxdUNrRmVrSWJyQk0?oc=5"
   },
   {
-   "title": "女軍官墜樓黑幕／女中尉營區內墜樓凌辱音檔獨家曝光揭陸軍隱匿霸凌",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB1RDljUHZNRENYN0x0XzhjNlRMZkVnRndITHpWV1JMLUdCWVdkNVZKNHFiMFdNYi1aalphblJZOHhLTWNpX1lPZA?oc=5"
-  },
-  {
-   "title": "2028藍白不合也得合！醫拆解3算法 斷言「盧秀燕穩定領先賴清德」",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQODJLeF96bkcxUmplTEQ5eDU0X2dpTS1SRktMX29vUHppbzZtVDNlTkk3c3JsNkVvYjN4Q2J4WmpGcHNoZWROa1pFQnpodTV3X194ZGU5ZmYtcENjUU5qMDdPdGJwWEZ6aXZqejJlVEx3UE5PUXNoa244a2gwblNRLVlfWGV1VHZXc2E5aDVTRzJqUXVTMXhmN21OT29sbGdPbXlIWW1fWmhSbWZtRnZKRVo1UGFRU0t6eWdlTS1mZWY3cm9jcENpTkxUMVVnR2VBVWxtMEpMMUpoWUVUNUx3Qlg1TXFkcTRQUzNwVlA0RDFNMEdzYlAwNlNhTXBuUDZ3SFhpMThjUGY3SmEybWJoUno0Q2JJZExQakxlUG9uUFZrcXgtQmdkM0hIZmZTVGRfUXVXLVpYLXEwVmNCdzVyUFZSVEZuWDJLRHh1YWlmVjZONFN1eVRDNFVkVVRMckoxai0ydzA0MFVaOW1lV2pxLUpUNU5NQk82NWdVTnJn?oc=5"
-  },
-  {
-   "title": "網路輿論炸鍋！怒朝麥當勞店員潑飲料　男子深夜前往派出所畫面曝光",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QOWt4cE1aWHJSM0JUSUhjVHV2OVFwSWJqd09xZWxRZXdObVFZWEFycVU5SW9YM045dEJzZjU2ZEZDVHMxVzBXTdIBTEFVX3lxTE1weWE5Ml8zeHZIRDE4QW13elJ4Y2NLeE9keEN2eFFyaTZTOUtCbG9aOU5yUm56SnZZUktmS3pvNFplaFpFLWp3MHg4T0s?oc=5"
-  },
-  {
-   "title": "獨家／蘇治芬確定回鍋拚立委 藍營張家「派不出人」？傳林聖爵出線機率高",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQeFM1U01kWjVkNTdmSzN4LWx1M0VSbE1CR1lVSXhTdExLMlV4LVY0d0s0WGpSYlZxbTBsX2xtcE9pZS1tR1ZldXFwSk1rcWxfUFlJU3RrZzF5OHJkUzZ1T29UZE9fVmJSR2FuM0c3dlVRWUZienRfNllaOXlNZ3JudUVmWU82a3pUNHh6Z2d6TnpqRDU0WEtRRDRkZWN4dzBiUkNoMUlIV0dXNlZVMTdfenZXOVh2dHFIUkZpaVpESmRBZXFPOEhuVDRrVDdNalFrTlliYkZLTVRoZFMxMGs2WWxyUU1wcExFRUtLLXBIekhfekM3Y1d1cmtNU0FoRWRORmxEQVQ3bWNwdTg5STcwVjZkWWI2UUVRYnJYcHFJUURWOHBWb1NydzNqODZlSTdmUW5rZ0hCQmhqU1QwdVY3djZhcjI0QVNvcmp5VEhQM3ZXVDhVTWNxdDQxQndFQmotdlpCUVktNi00dDZER05IcUpkNTFPTTZDTHdfcFdOcXRpUGFwelkydEplb1h1VFkxRXR6MDJtOTcteDRveXZlYXJvaW1CVVZIVTR6R1dCT0dHRVc3?oc=5"
+   "title": "川普才喊「台灣是中國一部分」！AIT突曝5名FBI教官赴台 時機點引遐想",
+   "source": "風傳媒",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90U21ISzVrOXRJUm9LcndWT24zd2NxMnhtX2Joek9JOVNBTHI0LXNocGpSbDhPanQ5aFhPZm9nTlNHZEJLRDBZNzl2OTdwZw?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-29",
- "updated": "11:11"
+ "date": "2026-12-30",
+ "updated": "09:18"
 }
