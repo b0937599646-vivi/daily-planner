@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "16–25°C",
-  "rain": "2%",
+  "temp": "16–26°C",
+  "rain": "0%",
   "umbrella": "不用帶傘",
-  "summary": "陰天"
+  "summary": "大致晴朗"
  },
  "news": [
   {
-   "title": "空軍證實：兩架駐美F-16碰撞機體受損 肇因美方調查中",
+   "title": "跨年夜冷氣團報到北台先轉雨變天 粉專：冷到下周一",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03LXFReFQ2VC1xcklHRm93RnVTeGtjQ25qRmR0T19aMWx4ejVXU2dHaXo3V2xxWDZad1FrbjhDMWtFcjBvYnNCM3V1bXpJd0NhR0HSAVdBVV95cUxOLUFBZHFvMXFBTkhwVFJLRG1Zbmhqa3RsY0YzSzZ6aE9BZGpjVjgyOGNzcVBaZ2cwaVAzMjhjd2p6RGEtaTgzZnhjeV9EdXlGWnZRQzB6bzA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XY3gzb0Z2MHdGMEh2TzlYV2kxMW1xcFdhQWZZRGhxYk1CVG81LXZHSkh6azNicFdCUTl6am8yeHJqVEdibENEb204Tm5ieE9U0gFWQVVfeXFMTy10Z2pfdTJvQjMwclkwZFdKZnhxZW85bUp2NzBJQkQ5VGM4enV0bElYTURzc3VDNXNxSEZjRkhqYnNhUjVDb3oycDRHUTBfOGFjT212MUE?oc=5"
   },
   {
-   "title": "美軍空襲古巴 聯合國召開緊急會議、美大使提解除禁運4要求",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wMmdIclYwb1RBWHg5NlN0aTZWajZXSTBKWmhGbHZZS2JLb201dFZ5T3AyakxiLV9IUzdIZUIwQlppblZybzZtRnM0cDZvOTFfMVF6MFQ2UkJVTFR2UGRF?oc=5"
-  },
-  {
-   "title": "麥當勞奧客潑飲料獲賠1杯！牛軋餅店看怒：弄我員工「早就架到旁邊」",
+   "title": "劉方慈出戰台中補選！謝欣霓分析1關鍵：沒必要讓何欣純黨內得罪一堆人",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qeTZ0VC1fQzJ3Ty04WTVYOUJQWldIWWdpcjZ6VkNvdUlBV0VLNngxZWlQaFpVb2ZsbmpUSXQ1dUROdUlXdUJvUNIBTEFVX3lxTFBZWHlhZFhnYUU3VHNDU3dGLU9EN0VwMHk4VWdTRWZtMXVnOTlxeVgzbHJRNHlXMXp2ZlByd1Z2SU1HNW1WOWJQZ1pBVEo?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1leHRDcmJIclhnRlBDYmpYdTNEUnhxY3h3TEUwa1JlOEFwLWZvY2xoX3NwRGQwYXF1RTZheDlnRnNBbHJiT1JvdNIBTEFVX3lxTE5FZDhCX1J5cWg0QlROSUNETjNwdzJOaWp5ZlROMXRMSkRxRTJfcmJPd1RUZE96bEhkUHVlZG8tVTJJV2trMmRvd3hiM3A?oc=5"
   },
   {
-   "title": "主播劉方慈成補選黑馬？陳培瑜曝非常驚訝：若成真全黨大力輔選",
-   "source": "NOWnews今日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FZFhJYVdtekZ0R3Q5SjBBWnptbEpUWWlCUjNFRHVfeGpJb1VsWWdWSlFXVjBWaXlYYl9yY1BpTVJwUGNDd0l6a0Z4Rmo?oc=5"
+   "title": "川普簽署豪豬法案加速對台軍售流程",
+   "source": "中央社 CNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iOHJ0YS0yYVloQzVDRDR4WUNwSE96VDByeWVGN3UyTVhhY2lWanRiMmpKQmtvVFFrdm5reUhhNUx2eERKZ2cyeW9BMTUwUWNDQWV5OUJmVEhyMUZHTWd3?oc=5"
   },
   {
-   "title": "排名首超肝癌！攝護腺癌新增逾萬人 將試辦公費篩檢",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPX1VsMTdoQnpFUjdUbE00MzBuYVQ3MWIwS1VqOG02LXFZeGY3R2gtWWtyc0V4Um85UlEtY0ZqS2xfbHZOT3R5TEVlb1FOZ0Ns0gFWQVVfeXFMTWp2RTNjUFJ4Y1NfTGZQNEpvVTJBUk56NmRFVlV2b0lPck9vdHVDNVpaVjlVWHZickhoLUhNc2s5eFpUTE9PczIwcWNaM3pqR1B4ekdVRXc?oc=5"
-  },
-  {
-   "title": "跨年倒數水氣也到了！氣溫圖北台灣一路降 冷氣團南侵「完美包覆連假三天」",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1veUJrSDRjb19Td282MjZCaTBScHc4SWwyVnh4YjZjYlZBVUhuS1BvYnI5djYtbWtZSk5rbWxrWkJTemowajF4Z0RTaWRna1NJ?oc=5"
-  },
-  {
-   "title": "沈伯洋直播勞動部長上火線！洪申翰闢謠：絕對優先保障本國勞工",
-   "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GMGw2RGROY1pESkR3WkJRVEhaSURiZTFjRnQ1Zk9lc3lGeEdQUlJHajhLUlVqTDNycG12cVFZcXFJTHVaV3FIWktsdC1VN0RvT0dVX1loUVVBanBTdDNKTF9venc3aHBVS0HSAW9BVV95cUxOMXdRTmVYZkt2VHY4ZElFOV8tWG1UZldKalhGVlFmSVZodjdPVnRvZmZBVEt2dGJxMDI3N3hwSEpVRkx3VGRVcVAzN0RHRXA2U1BmYWpvQWZSbUwzcDhCdHB0MXoxdUNrRmVrSWJyQk0?oc=5"
-  },
-  {
-   "title": "鄭正鈐涉違反貪污治罪條例！藍委「集體急退群是慣例」 他：刑期起跳7年",
+   "title": "行李等2.5小時怪「34人請假」？桃勤還扯全勤獎金 陳世凱看不下去開轟",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPYlpsWjk1YU9sTU5KdzJVN1RMNWh5djBnODRDM2RlSmp4RU5QVTBKSWt4YjBBYzZXaUlBWWhqeG1rM2lZMDh1QzNsUVdWT280MTNRaWFjcFZSeFV1Tk5nYkxNQ0VFdUxPRHJMRUNYa3RZTkUyS25QeTAyRUpKUFNhN3JWV2c3ZXdtd296Wkw5Q1hwam9UOXJzc2wxc081andlUGg2LWdLRV9pU0c1LVF2dFNRVzRfdVRYNTdjVzY3aTNKWUpWQWhTdWxSTVRVS0NUa0hWRHF6YWRORXJtUERqbWRfRzlMd2dZNEpMVVhqMFlWQWtTSkIyU3NMbVU1ZG1MUUVieElxTk5rU0IzUDFYNEZLT3VVSV9FQUwtUGJLUHlKNUEtNm13bDd0LXlVa0NXU1Nka3dwQUlwRTZfV0FadDhjZ0hOS1VNZnhueXM1eVVVSzlWYS1ISnVlYV9mRkdRc2NTSlYwd3BHWVJxd0FWYTd4Q3gzaERYdjB4Sk03RXhwSjR1SGJIZHRzYTN1Z3JKbGJ0RVJPcHFqRXlRRjMzRzJxbVItMEpOZUE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPME1Rak9MeWU4V2Z2RjYwXzE0eTRId3RKcXItUVdEZEpnSzIwTnBnYU4wb1hiOUtCNFd0OVp5MFhxM0xnLWYzYktwSmVoUjlxYURDd2twd1FHRjhMQkgya3FLMmZIXzh1anNMd1E5RndvUThJTWk4ZEJYZ0Ntc3ZlaEszbWZ2OEx5TUhQRm0wUDA2WW5qYUJLeWVLWFoxd29MLXNtaGR1VmlWeWNQNFljWUlGNkhzRi1GYkpwbmVxVHhERXBGRWhORjFEc1huTGR2SEhnS1BxTDFIQUpDMVhVUU5oVTRrcHFUTUstWW5aQ3F0b2VDTmc5TzB3MHBzWnVsTlNXd3YtcFFhYjFaWHUxZ3lOMWJ4aW5XdGtabXV1MUV4RjRKVmNZQUdEUFdHcGpmR3RtdnBoZDVxcXJ6TjE3R2FURlRkYUluRGxkR2RhUmFBTEVkc0tLM19iQU9mYmQ0bkNmSm1zb0l1NVBTUV9CbkFOM1FRYmFmVDk0RlE0RmFId01yRUNzTVFjSENucUF2WHFXVnlB?oc=5"
+  },
+  {
+   "title": "鄭麗文下令「清黨」！黨員恐剩20萬 國民黨「65歲以下黨員僅8萬人」",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPdHljaGpWTUhQNXk0dHFSX01xbW9EWTdraXItYjI2cDNVbUdRcURJRkVpN2RoOGVzMmpyd0ZTMVMyYVFRNWJHYndrdDA3TjNBTzJFdlJKRE1ESTliYzZialBhRnJnRzM1dlBpdGhaU1BJS3hZbTQ5cnlibVp2ZW9aQ1lnNWNqdmVkR0FMaGJIZUdWTUcxcDBXUEZvbG1TQ3FRWWxwa2Voc2NnOE5TNFUzUGRwLTJJcVRfUjdxTVk3ei1DSlEwY0tYOHFsUXluVjZqbWFzQTZIMW1wWmFTdXdVQVd5WnNWeUxUS1QxYllBLVYzOFgwUm1kSktaWGw5UHdrSmNUVGFFZkgyOXlwMWFkV25jdlhWZ2xQWTRRUU5mTzZKaEROS2dROWxpbDF1TEpRY085SkoxTHF3enhkZUFPMGF3SFN1anFnVmE2UGw1VGkzV1p2YWdkcV9HTDRqQkxITFBrNUtiYU1OSG5ZYkpWQWN6Zw?oc=5"
+  },
+  {
+   "title": "中國侵台恐撼動全球市場 分析師：美缺晶片GDP將減6.6個百分點",
+   "source": "自由財經",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pRS1KVXVZOUdQSFdING5WNmVBa1FVU01nWk00MzFmWDJFYVJMdXVZd2I3UGFWdXZobm9wVS1KLWhIUjUwRTlKMllsMndoclRRR3pETkZLcG5ZSTg2a2pR0gFkQVVfeXFMUDFrOENJSkRFTFBvUEIzbnBoYmw3VlB3Vk1WTTdNRWVXS2poY2pyYW95Z2ZsdDRjUEZmb1RQYzVzVUFrelNiN2c2UXpjYW1KZXY5OFBQNjlITUh2Q2h1eTFjczctNg?oc=5"
+  },
+  {
+   "title": "忘了關麥…林宜瑾涉貪私語「賴醫師關心官司」",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkeFlBd0V5VXhSMnRDaEd5dzdoamE0RnJYSTQzdXhtejVqMWdjdldrY1M1SFhDclR5eXhYWFdBMGE0LXRtQ2dNeEdtSThxeWlB0gFWQVVfeXFMUDRLZVpwRjROR3Zaa3Q0blVfbG9mYjNwTFdWR0FEekk4TllHTDhvU0JfZm1lUTQ1OWxXRDlFR0VBU1J3R2JhS0JUUlRNZjlfT1AzMzFwWVE?oc=5"
+  },
+  {
+   "title": "嘉義網紅正妹選舉對槓！柯莉絲汀自揭民眾黨戰補選顏翎熹1句酸爆",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zelR3T0l4Mjd0Q1dqSVRfdmNOUFpvZ0w0YkZmSjFjSlVuQldILUtvckdOUmJYdEZNdHU1aklGT0FNNkdNZjI3aA?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-30",
- "updated": "09:33"
+ "date": "2026-12-31",
+ "updated": "08:59"
 }
