@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "16–26°C",
-  "rain": "0%",
+  "temp": "12–18°C",
+  "rain": "27%",
   "umbrella": "不用帶傘",
-  "summary": "大致晴朗"
+  "summary": "陰天"
  },
  "news": [
   {
-   "title": "跨年夜冷氣團報到北台先轉雨變天 粉專：冷到下周一",
+   "title": "元旦升旗 賴總統、韓國瑜握手寒暄 與鄭麗文零互動",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XY3gzb0Z2MHdGMEh2TzlYV2kxMW1xcFdhQWZZRGhxYk1CVG81LXZHSkh6azNicFdCUTl6am8yeHJqVEdibENEb204Tm5ieE9U0gFWQVVfeXFMTy10Z2pfdTJvQjMwclkwZFdKZnhxZW85bUp2NzBJQkQ5VGM4enV0bElYTURzc3VDNXNxSEZjRkhqYnNhUjVDb3oycDRHUTBfOGFjT212MUE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tU1VpbnFQZV9iWVNFVHA1aUhUNVExVG9icTJUQmQ4MHAxdnNDa01MX24tOWpxdE1fQnFPMHVNMVdBT1NnT1J3UG1IcVNtTkVv0gFWQVVfeXFMTUJCZDF4dG80eFljaHdsanpScXVKSU9jR01HTGdUVHlYendDUmJtOTNKTXJZWFhGS3VFa0hrZzY4Ynd3OVZKMHJsUFBUdC1WR0VsVmgtUmc?oc=5"
   },
   {
-   "title": "劉方慈出戰台中補選！謝欣霓分析1關鍵：沒必要讓何欣純黨內得罪一堆人",
+   "title": "2027跨年直播線上看！全台18場晚會YouTube、電視轉播、卡司順序",
+   "source": "NOWnews今日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYWUxiaHoxM1YxMTRkZ01ZcFdzNkI2Y3Q4Q0RGT1lXU1hZaGFHbnRVOWpEVk1uVGdYaUd1UGhickN2enZyaUpnNHRKTGM?oc=5"
+  },
+  {
+   "title": "大陸冷氣團南下越晚越冷 第二波更強冷空氣1/4來襲",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOSnhudXlPUV9VRDdOcnRGcXlWT3NybmN3VXNmT0ZMNEVWaDViQlNPZTI5c2xfdjNBeVphWERWRVpGY3NlYTVTVkx3YjhKSUNmalhBWHBQbEhrTDBWOFNJRjZBMTdDUnNVUzFrUHVydjdPQkxPeDNQNE9paUwzZEYzQllRcnU3NjhhLVQ3WTlYU19SSTg1bnFQdzdHVnhZd1JiR3VQWjFVd2VPSWc4WFh3SXFhSTIyWVktc1BJRk55OG02TXVWR0kweWJDSFZxc2dweVVEYndvc3p1YmJJTXJqRlc0OVNyeGw4TkNld1A4c1QzRkd6YUdsaEY4THVIdm5iZHNESG51OC1EcmVla2RabmZDUEJJd0hkSW9fQjJsZWk0ckZBZFhaMFJzd3YyZHVIbFM0Q2VMbVNNTGdWc2F2ZFdEUExSQWUxQlI4TFlpU0llbGtB?oc=5"
+  },
+  {
+   "title": "同台跨年尷尬畫面曝！賈永婕突公開問蔣萬安1事",
    "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1leHRDcmJIclhnRlBDYmpYdTNEUnhxY3h3TEUwa1JlOEFwLWZvY2xoX3NwRGQwYXF1RTZheDlnRnNBbHJiT1JvdNIBTEFVX3lxTE5FZDhCX1J5cWg0QlROSUNETjNwdzJOaWp5ZlROMXRMSkRxRTJfcmJPd1RUZE96bEhkUHVlZG8tVTJJV2trMmRvd3hiM3A?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zN2NxSDJSSzg0TGR0X05heHJsWjJfdVVmaVpLSXBzeERTQ0tIMjYzUmE4YUZrTlZPcDIzNUgzUmNIcVNTcmZqS9IBTEFVX3lxTFBsTGJ0ZkdMYUo0YkdnYnJHRUxndmZjWVl4VXM5MGhEdEc0Nlh3bTFqYy1pVWxRLVhWbkJacWpsMkhibWtOS0ZnZHl6aHE?oc=5"
   },
   {
-   "title": "行李等2.5小時怪「34人請假」？桃勤還扯全勤獎金 陳世凱看不下去開轟",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPME1Rak9MeWU4V2Z2RjYwXzE0eTRId3RKcXItUVdEZEpnSzIwTnBnYU4wb1hiOUtCNFd0OVp5MFhxM0xnLWYzYktwSmVoUjlxYURDd2twd1FHRjhMQkgya3FLMmZIXzh1anNMd1E5RndvUThJTWk4ZEJYZ0Ntc3ZlaEszbWZ2OEx5TUhQRm0wUDA2WW5qYUJLeWVLWFoxd29MLXNtaGR1VmlWeWNQNFljWUlGNkhzRi1GYkpwbmVxVHhERXBGRWhORjFEc1huTGR2SEhnS1BxTDFIQUpDMVhVUU5oVTRrcHFUTUstWW5aQ3F0b2VDTmc5TzB3MHBzWnVsTlNXd3YtcFFhYjFaWHUxZ3lOMWJ4aW5XdGtabXV1MUV4RjRKVmNZQUdEUFdHcGpmR3RtdnBoZDVxcXJ6TjE3R2FURlRkYUluRGxkR2RhUmFBTEVkc0tLM19iQU9mYmQ0bkNmSm1zb0l1NVBTUV9CbkFOM1FRYmFmVDk0RlE0RmFId01yRUNzTVFjSENucUF2WHFXVnlB?oc=5"
+   "title": "劉方慈遭疑參政資格！苗博雅嗆爆藍營：一堆罪犯立委要集體辭職？",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CRlFYR1dYRkpQX2VRb2k3U3ExVFZZVDVRb2I2SXVMc3d6eF9xS19MOGNMUEFPV3pPb2RUd3YweEU1VTNMMzZmLdIBTEFVX3lxTFB2aUNRamdjQnpZMGZwRXJ5X0g5Q2ZfTVlZZG5zR0FmNzJnZnc1a2stanJnbmFYWkxLSy0xdjFvMDZjT2E1dWJRSkxMdEM?oc=5"
   },
   {
-   "title": "川普簽署豪豬法案加速對台軍售流程",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iOHJ0YS0yYVloQzVDRDR4WUNwSE96VDByeWVGN3UyTVhhY2lWanRiMmpKQmtvVFFrdm5reUhhNUx2eERKZ2cyeW9BMTUwUWNDQWV5OUJmVEhyMUZHTWd3?oc=5"
+   "title": "川普震撼表態！黃暐瀚示警「美國對台政策」重大轉變：台灣須做好自衛準備",
+   "source": "TVBS新聞",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kaXZnZkJNTGZpdlhLUTQxYzdBQ2h2T0wwT3BEdnNFaXUwclhvVmxGbmRfYjlvOG1mdE1jX2FNVV9hdVFWbm9QcTlxenpUeFF6cTJN?oc=5"
   },
   {
-   "title": "鄭麗文下令「清黨」！黨員恐剩20萬 國民黨「65歲以下黨員僅8萬人」",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPdHljaGpWTUhQNXk0dHFSX01xbW9EWTdraXItYjI2cDNVbUdRcURJRkVpN2RoOGVzMmpyd0ZTMVMyYVFRNWJHYndrdDA3TjNBTzJFdlJKRE1ESTliYzZialBhRnJnRzM1dlBpdGhaU1BJS3hZbTQ5cnlibVp2ZW9aQ1lnNWNqdmVkR0FMaGJIZUdWTUcxcDBXUEZvbG1TQ3FRWWxwa2Voc2NnOE5TNFUzUGRwLTJJcVRfUjdxTVk3ei1DSlEwY0tYOHFsUXluVjZqbWFzQTZIMW1wWmFTdXdVQVd5WnNWeUxUS1QxYllBLVYzOFgwUm1kSktaWGw5UHdrSmNUVGFFZkgyOXlwMWFkV25jdlhWZ2xQWTRRUU5mTzZKaEROS2dROWxpbDF1TEpRY085SkoxTHF3enhkZUFPMGF3SFN1anFnVmE2UGw1VGkzV1p2YWdkcV9HTDRqQkxITFBrNUtiYU1OSG5ZYkpWQWN6Zw?oc=5"
+   "title": "林宜瑾請辭立委！傳賴清德點名黃偉哲參選 本人跨年夜回應了",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oQ0hlcXJ2ZzZpYTBxbmpybDlGemtoZGtWSzJ1bVo3OVozZUp5ZExuQ2M3T1dZM0FXeFlfWlVabEJzTHZlTFdGTUJwN2QwbkFXQkxMbDZYWFZKQUN0QllRUVZyMk1XQnBQYUHSAW9BVV95cUxQQzVOYlRIalEzM1ZZU0doMUN6b0lYUmhhS3AwclNSVFpoVXpkZnFkckRJa2YzaG4wNkNfOHlZclJfX1pIWmhfaVVZQnV5LUJNc0xqc1VQWnMxNk1JMlB5aHBUYkxXSktoSjM4T2tmTjQ?oc=5"
   },
   {
-   "title": "中國侵台恐撼動全球市場 分析師：美缺晶片GDP將減6.6個百分點",
-   "source": "自由財經",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pRS1KVXVZOUdQSFdING5WNmVBa1FVU01nWk00MzFmWDJFYVJMdXVZd2I3UGFWdXZobm9wVS1KLWhIUjUwRTlKMllsMndoclRRR3pETkZLcG5ZSTg2a2pR0gFkQVVfeXFMUDFrOENJSkRFTFBvUEIzbnBoYmw3VlB3Vk1WTTdNRWVXS2poY2pyYW95Z2ZsdDRjUEZmb1RQYzVzVUFrelNiN2c2UXpjYW1KZXY5OFBQNjlITUh2Q2h1eTFjczctNg?oc=5"
-  },
-  {
-   "title": "白營網紅柯莉絲汀表態參選立委 張啓楷發聲了",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNaHBVWXJtc01ZbDZBbjBoRHkxQW5TQUVaN3VkZTVGT192SWhyVk9XSkI3YktZWVd1dmtCbGV1bDRSdzdUV0FtaEs4MjAzbVhYY1BqTTdLY1pMTHNzYlFIbjhmaGJFb0thMUIxZnZ2LVRGYUg3LWdtbU5WdnFMN2ZuMzM0aTM0N3lvbkVHZ3lFaG5TYmNOcTBUdkdYQ1VzaHRGY0podkhjdjVZMFY0N2JJUTZKR0JGSzU3MVpUX05pd0F5TXh4ekVQS0xBZlBfQXBPakx6Q0NMaGVmRmR2dmZlUG9idVV3SUl3T1puNlJwTzdaYmVuWXVVZ2tUcXJSOTdWaTlNWTJuMFFlMzRjUmdlZ25EaVFUUFFzUmtjQmUybUVxdlp4cXMycERqM0tBMy1ET1N2Z0dDQW1PSDYxS2xveWN2bEk?oc=5"
-  },
-  {
-   "title": "忘了關麥 林宜瑾涉貪私語「賴醫師關心官司」",
-   "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkeFlBd0V5VXhSMnRDaEd5dzdoamE0RnJYSTQzdXhtejVqMWdjdldrY1M1SFhDclR5eXhYWFdBMGE0LXRtQ2dNeEdtSThxeWlB0gFWQVVfeXFMUDRLZVpwRjROR3Zaa3Q0blVfbG9mYjNwTFdWR0FEekk4TllHTDhvU0JfZm1lUTQ1OWxXRDlFR0VBU1J3R2JhS0JUUlRNZjlfT1AzMzFwWVE?oc=5"
+   "title": "兩蔣遺體火化提案連署達標陳揮文嘆：變成民進黨提款機- 政治",
+   "source": "中時新聞網",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92NHBqM0RoQUtpTHROcHF4NV9OdmRpVndFYS0xcktteDUyX2xJVTRNaDg3QVh3dlRZczBnUV9VOFZWN20tbXcteHNWV0V5bFRQZnZBMXZ6anI4M0EtYlBQcThNdXd6ZFM4b204cnBR?oc=5"
   }
  ],
  "errors": [],
- "date": "2026-12-31",
- "updated": "09:17"
+ "date": "2027-01-01",
+ "updated": "09:21"
 }
