@@ -1,53 +1,53 @@
 {
  "weather": {
-  "temp": "12–18°C",
-  "rain": "27%",
-  "umbrella": "不用帶傘",
-  "summary": "陰天"
+  "temp": "12–19°C",
+  "rain": "56%",
+  "umbrella": "要帶傘",
+  "summary": "毛毛雨"
  },
  "news": [
   {
-   "title": "元旦升旗 賴總統、韓國瑜握手寒暄 與鄭麗文零互動",
+   "title": "川普宣布攻擊伊朗！撂重話警告 敢打區域能源設施就摧毀經濟",
    "source": "UDN",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tU1VpbnFQZV9iWVNFVHA1aUhUNVExVG9icTJUQmQ4MHAxdnNDa01MX24tOWpxdE1fQnFPMHVNMVdBT1NnT1J3UG1IcVNtTkVv0gFWQVVfeXFMTUJCZDF4dG80eFljaHdsanpScXVKSU9jR01HTGdUVHlYendDUmJtOTNKTXJZWFhGS3VFa0hrZzY4Ynd3OVZKMHJsUFBUdC1WR0VsVmgtUmc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PV2w4SFlzcVpvdXlwOXAtTllEdWxUU0NES2hjUkRzZUhhR1VkcFBITEFEWFk4WW9hNm9sZHVTR3BaeUgtd2dLZXhZYXpuTFR4VXVZ0gFYQVVfeXFMT1pvcm9kUXRTS3AtZDdSX3RsX0RXYVRTbjk2Qk5oLXI0cFhYbDJ5SnE3MXBnN0ZMNFFNaVp4c0UtSTNUNVZlQ0hKb3RWZ1hrR3FFelZnTVgxSQ?oc=5"
   },
   {
-   "title": "2027跨年直播線上看！全台18場晚會YouTube、電視轉播、卡司順序",
-   "source": "NOWnews今日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYWUxiaHoxM1YxMTRkZ01ZcFdzNkI2Y3Q4Q0RGT1lXU1hZaGFHbnRVOWpEVk1uVGdYaUd1UGhickN2enZyaUpnNHRKTGM?oc=5"
-  },
-  {
-   "title": "大陸冷氣團南下越晚越冷 第二波更強冷空氣1/4來襲",
+   "title": "冰箱門關不了！冷氣團發威今晨最低9.1°C 「這天起」更冷探7°C地區曝",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOSnhudXlPUV9VRDdOcnRGcXlWT3NybmN3VXNmT0ZMNEVWaDViQlNPZTI5c2xfdjNBeVphWERWRVpGY3NlYTVTVkx3YjhKSUNmalhBWHBQbEhrTDBWOFNJRjZBMTdDUnNVUzFrUHVydjdPQkxPeDNQNE9paUwzZEYzQllRcnU3NjhhLVQ3WTlYU19SSTg1bnFQdzdHVnhZd1JiR3VQWjFVd2VPSWc4WFh3SXFhSTIyWVktc1BJRk55OG02TXVWR0kweWJDSFZxc2dweVVEYndvc3p1YmJJTXJqRlc0OVNyeGw4TkNld1A4c1QzRkd6YUdsaEY4THVIdm5iZHNESG51OC1EcmVla2RabmZDUEJJd0hkSW9fQjJsZWk0ckZBZFhaMFJzd3YyZHVIbFM0Q2VMbVNNTGdWc2F2ZFdEUExSQWUxQlI4TFlpU0llbGtB?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPajRaSGMwNDNWaHQxSU50eDUyWWJkeUN5Q0ZpSUFlLWQzZUN0NDNsajZKWFNKRGlKUkw0a0pRbXFYLTd0WGV2M1ZvNUtVbm9fM1VLVjhxUHBOZUZPMFA3ZWV6bEdNS0NqRTJWNkM1dm9TaGFmQ3VYN2VFalNtSXEtRG9PY0h0am5TVzFxX1UyaFZzUW14S2x0OV96SjN6czlyUGlvaE9id0VsZFNRYmx2Q1V2blp5UWdFOEtXOEU1bzYtemRFU3NQUGV4azgzV080VzRscHhGbl9iV2ktZnlUZm1ySWRQODIxdDFmUGtqNlJUQ2NXYV93VGVKMW1DRDR4QnZrNEE0eXd6b0dGQnp5WjFHQ3FMaXUtRFNLbG1yejdFZV9udmE3dkVyZmFWa2w3LTJsMQ?oc=5"
   },
   {
-   "title": "同台跨年尷尬畫面曝！賈永婕突公開問蔣萬安1事",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zN2NxSDJSSzg0TGR0X05heHJsWjJfdVVmaVpLSXBzeERTQ0tIMjYzUmE4YUZrTlZPcDIzNUgzUmNIcVNTcmZqS9IBTEFVX3lxTFBsTGJ0ZkdMYUo0YkdnYnJHRUxndmZjWVl4VXM5MGhEdEc0Nlh3bTFqYy1pVWxRLVhWbkJacWpsMkhibWtOS0ZnZHl6aHE?oc=5"
-  },
-  {
-   "title": "劉方慈遭疑參政資格！苗博雅嗆爆藍營：一堆罪犯立委要集體辭職？",
-   "source": "三立新聞",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CRlFYR1dYRkpQX2VRb2k3U3ExVFZZVDVRb2I2SXVMc3d6eF9xS19MOGNMUEFPV3pPb2RUd3YweEU1VTNMMzZmLdIBTEFVX3lxTFB2aUNRamdjQnpZMGZwRXJ5X0g5Q2ZfTVlZZG5zR0FmNzJnZnc1a2stanJnbmFYWkxLSy0xdjFvMDZjT2E1dWJRSkxMdEM?oc=5"
-  },
-  {
-   "title": "兒少成長津貼須雙親共同申請若配偶失蹤家暴等6情況可例外",
-   "source": "中央社 CNA",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mRDdDUG9iLVJmVUowRGFsaVJNWVNkYXRoNVdYWEhOY1Q5cWZOZXhOSkVIVWhKX0trMDVjeXVYTGNHTHRENFpGOEhhV0dzckhpdzV1WE9XbnZVUGt3RlZR?oc=5"
-  },
-  {
-   "title": "開麥風波…林宜瑾閃辭立委 3月底前補選",
+   "title": "再次突破中共封鎖！蕭美琴訪「這歐洲大國」 最新動向曝光",
    "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWkVyWXhBeXJKZXJfSzVmX24wSDdhbXhMZDl3UzhsdUpid0lVc2dTSUYzNjZvRFBrRkw3ZkZyX3FQWmtWMmZxS3VDRUU0WjR0NVFPM1VGOTR3Z0ExSzBfSzh4c3YtN0xNYXVJM2JHM21YQzU0aUE1cTJuTTF4Y0V3ZzI2ZkNIbHdaOHVJVHhHS0lOcjhpcXkxajBjd2REODN4cGZwVkpQNGFKNVpvNHdQRDFDTmRGcnlmS2tXcWsxVi04TEFoSmNzcnZyQXJ2dGI3YkUyZXZGVWlLWUtjZm1XSnV4Vl91Tk10TDRhRF9IbGVKZEkzQkVpd1B6VUlXWWppTHdTcWlZR3FJYkg4dmQ2MjQ5V0VaSDg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQZTR0c2g5U1FDazlUUTFVYzBDNHF1UzFBZWtlVDdFZk9CX2hWUnRjbEhaX3pjbDNwTmFtYnIyaU14Vm5ONXZiYkktcUJVN2lVQV9scjE5a3BIbXI4SWRraHpWbkRIdDg4d1NIaTQxR1JEa2sxOEtLVHV4a3VMTDZtdUh2QzJyY1E3MUtHZ3dEanhIcjQ0amlFQ2JGNC1oeHRyUUt1U003dDZPOHhEbFJEYjREQTFueGJPVGx6bFdXd29fZzB1eG9oSk1FaUw0dS11YWNmQ1dZdWhsWXRXVk9abjlDNDAzTlJUMFN5NVdmU3FxWXNkQmJaeTMxWHpCZkVVWHI0V3E2WjdtX2thd2lIZHhXV1ljT2kxdHcxRzk3M1ZfY3JfV21fZUVmNVJqc1pXdFdNZ3hTdnltY1Z2bExtUnJEMjlZT0hVTkhlbW5PWEV1QzNFa2FCdFNVenVMTW1rNG1idk9UOWZ5Nlk?oc=5"
   },
   {
-   "title": "蔣萬安首談兩蔣遺體火化：尊重長輩！盼中央尊重家屬、歷史原則",
+   "title": "習近平對台語氣轉軟藏玄機？矢板明夫示警：2027有3大變數",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96VUJRWjE5ZHA1cEhOaVAxOS01a2JtMkNTNDFHNE0xcVoteXQ3dXkwQ3JIeHdCWDJTckhXYnMyMWdFN0FWaVFPd1dHSjdhaGZaNUxjWmR3YTd3OTVXck9HaVRWY25LUnJQS3fSAW9BVV95cUxOWUtSTTBYTXBsQmUwXy1jcWU0QU5QNmxlUXJaMHc5aVEwc1c1RTJINzJSU2VBZXVURl9jN2lzYjNyajRaRnZEdjIwTzlCTTF0QURQLWFLZW5fWnJ1UEpUaDFqeHo1RUptc3JnU1J3RDA?oc=5"
+  },
+  {
+   "title": "蔣萬安回應兩蔣火化安葬 陳水扁轟有何資格說話：不然來驗DNA",
    "source": "NOWnews今日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jY2Noc1ZuZ2JGU3ZYUllVTGx6SmFvWHZ5NnhQU1pEN3pGNmpjMDRxVUlZdF8yY2diVUpEYVZZR0g3WGZvSUx4UENTTVg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rZ2NuVldrcTExcDJXNktLTVZYQkp3RTg2N09Vc2x2NXBOLS1vT3JQU2h2VmdOcWlSeHpQNUFidWJsZkhDeTYtMmlndmc?oc=5"
+  },
+  {
+   "title": "專家認川普在台灣議題上玩火：真正動搖台海嚇阻的，不是空襲古巴，而是白宮的退讓訊號",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMikwRBVV95cUxON3E0aDE3ekgwb1Q2N2J1aE5TRTVEelFKM1NVaVY1dEEwNlBfNjRPZHRXN0dIRHIzSVd4cmR1QXMwb25OQWRfa3B1RTVMSXZqRkdSSzhqcVFKdWxEZWRKbkp1Ykdab0JIa1lYcThvWUZ5ckJqUFJ5cTlOTnZxd2JZVVY3TEVFcHlzc29OWEwtdUdSSDNpNFVqQk90Tm1sd0w5VnFUejg4bkpVQmdRLW1DaWszOFFxcnZINjVIMnhlRUwxQzRRZVBFR0tpWFNKNEVFRFpZR3pVV1A2R0xRU0FHMlRHMDlZTWdqeEFOeDJCVUxOWFBUT2xYRXBxVEd2Q3VxY0Q2NG1rVVFfMHlDNjdzM1dRd1FXV0V0SDROZXhfYTNqZTdRNVNuNnJtMW1HWHpQbEU1T3RTOE9GRWVpell0cmVVVm9jLXRISkVWYXpld1pGNkVKYzE3Tzd0c0x2dTVPanlVSmJLajBUWWMxMVV1Tmh3MlBWV1Q4QUhRTVI1WlVIb3lBWWZTSHpQOFM3MjUwNUhUSFB6UUo3M0tPaFFKQm5qY0stMGw3dnlOWW1yeGRZTnBDdzlmZEkzRER4M2hHSkJOQTR6ZXoyQzAzLVFSYi1UdHo2bGRJSEtkM19ZaldXVVBQSEdjWDRKM0NrYXlMOG1rcWZlSm8zajRXTnFBeGczSjlPLVlmOXZZSDVfNUtsUFU?oc=5"
+  },
+  {
+   "title": "台南殺警案賴總統表態凶嫌必受制裁 殉職警家屬憂憲判8號成免死判例",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjOFhaS3hXYllvNW1mZnRzbU9vYmt6RnlEeTA2MVhJMG13cG10YjF5UDA0ZHdhOVMxclZxTEZpRVZqb3FzbmFCV0xydFVMUzJL0gFWQVVfeXFMTWFyd0FfTUg0X2RXU2I4eHk3TUZQYnZROS1VYmtGLTdtem9JQllTbDg1OVZ3Q0x5d0hJTF9TM2l1Y09UOUxjek5JaklCeElvME92UUplRVE?oc=5"
+  },
+  {
+   "title": "總統擬將水庫光電板移至滯洪池 蔡易餘：綠能發展應兼顧民眾感受",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RYm01a1pnN1JTenlwMktjQWlSc1FXaksyWEpnX3VWajVubGplZkg5aVZxdl8yOWJpMTRieVNjRXpRQnk5XzhyaTJJbFkxTWpxa0lPeHVuMVFETURud09IZFpHUlnSAWpBVV95cUxOZGQ1MXM0SllkMDBkdzdRTm11ZVNobmVpQ05SMlNSblhad2JUZTFDS1ljZzNJSHczeEVoak5tdTFZRjQ5clMtNlpseEt5UU5hQW80QzRLcTZlZlV6ajJEa1JVVWhhcEpoc2Jn?oc=5"
   }
  ],
  "errors": [],
- "date": "2027-01-01",
- "updated": "09:37"
+ "date": "2027-01-02",
+ "updated": "09:10"
 }
